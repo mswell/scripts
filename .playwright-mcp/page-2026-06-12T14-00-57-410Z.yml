@@ -1,0 +1,189 @@
+- generic [ref=e6]:
+  - banner [ref=e7]:
+    - button "Skip to main content" [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Menu" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Menu
+        - generic [ref=e17]:
+          - img [ref=e18]
+          - heading "Next-Gen SIEM" [level=1] [ref=e22]:
+            - generic [ref=e24]: Next-Gen SIEM
+          - img [ref=e25]
+          - navigation "Breadcrumb" [ref=e27]:
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "Workflows" [ref=e30] [cursor=pointer]:
+                  - /url: /workflow/fusion
+                  - generic [ref=e32]: Workflows
+                - img [ref=e33]
+              - listitem [ref=e35]:
+                - generic [ref=e38]: Migracao - Tenant Workstations (fix - no continue on failure)
+        - button "Bookmark this page" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: Bookmark this page
+          - img [ref=e42]
+        - button "Set as landing page" [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]: Set as landing page
+          - img [ref=e46]
+      - button "Search" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Search
+      - generic [ref=e55]:
+        - button "Intercement" [ref=e57] [cursor=pointer]:
+          - generic [ref=e61]: Intercement
+          - img [ref=e62]
+        - generic [ref=e64]:
+          - button "Critical alerts and announcements" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - generic [ref=e69]: Critical alerts and announcements
+          - button "Support quick links" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e74]: Support quick links
+          - button "Developer tools" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: Developer tools
+            - img [ref=e78]
+          - button "User profile" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: User profile
+          - button "Switch to dark mode" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: Switch to dark mode
+            - img [ref=e86]
+  - generic [ref=e89]:
+    - generic [ref=e91]:
+      - button [ref=e93] [cursor=pointer]:
+        - img [ref=e94]
+      - generic [ref=e96]:
+        - heading "View only - Migracao - Tenant Workstations (fix - no continue on failure)" [level=2] [ref=e97]:
+          - generic [ref=e99]: View only - Migracao - Tenant Workstations (fix - no continue on failure)
+        - generic [ref=e100]: Published
+      - generic [ref=e101]:
+        - button "Settings" [ref=e102] [cursor=pointer]:
+          - generic [ref=e103]:
+            - img [ref=e104]
+            - text: Settings
+        - button "Edit" [ref=e106] [cursor=pointer]
+        - button "Open menu" [ref=e108] [cursor=pointer]:
+          - img [ref=e109]
+    - generic [ref=e115]:
+      - generic [ref=e116]:
+        - list [ref=e118]:
+          - listitem [ref=e119]:
+            - button "Zoom in" [ref=e120] [cursor=pointer]:
+              - img [ref=e121]
+          - listitem [ref=e126]:
+            - button "51%" [ref=e127] [cursor=pointer]
+          - listitem [ref=e128]:
+            - button "Zoom out" [ref=e129] [cursor=pointer]:
+              - img [ref=e130]
+        - generic [ref=e135]:
+          - heading "Graphical representation area of this workflow" [level=2] [ref=e136]
+          - generic [ref=e141]:
+            - generic [ref=e143]:
+              - button "On demand trigger. Click to view or edit trigger configuration" [ref=e145] [cursor=pointer]
+              - generic [ref=e147] [cursor=pointer]:
+                - img [ref=e149]
+                - generic [ref=e153]:
+                  - heading "Trigger" [level=3] [ref=e155]
+                  - generic [ref=e158]: On demand
+            - generic [ref=e160]:
+              - button "Device Query action. Click to view or edit action configuration" [ref=e162] [cursor=pointer]
+              - generic [ref=e164] [cursor=pointer]:
+                - img [ref=e167]
+                - generic [ref=e169]:
+                  - heading "Action" [level=3] [ref=e171]:
+                    - generic [ref=e173]: Action
+                  - generic [ref=e176]: Device Query
+            - generic [ref=e178]:
+              - button "loop. Click to view or edit loop configuration" [ref=e180] [cursor=pointer]
+              - generic [ref=e184] [cursor=pointer]:
+                - img [ref=e186]
+                - generic [ref=e189]:
+                  - heading "Start Loop" [level=3] [ref=e191]
+                  - generic [ref=e194]: Sensor IDs loop
+            - generic [ref=e196]:
+              - button "Get device details action. Click to view or edit action configuration" [ref=e198] [cursor=pointer]
+              - generic [ref=e200] [cursor=pointer]:
+                - img [ref=e203]
+                - generic [ref=e205]:
+                  - heading "Action" [level=3] [ref=e207]:
+                    - generic [ref=e209]: Action
+                  - generic [ref=e212]: Get device details
+            - generic [ref=e214]:
+              - button "condition. Click to view or edit condition configuration" [ref=e216] [cursor=pointer]
+              - generic [ref=e217]:
+                - img [ref=e221] [cursor=pointer]
+                - generic [ref=e225]:
+                  - heading "Condition" [level=3] [ref=e227]
+                  - generic [ref=e230]: If Platform is equal to Windows
+            - generic [ref=e236] [cursor=pointer]: "True"
+            - generic [ref=e238]:
+              - button "Delete_sensor_file action. Click to view or edit action configuration" [ref=e240] [cursor=pointer]
+              - generic [ref=e242] [cursor=pointer]:
+                - img [ref=e244]
+                - generic [ref=e248]:
+                  - heading "Action" [level=3] [ref=e250]:
+                    - generic [ref=e252]: Action
+                  - generic [ref=e255]: Delete_sensor_file
+            - generic [ref=e257]:
+              - button "Migration - fix PS3 (v4.3) action. Click to view or edit action configuration" [ref=e259] [cursor=pointer]
+              - generic [ref=e261] [cursor=pointer]:
+                - img [ref=e263]
+                - generic [ref=e267]:
+                  - heading "Action" [level=3] [ref=e269]:
+                    - generic [ref=e271]: Action
+                  - generic [ref=e274]: Migration - fix PS3 (v4.3)
+            - button "End loop. Click to view or edit loop configuration" [ref=e277] [cursor=pointer]:
+              - generic "End loop. Click to view or edit loop configuration" [ref=e278]
+              - generic [ref=e281]:
+                - img [ref=e283]
+                - paragraph [ref=e288]: End Loop
+      - dialog [ref=e291]:
+        - generic [ref=e293]:
+          - generic [ref=e295]:
+            - heading "Workflow details" [level=3] [ref=e296]:
+              - generic [ref=e298]: Workflow details
+            - generic [ref=e300]:
+              - generic [ref=e301]: Status
+              - switch "Status" [checked] [ref=e302] [cursor=pointer]:
+                - generic [ref=e305]: "On"
+            - button "Close" [ref=e306] [cursor=pointer]:
+              - img [ref=e307]
+          - generic [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: Name
+              - generic [ref=e313]:
+                - generic [ref=e314]: Migracao - Tenant Workstations (fix - no continue on failure)
+                - generic [ref=e315]: Published
+            - button "Edit name or description" [ref=e316] [cursor=pointer]:
+              - img [ref=e317]
+          - list [ref=e320]:
+            - generic [ref=e321]:
+              - generic [ref=e322]:
+                - listitem [ref=e323]: Created on
+                - time [ref=e325]: May 29, 2026 12:24:52
+              - generic [ref=e326]:
+                - listitem [ref=e327]: Last modified
+                - time [ref=e329]: Jun. 12, 2026 10:52:46
+            - generic [ref=e330]:
+              - generic [ref=e331]:
+                - listitem [ref=e332]: Modified by
+                - generic [ref=e335]: wellingtons@intercement.com
+              - generic [ref=e336]:
+                - listitem [ref=e337]: Total versions
+                - link "7" [ref=e339] [cursor=pointer]:
+                  - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions
+            - generic [ref=e340]:
+              - generic [ref=e341]:
+                - listitem [ref=e342]: Last executed
+                - time [ref=e344]: Jun. 12, 2026 10:37:35
+              - generic [ref=e345]:
+                - listitem [ref=e346]: Total executions
+                - link "9" [ref=e348] [cursor=pointer]:
+                  - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/executions
+            - generic [ref=e350]:
+              - generic [ref=e351]: Duplicated from
+              - link "Migração - Tenant Workstations" [ref=e353] [cursor=pointer]:
+                - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5
+                - img [ref=e354]
+                - text: Migração - Tenant Workstations

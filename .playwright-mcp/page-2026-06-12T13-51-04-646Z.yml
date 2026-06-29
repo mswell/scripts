@@ -1,0 +1,222 @@
+- generic [ref=e359]:
+  - banner [ref=e360]:
+    - button "Skip to main content" [ref=e361] [cursor=pointer]
+    - generic [ref=e362]:
+      - generic [ref=e363]:
+        - button "Menu" [ref=e365] [cursor=pointer]:
+          - img [ref=e366]
+          - generic [ref=e369]: Menu
+        - generic [ref=e370]:
+          - img [ref=e371]
+          - heading "Next-Gen SIEM" [level=1] [ref=e375]:
+            - generic [ref=e377]: Next-Gen SIEM
+          - img [ref=e378]
+          - navigation "Breadcrumb" [ref=e380]:
+            - list [ref=e381]:
+              - listitem [ref=e382]:
+                - link "Workflows" [ref=e383] [cursor=pointer]:
+                  - /url: /workflow/fusion
+                  - generic [ref=e385]: Workflows
+                - img [ref=e386]
+              - listitem [ref=e388]:
+                - generic [ref=e391]: Migracao - Tenant Workstations (fix - no continue on failure)
+        - button "Bookmark this page" [ref=e393] [cursor=pointer]:
+          - generic [ref=e394]: Bookmark this page
+          - img [ref=e395]
+        - button "Set as landing page" [ref=e397] [cursor=pointer]:
+          - generic [ref=e398]: Set as landing page
+          - img [ref=e399]
+      - button "Search" [ref=e404] [cursor=pointer]:
+        - img [ref=e405]
+        - generic [ref=e407]: Search
+      - generic [ref=e408]:
+        - button "Intercement" [ref=e410] [cursor=pointer]:
+          - generic [ref=e414]: Intercement
+          - img [ref=e415]
+        - generic [ref=e417]:
+          - button "Critical alerts and announcements" [ref=e418] [cursor=pointer]:
+            - img [ref=e419]
+            - generic [ref=e422]: Critical alerts and announcements
+          - button "Support quick links" [ref=e424] [cursor=pointer]:
+            - img [ref=e425]
+            - generic [ref=e427]: Support quick links
+          - button "Developer tools" [ref=e429] [cursor=pointer]:
+            - generic [ref=e430]: Developer tools
+            - img [ref=e431]
+          - button "User profile" [ref=e433] [cursor=pointer]:
+            - img [ref=e434]
+            - generic [ref=e436]: User profile
+          - button "Switch to dark mode" [ref=e437] [cursor=pointer]:
+            - generic [ref=e438]: Switch to dark mode
+            - img [ref=e439]
+  - generic [ref=e442]:
+    - generic [ref=e444]:
+      - button [ref=e446] [cursor=pointer]:
+        - img [ref=e447]
+      - generic [ref=e449]:
+        - heading "Migracao - Tenant Workstations (fix - no continue on failure)" [level=2] [ref=e450]:
+          - generic [ref=e452]: Migracao - Tenant Workstations (fix - no continue on failure)
+        - button "Edit workflow name and description" [ref=e453] [cursor=pointer]:
+          - img [ref=e454]
+        - generic [ref=e456]: Published
+      - generic [ref=e457]:
+        - button "Settings" [ref=e458] [cursor=pointer]:
+          - generic [ref=e459]:
+            - img [ref=e460]
+            - text: Settings
+        - button "Test" [ref=e462] [cursor=pointer]:
+          - img [ref=e463]
+          - text: Test
+        - button "Save draft" [ref=e465] [cursor=pointer]
+        - button "Publish" [ref=e466] [cursor=pointer]
+        - button "Open menu" [ref=e468] [cursor=pointer]:
+          - img [ref=e469]
+    - generic [ref=e476]:
+      - generic [ref=e477]:
+        - generic [ref=e478]:
+          - button "Undo" [disabled] [ref=e479]:
+            - img [ref=e480]
+          - button "Redo" [disabled] [ref=e482]:
+            - img [ref=e483]
+        - list [ref=e485]:
+          - listitem [ref=e486]:
+            - button "Zoom in" [ref=e487] [cursor=pointer]:
+              - img [ref=e488]
+          - listitem [ref=e493]:
+            - button "51%" [ref=e494] [cursor=pointer]
+          - listitem [ref=e495]:
+            - button "Zoom out" [ref=e496] [cursor=pointer]:
+              - img [ref=e497]
+        - button "Add Note" [ref=e503] [cursor=pointer]:
+          - img [ref=e504]
+        - button "Reset" [ref=e507] [cursor=pointer]:
+          - img [ref=e508]
+      - generic [ref=e515]:
+        - generic [ref=e517]:
+          - button "On demand trigger. Click to view or edit trigger configuration" [ref=e519] [cursor=pointer]:
+            - button [ref=e520]:
+              - img [ref=e521]
+          - generic [ref=e526] [cursor=pointer]:
+            - img [ref=e528]
+            - generic [ref=e532]:
+              - heading "Trigger" [level=3] [ref=e534]
+              - generic [ref=e537]: On demand
+        - generic [ref=e539]:
+          - button "Device Query action. Click to view or edit action configuration" [ref=e541] [cursor=pointer]:
+            - generic [ref=e542]:
+              - button "Click to copy Device Query" [ref=e543]:
+                - img [ref=e544]
+              - button "Click to test Device Query" [ref=e546]:
+                - img [ref=e547]
+              - button "Click to delete Device Query" [ref=e549]:
+                - img [ref=e550]
+            - button [ref=e552]:
+              - img [ref=e553]
+            - button "Click and drag to join paths" [ref=e558]:
+              - img [ref=e559]
+          - generic [ref=e567] [cursor=pointer]:
+            - img [ref=e570]
+            - generic [ref=e572]:
+              - heading "Action" [level=3] [ref=e574]:
+                - generic [ref=e576]: Action
+              - generic [ref=e579]: Device Query
+        - generic [ref=e582]:
+          - button "loop. Click to view or edit loop configuration" [ref=e584] [cursor=pointer]:
+            - button "Click to copy Sensor IDs loop" [ref=e585]:
+              - img [ref=e586]
+            - button "Click to delete Sensor IDs loop" [ref=e588]:
+              - img [ref=e589]
+            - button [ref=e591]:
+              - img [ref=e592]
+          - generic [ref=e599] [cursor=pointer]:
+            - img [ref=e601]
+            - generic [ref=e604]:
+              - heading "Start Loop" [level=3] [ref=e606]
+              - generic [ref=e609]: Sensor IDs loop
+        - generic [ref=e611]:
+          - button "Get device details action. Click to view or edit action configuration" [ref=e613] [cursor=pointer]:
+            - generic [ref=e614]:
+              - button "Click to copy Get device details" [ref=e615]:
+                - img [ref=e616]
+              - button "Click to test Get device details" [ref=e618]:
+                - img [ref=e619]
+              - button "Click to delete Get device details" [ref=e621]:
+                - img [ref=e622]
+            - button [ref=e624]:
+              - img [ref=e625]
+            - button "Click and drag to join paths" [ref=e630]:
+              - img [ref=e631]
+          - generic [ref=e639] [cursor=pointer]:
+            - img [ref=e642]
+            - generic [ref=e644]:
+              - heading "Action" [level=3] [ref=e646]:
+                - generic [ref=e648]: Action
+              - generic [ref=e651]: Get device details
+        - generic [ref=e654]:
+          - button "condition. Click to view or edit condition configuration" [ref=e656] [cursor=pointer]:
+            - button "Click to copy" [ref=e657]:
+              - img [ref=e658]
+            - button "Click to delete" [ref=e660]:
+              - img [ref=e661]
+            - button [ref=e663]:
+              - img [ref=e664]
+          - generic [ref=e668]:
+            - img [ref=e672] [cursor=pointer]
+            - generic [ref=e676]:
+              - heading "Condition" [level=3] [ref=e678]
+              - generic [ref=e681]: If Platform is equal to Windows
+        - generic [ref=e683]:
+          - generic [ref=e684]:
+            - generic:
+              - button [ref=e685] [cursor=pointer]:
+                - img [ref=e686]
+              - button "Click and drag to join paths" [ref=e690] [cursor=pointer]:
+                - img [ref=e691]
+          - generic [ref=e700] [cursor=pointer]: "True"
+        - generic [ref=e702]:
+          - button "Delete_sensor_file action. Click to view or edit action configuration" [ref=e704] [cursor=pointer]:
+            - generic [ref=e705]:
+              - button "Click to copy Delete_sensor_file" [ref=e706]:
+                - img [ref=e707]
+              - button "Click to test Delete_sensor_file" [ref=e709]:
+                - img [ref=e710]
+              - button "Click to delete Delete_sensor_file" [ref=e712]:
+                - img [ref=e713]
+            - button [ref=e715]:
+              - img [ref=e716]
+            - button "Click and drag to join paths" [ref=e721]:
+              - img [ref=e722]
+          - generic [ref=e730] [cursor=pointer]:
+            - img [ref=e732]
+            - generic [ref=e736]:
+              - heading "Action" [level=3] [ref=e738]:
+                - generic [ref=e740]: Action
+              - generic [ref=e743]: Delete_sensor_file
+        - generic [ref=e746]:
+          - button "Migration - fix PS3 (v4.3) action. Click to view or edit action configuration" [ref=e748] [cursor=pointer]:
+            - generic [ref=e749]:
+              - button "Click to copy Migration - fix PS3 (v4.3)" [ref=e750]:
+                - img [ref=e751]
+              - button "Click to test Migration - fix PS3 (v4.3)" [ref=e753]:
+                - img [ref=e754]
+              - button "Click to delete Migration - fix PS3 (v4.3)" [ref=e756]:
+                - img [ref=e757]
+            - button [ref=e759]:
+              - img [ref=e760]
+            - button "Click and drag to join paths" [ref=e765]:
+              - img [ref=e766]
+          - generic [ref=e774] [cursor=pointer]:
+            - img [ref=e776]
+            - generic [ref=e780]:
+              - heading "Action" [level=3] [ref=e782]:
+                - generic [ref=e784]: Action
+              - generic [ref=e787]: Migration - fix PS3 (v4.3)
+        - button "End loop. Click to view or edit loop configuration" [ref=e791] [cursor=pointer]:
+          - generic "End loop. Click to view or edit loop configuration" [ref=e792]:
+            - button [ref=e793]:
+              - img [ref=e794]
+            - button "Click and drag to join paths" [ref=e799]:
+              - img [ref=e800]
+          - generic [ref=e809]:
+            - img [ref=e811]
+            - paragraph [ref=e816]: End Loop

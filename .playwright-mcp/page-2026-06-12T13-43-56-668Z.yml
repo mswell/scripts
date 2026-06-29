@@ -1,0 +1,300 @@
+- generic [ref=e6]:
+  - banner [ref=e7]:
+    - button "Skip to main content" [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Menu" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Menu
+        - generic [ref=e17]:
+          - img [ref=e18]
+          - heading "Next-Gen SIEM" [level=1] [ref=e22]:
+            - generic [ref=e24]: Next-Gen SIEM
+          - img [ref=e25]
+          - navigation "Breadcrumb" [ref=e27]:
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "Workflows" [ref=e30] [cursor=pointer]:
+                  - /url: /workflow/fusion
+                  - generic [ref=e32]: Workflows
+                - img [ref=e33]
+              - listitem [ref=e35]:
+                - generic [ref=e38]: Migracao - Tenant Workstations (fix - no continue on failure)
+        - button "Bookmark this page" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: Bookmark this page
+          - img [ref=e42]
+        - button "Set as landing page" [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]: Set as landing page
+          - img [ref=e46]
+      - button "Search" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Search
+      - generic [ref=e55]:
+        - button "Intercement" [ref=e57] [cursor=pointer]:
+          - generic [ref=e61]: Intercement
+          - img [ref=e62]
+        - generic [ref=e64]:
+          - button "Critical alerts and announcements" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - generic [ref=e69]: Critical alerts and announcements
+          - button "Support quick links" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e74]: Support quick links
+          - button "Developer tools" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: Developer tools
+            - img [ref=e78]
+          - button "User profile" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: User profile
+          - button "Switch to dark mode" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: Switch to dark mode
+            - img [ref=e86]
+  - generic [ref=e89]:
+    - generic [ref=e91]:
+      - button [ref=e93] [cursor=pointer]:
+        - img [ref=e94]
+      - heading "Migracao - Tenant Workstations (fix - no continue on failure)" [level=2] [ref=e97]:
+        - generic [ref=e99]: Migracao - Tenant Workstations (fix - no continue on failure)
+    - generic [ref=e100]:
+      - generic [ref=e102]:
+        - heading "Total executions (9) (From last 30 days)" [level=2] [ref=e103]:
+          - text: Total executions
+          - generic [ref=e104]: (9)
+          - generic [ref=e105]: (From last 30 days)
+        - generic [ref=e110]:
+          - checkbox "Show test executions" [ref=e112]
+          - generic [ref=e113]: Show test executions
+        - generic [ref=e115]:
+          - generic [ref=e118]:
+            - grid [ref=e119]:
+              - rowgroup [ref=e120]:
+                - row "Execution date" [ref=e121]:
+                  - columnheader "Execution date" [ref=e123]:
+                    - generic [ref=e128]: Execution date
+              - rowgroup [ref=e129]:
+                - row "Jun. 12, 2026 10:37:35" [ref=e130] [cursor=pointer]:
+                  - cell "Jun. 12, 2026 10:37:35" [ref=e132]:
+                    - generic [ref=e136]: Jun. 12, 2026 10:37:35
+                - row [ref=e999]:
+                  - generic [ref=e138]:
+                    - generic [ref=e140]:
+                      - generic [ref=e1000]:
+                        - link "Details" [ref=e1001] [cursor=pointer]:
+                          - /url: "#"
+                        - img [ref=e1002]
+                        - generic [ref=e1006]: "Sensor IDs #20"
+                      - button "Open menu" [ref=e1009] [cursor=pointer]:
+                        - img [ref=e1010]
+                    - list [ref=e1017]:
+                      - generic [ref=e1018]:
+                        - generic [ref=e1019]:
+                          - generic [ref=e1020]:
+                            - listitem [ref=e1021]: Loop
+                            - generic [ref=e1022]: Sensor IDs
+                          - generic [ref=e1023]:
+                            - listitem [ref=e1024]: Iteration
+                            - generic [ref=e1025]: "#20"
+                        - generic [ref=e1027]:
+                          - listitem [ref=e1028]: Status
+                          - generic [ref=e1029]: Failed
+                      - generic [ref=e1031]:
+                        - generic [ref=e1032]:
+                          - listitem [ref=e1033]: Start time
+                          - time [ref=e1035]:
+                            - generic [ref=e1037]: Jun. 12, 2026 10:37:37
+                        - generic [ref=e1038]:
+                          - listitem [ref=e1039]: End time
+                          - time [ref=e1041]:
+                            - generic [ref=e1043]: Jun. 12, 2026 10:38:59
+                    - generic [ref=e212]:
+                      - list [ref=e1045]:
+                        - listitem [ref=e1047]:
+                          - text: Action name
+                          - paragraph [ref=e1048]: Get device details
+                        - generic [ref=e1049]:
+                          - listitem [ref=e1050]:
+                            - text: Action start time
+                            - paragraph [ref=e1051]:
+                              - time [ref=e1052]:
+                                - generic [ref=e1054]: Jun. 12, 2026 10:37:37
+                          - listitem [ref=e1055]:
+                            - text: Action status
+                            - paragraph [ref=e1056]:
+                              - img [ref=e1057]
+                              - generic [ref=e1059]: Completed
+                        - tablist [ref=e1061]:
+                          - tab "Input" [ref=e1062] [cursor=pointer]
+                          - tab "Output" [selected] [ref=e1063] [cursor=pointer]: Output
+                        - generic [ref=e1069]:
+                          - code [ref=e1070]: "{ \"AgentVersion\": \"7.36.20805.0\", \"Domain\": \"INTERCEMENTWAN.ROOT\", \"ExternalIP\": \"200.53.92.166\", \"ExternalIPv6\": \"\", \"Groups\": [ \"0f33b0d41c8046e8a6eb63c09e48f79e\", \"b02905f9c76b4021902b379934e53135\", \"b62f64ec9d544e6cbb1fda38f400496b\", \"bb519237285245b198a937d7375ace09\" ], \"Hostname\": \"BRCAFSTOP02\", \"LocalIP\": \"10.210.12.16\", \"LocalIPv6\": \"\", \"Platform\": \"Windows\", \"SerialNumber\": \"MX2115002T\", \"Tags\": [] }"
+                          - generic [ref=e1071]:
+                            - button "Open menu" [ref=e1073] [cursor=pointer]:
+                              - img [ref=e1074]
+                            - button "Expand command output" [ref=e1080] [cursor=pointer]:
+                              - img [ref=e1081]
+                      - list [ref=e1084]:
+                        - listitem [ref=e1086]:
+                          - text: Action name
+                          - paragraph [ref=e1087]: Delete_sensor_file
+                        - generic [ref=e1088]:
+                          - listitem [ref=e1089]:
+                            - text: Action start time
+                            - paragraph [ref=e1090]:
+                              - time [ref=e1091]:
+                                - generic [ref=e1093]: Jun. 12, 2026 10:37:38
+                          - listitem [ref=e1094]:
+                            - text: Action status
+                            - paragraph [ref=e1095]:
+                              - img [ref=e1096]
+                              - generic [ref=e1098]: Completed
+                        - generic [ref=e1100]:
+                          - paragraph [ref=e1101]: Input
+                          - generic [ref=e1104]:
+                            - code [ref=e1105]: "{ \"device_id\": \"3fc3c3fae15942a3af6eb63ff208cd53\", \"queue_offline\": true }"
+                            - generic [ref=e1106]:
+                              - button "Open menu" [ref=e1108] [cursor=pointer]:
+                                - img [ref=e1109]
+                              - button "Expand command input" [ref=e1115] [cursor=pointer]:
+                                - img [ref=e1116]
+                      - list [ref=e1119]:
+                        - listitem [ref=e1121]:
+                          - text: Action name
+                          - paragraph [ref=e1122]: Migration - fix PS3 (v4.3)
+                        - generic [ref=e1123]:
+                          - listitem [ref=e1124]:
+                            - text: Action start time
+                            - paragraph [ref=e1125]:
+                              - time [ref=e1126]:
+                                - generic [ref=e1128]: Jun. 12, 2026 10:37:48
+                          - listitem [ref=e1129]:
+                            - text: Action status
+                            - paragraph [ref=e1130]:
+                              - img [ref=e1131]
+                              - generic [ref=e1133]:
+                                - text: Failed
+                                - generic [ref=e1135]: "Command failed with error: \"Execution timeout exceeded\"."
+                        - generic [ref=e1137]:
+                          - paragraph [ref=e1138]: Input
+                          - generic [ref=e1141]:
+                            - code [ref=e1142]: "{ \"csfusion_rtr_timeout\": 60, \"device_id\": \"3fc3c3fae15942a3af6eb63ff208cd53\", \"queue_offline\": true }"
+                            - generic [ref=e1143]:
+                              - button "Open menu" [ref=e1145] [cursor=pointer]:
+                                - img [ref=e1146]
+                              - button "Expand command input" [ref=e1152] [cursor=pointer]:
+                                - img [ref=e1153]
+                - row "Jun. 12, 2026 10:17:19" [ref=e478] [cursor=pointer]:
+                  - cell "Jun. 12, 2026 10:17:19" [ref=e480]:
+                    - generic [ref=e484]: Jun. 12, 2026 10:17:19
+                - row
+                - row "Jun. 1, 2026 16:49:44" [ref=e485] [cursor=pointer]:
+                  - cell "Jun. 1, 2026 16:49:44" [ref=e487]:
+                    - generic [ref=e491]: Jun. 1, 2026 16:49:44
+                - row
+                - row "Jun. 1, 2026 16:44:57" [ref=e492] [cursor=pointer]:
+                  - cell "Jun. 1, 2026 16:44:57" [ref=e494]:
+                    - generic [ref=e498]: Jun. 1, 2026 16:44:57
+                - row
+                - row "Jun. 1, 2026 15:38:38" [ref=e499] [cursor=pointer]:
+                  - cell "Jun. 1, 2026 15:38:38" [ref=e501]:
+                    - generic [ref=e505]: Jun. 1, 2026 15:38:38
+                - row
+                - row "Jun. 1, 2026 15:16:05" [ref=e506] [cursor=pointer]:
+                  - cell "Jun. 1, 2026 15:16:05" [ref=e508]:
+                    - generic [ref=e512]: Jun. 1, 2026 15:16:05
+                - row
+                - row "Jun. 1, 2026 14:13:37" [ref=e513] [cursor=pointer]:
+                  - cell "Jun. 1, 2026 14:13:37" [ref=e515]:
+                    - generic [ref=e519]: Jun. 1, 2026 14:13:37
+                - row
+                - row "May 29, 2026 13:24:59" [ref=e520] [cursor=pointer]:
+                  - cell "May 29, 2026 13:24:59" [ref=e522]:
+                    - generic [ref=e526]: May 29, 2026 13:24:59
+                - row
+                - row "May 29, 2026 12:58:40" [ref=e527] [cursor=pointer]:
+                  - cell "May 29, 2026 12:58:40" [ref=e529]:
+                    - generic [ref=e533]: May 29, 2026 12:58:40
+                - row
+            - navigation "Table pagination" [ref=e534]:
+              - generic [ref=e535]:
+                - generic [ref=e536]: Page 1 of 1
+                - generic [ref=e537]:
+                  - button "Previous page" [disabled] [ref=e538]:
+                    - img [ref=e539]
+                  - button "Next page" [disabled] [ref=e541]:
+                    - img [ref=e542]
+          - link "Done" [ref=e544] [cursor=pointer]:
+            - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333
+      - generic [ref=e546]:
+        - list [ref=e548]:
+          - listitem [ref=e549]:
+            - button "Zoom in" [ref=e550] [cursor=pointer]:
+              - img [ref=e551]
+          - listitem [ref=e556]:
+            - button "51%" [ref=e557] [cursor=pointer]
+          - listitem [ref=e558]:
+            - button "Zoom out" [ref=e559] [cursor=pointer]:
+              - img [ref=e560]
+        - generic [ref=e1159]:
+          - generic [ref=e1161]:
+            - button "On demand trigger. Click to view or edit trigger configuration" [ref=e1163] [cursor=pointer]
+            - generic [ref=e1165] [cursor=pointer]:
+              - img [ref=e1167]
+              - generic [ref=e1171]:
+                - heading "Trigger" [level=3] [ref=e1173]
+                - generic [ref=e1176]: On demand
+          - generic [ref=e1178]:
+            - button "Device Query action. Click to view or edit action configuration" [ref=e1180] [cursor=pointer]
+            - generic [ref=e1182] [cursor=pointer]:
+              - img [ref=e1185]
+              - generic [ref=e1187]:
+                - heading "Action" [level=3] [ref=e1189]:
+                  - generic [ref=e1191]: Action
+                - generic [ref=e1194]: Device Query
+          - generic [ref=e1196]:
+            - button "loop. Click to view or edit loop configuration" [ref=e1198] [cursor=pointer]
+            - generic [ref=e1199] [cursor=pointer]:
+              - generic [ref=e1203]:
+                - img [ref=e1205]
+                - generic [ref=e1208]:
+                  - heading "Start Loop" [level=3] [ref=e1210]
+                  - generic [ref=e1213]: Sensor IDs loop
+              - generic [ref=e1214]:
+                - img [ref=e1216]
+                - generic [ref=e1218]: 20/21
+          - generic [ref=e1220]:
+            - button "Get device details action. Click to view or edit action configuration" [ref=e1222] [cursor=pointer]
+            - generic [ref=e1224] [cursor=pointer]:
+              - img [ref=e1227]
+              - generic [ref=e1229]:
+                - heading "Action" [level=3] [ref=e1231]:
+                  - generic [ref=e1233]: Action
+                - generic [ref=e1236]: Get device details
+          - generic [ref=e1238]:
+            - button "condition. Click to view or edit condition configuration" [ref=e1240] [cursor=pointer]
+            - generic [ref=e1241]:
+              - img [ref=e1245] [cursor=pointer]
+              - generic [ref=e1249]:
+                - heading "Condition" [level=3] [ref=e1251]
+                - generic [ref=e1254]: If Platform is equal to Windows
+          - generic [ref=e1260] [cursor=pointer]: "True"
+          - generic [ref=e1262]:
+            - button "Delete_sensor_file action. Click to view or edit action configuration" [ref=e1264] [cursor=pointer]
+            - generic [ref=e1266] [cursor=pointer]:
+              - img [ref=e1268]
+              - generic [ref=e1272]:
+                - heading "Action" [level=3] [ref=e1274]:
+                  - generic [ref=e1276]: Action
+                - generic [ref=e1279]: Delete_sensor_file
+          - generic [ref=e1281]:
+            - button "Migration - fix PS3 (v4.3) action. Click to view or edit action configuration" [ref=e1283] [cursor=pointer]
+            - generic [ref=e1285] [cursor=pointer]:
+              - img [ref=e1287]
+              - generic [ref=e1291]:
+                - heading "Action" [level=3] [ref=e1293]:
+                  - generic [ref=e1295]: Action
+                - generic [ref=e1298]: Migration - fix PS3 (v4.3)
+          - button "End loop. Click to view or edit loop configuration" [ref=e1301] [cursor=pointer]:
+            - generic "End loop. Click to view or edit loop configuration" [ref=e1302]
+            - generic [ref=e1306]:
+              - img [ref=e1308]
+              - paragraph [ref=e1313]: End Loop

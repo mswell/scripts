@@ -1,0 +1,10 @@
+- [x] Planning
+- [x] Review
+- [x] Execution: patch Write-Host -> throw salvo
+- [x] Validation 1: workflow executado, erro real de header restrito exposto
+- [x] Execution: patch headers PS3 salvo
+- [x] Validation 2: workflow após patch headers PS3 executado; PS3/header destravado; novo gargalo timeout 60s
+- [x] Execution: timeout da ação Migration ajustado de 60 para 300 e publicado
+- [x] Validation 3: executar workflow após ajuste de timeout 300 e inspecionar resultado
+- [ ] Validation 4: RTR read-only em host falho por conectividade (BRCAFGRD01 / 5a3477d8845b411381b41867b8820e8a)
+- [ ] Confirmation

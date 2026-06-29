@@ -1,0 +1,17 @@
+{
+  "version": "0.4.5",
+  "createdAt": "2026-06-12T12:36:57.990Z",
+  "updatedAt": "2026-06-12T12:38:43.593Z",
+  "tasks": [
+    {
+      "id": "20260612123657",
+      "slug": "diagnose-segue-handoff-da-atividade-que-eu-estava-fazendo-se",
+      "title": "diagnose: segue handoff da atividade que eu estava fazendo, se precisar eu logo novamente na aplicação HANDOFF — Migraçã",
+      "phase": "V",
+      "status": "active",
+      "createdAt": "2026-06-12T12:36:57.992Z",
+      "updatedAt": "2026-06-12T12:38:43.592Z"
+    }
+  ],
+  "activeTaskId": "20260612123657"
+}

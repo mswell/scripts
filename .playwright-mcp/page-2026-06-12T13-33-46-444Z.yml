@@ -1,0 +1,2370 @@
+- generic [ref=e5]:
+  - banner [ref=e6]:
+    - button "Skip to main content" [ref=e7] [cursor=pointer]
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - button "Menu" [ref=e11] [cursor=pointer]:
+          - img [ref=e12]
+          - generic [ref=e15]: Menu
+        - generic [ref=e16]:
+          - img [ref=e17]
+          - heading "Host setup and management" [level=1] [ref=e19]:
+            - generic [ref=e21]: Host setup and management
+          - img [ref=e22]
+          - navigation "Breadcrumb" [ref=e24]:
+            - list [ref=e25]:
+              - listitem [ref=e26]:
+                - generic [ref=e29]: Response scripts and files
+        - button "Bookmark this page" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: Bookmark this page
+          - img [ref=e33]
+        - button "Set as landing page" [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]: Set as landing page
+          - img [ref=e37]
+      - button "Search" [ref=e42] [cursor=pointer]:
+        - img [ref=e43]
+        - generic [ref=e45]: Search
+      - generic [ref=e46]:
+        - button "Intercement" [ref=e48] [cursor=pointer]:
+          - generic [ref=e52]: Intercement
+          - img [ref=e53]
+        - generic [ref=e55]:
+          - button "Critical alerts and announcements" [ref=e56] [cursor=pointer]:
+            - img [ref=e57]
+            - generic [ref=e60]: Critical alerts and announcements
+          - button "Support quick links" [ref=e62] [cursor=pointer]:
+            - img [ref=e63]
+            - generic [ref=e65]: Support quick links
+          - button "Developer tools" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: Developer tools
+            - img [ref=e69]
+          - button "User profile" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e74]: User profile
+          - button "Switch to dark mode" [ref=e75] [cursor=pointer]:
+            - generic [ref=e76]: Switch to dark mode
+            - img [ref=e77]
+  - generic [ref=e79]:
+    - navigation [ref=e82]:
+      - link "Custom scripts" [ref=e83] [cursor=pointer]:
+        - /url: /real-time-response/scripts/custom-scripts
+        - text: Custom scripts
+      - link "Falcon scripts" [ref=e85] [cursor=pointer]:
+        - /url: /real-time-response/scripts/falcon-scripts
+      - link "\"put\" files" [ref=e86] [cursor=pointer]:
+        - /url: /real-time-response/scripts/put-files
+      - link "Audit log" [ref=e87] [cursor=pointer]:
+        - /url: /real-time-response/scripts/audit-logs
+    - generic [ref=e89]:
+      - generic [ref=e93]:
+        - button "Export" [ref=e95] [cursor=pointer]:
+          - button "Export" [ref=e96]:
+            - img [ref=e97]
+            - text: Export
+        - button "Configure table columns" [ref=e100] [cursor=pointer]:
+          - img [ref=e101]
+          - generic [ref=e103]: Configure table columns
+        - button "Create script" [ref=e104] [cursor=pointer]:
+          - img [ref=e105]
+          - text: Create script
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - grid [ref=e110]:
+            - rowgroup [ref=e111]:
+              - row "Name Sort by Name in descending order Last updated Sort by Last updated in ascending order Resize column Last updated Updated by Sort by Updated by in descending order Resize column Updated by Description Resize column Description Access Resize column Access Platform Resize column Platform Run count Sort by Run count in descending order Resize column Run count" [ref=e112]:
+                - columnheader "Name Sort by Name in descending order" [ref=e113]:
+                  - generic [ref=e114]:
+                    - generic [ref=e118]: Name
+                    - button "Sort by Name in descending order" [ref=e119] [cursor=pointer]:
+                      - img [ref=e120]
+                - columnheader "Last updated Sort by Last updated in ascending order Resize column Last updated" [ref=e125]:
+                  - generic [ref=e126]:
+                    - generic [ref=e130]: Last updated
+                    - button "Sort by Last updated in ascending order" [ref=e131] [cursor=pointer]:
+                      - img [ref=e132]
+                  - button "Resize column Last updated" [ref=e136]
+                - columnheader "Updated by Sort by Updated by in descending order Resize column Updated by" [ref=e137]:
+                  - generic [ref=e138]:
+                    - generic [ref=e142]: Updated by
+                    - button "Sort by Updated by in descending order" [ref=e143] [cursor=pointer]:
+                      - img [ref=e144]
+                  - button "Resize column Updated by" [ref=e149]
+                - columnheader "Description Resize column Description" [ref=e150]:
+                  - generic [ref=e155]: Description
+                  - button "Resize column Description" [ref=e158]
+                - columnheader "Access Resize column Access" [ref=e159]:
+                  - generic [ref=e164]: Access
+                  - button "Resize column Access" [ref=e167]
+                - columnheader "Platform Resize column Platform" [ref=e168]:
+                  - generic [ref=e173]: Platform
+                  - button "Resize column Platform" [ref=e176]
+                - columnheader "Run count Sort by Run count in descending order Resize column Run count" [ref=e177]:
+                  - generic [ref=e178]:
+                    - generic [ref=e182]: Run count
+                    - button "Sort by Run count in descending order" [ref=e183] [cursor=pointer]:
+                      - img [ref=e184]
+                  - button "Resize column Run count" [ref=e189]
+                - columnheader [ref=e190]
+            - rowgroup [ref=e191]:
+              - row "Migration - fix PS3 (v4.3) Jun. 12, 2026 10:11:35 wellingtons@intercement.com -- RTR Administrator and RTR Active Responder Windows 214 Open menu" [ref=e192] [cursor=pointer]:
+                - cell "Migration - fix PS3 (v4.3)" [ref=e193]:
+                  - generic [ref=e196]: Migration - fix PS3 (v4.3)
+                - cell "Jun. 12, 2026 10:11:35" [ref=e197]:
+                  - time [ref=e199]: Jun. 12, 2026 10:11:35
+                - cell "wellingtons@intercement.com" [ref=e200]:
+                  - generic [ref=e203]: wellingtons@intercement.com
+                - cell "--" [ref=e204]:
+                  - generic [ref=e207]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e208]:
+                  - generic [ref=e211]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e212]:
+                  - generic [ref=e215]: Windows
+                - cell "214" [ref=e216]:
+                  - generic [ref=e219]: "214"
+                - cell "Open menu" [ref=e220]:
+                  - button "Open menu" [ref=e223]:
+                    - img [ref=e224]
+              - row "Delete_FalconSensor_Windows_file Jun. 1, 2026 13:52:37 wellingtons@intercement.com Remove residual installer c:\\FalconSensor_Windows.exe before Put file (fix 'Destination file already exists') RTR Administrator and RTR Active Responder Windows 0 Open menu" [ref=e230] [cursor=pointer]:
+                - cell "Delete_FalconSensor_Windows_file" [ref=e231]:
+                  - generic [ref=e234]: Delete_FalconSensor_Windows_file
+                - cell "Jun. 1, 2026 13:52:37" [ref=e235]:
+                  - time [ref=e237]: Jun. 1, 2026 13:52:37
+                - cell "wellingtons@intercement.com" [ref=e238]:
+                  - generic [ref=e241]: wellingtons@intercement.com
+                - cell "Remove residual installer c:\\FalconSensor_Windows.exe before Put file (fix 'Destination file already exists')" [ref=e242]:
+                  - generic [ref=e245]: Remove residual installer c:\FalconSensor_Windows.exe before Put file (fix 'Destination file already exists')
+                - cell "RTR Administrator and RTR Active Responder" [ref=e246]:
+                  - generic [ref=e249]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e250]:
+                  - generic [ref=e253]: Windows
+                - cell "0" [ref=e254]:
+                  - generic [ref=e257]: "0"
+                - cell "Open menu" [ref=e258]:
+                  - button "Open menu" [ref=e261]:
+                    - img [ref=e262]
+              - row "Migration_Simple Apr. 10, 2026 12:33:49 wellingtons@intercement.com Script simplificado - apenas executa o instalador com CID e token via API rapida RTR Administrator and RTR Active Responder Windows 0 Open menu" [ref=e268] [cursor=pointer]:
+                - cell "Migration_Simple" [ref=e269]:
+                  - generic [ref=e272]: Migration_Simple
+                - cell "Apr. 10, 2026 12:33:49" [ref=e273]:
+                  - time [ref=e275]: Apr. 10, 2026 12:33:49
+                - cell "wellingtons@intercement.com" [ref=e276]:
+                  - generic [ref=e279]: wellingtons@intercement.com
+                - cell "Script simplificado - apenas executa o instalador com CID e token via API rapida" [ref=e280]:
+                  - generic [ref=e283]: Script simplificado - apenas executa o instalador com CID e token via API rapida
+                - cell "RTR Administrator and RTR Active Responder" [ref=e284]:
+                  - generic [ref=e287]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e288]:
+                  - generic [ref=e291]: Windows
+                - cell "0" [ref=e292]:
+                  - generic [ref=e295]: "0"
+                - cell "Open menu" [ref=e296]:
+                  - button "Open menu" [ref=e299]:
+                    - img [ref=e300]
+              - row "Migration_Recover Apr. 10, 2026 11:25:11 wellingtons@intercement.com Migration script com Action=Recover para hosts sem sensor instalado RTR Administrator and RTR Active Responder Windows 51 Open menu" [ref=e306] [cursor=pointer]:
+                - cell "Migration_Recover" [ref=e307]:
+                  - generic [ref=e310]: Migration_Recover
+                - cell "Apr. 10, 2026 11:25:11" [ref=e311]:
+                  - time [ref=e313]: Apr. 10, 2026 11:25:11
+                - cell "wellingtons@intercement.com" [ref=e314]:
+                  - generic [ref=e317]: wellingtons@intercement.com
+                - cell "Migration script com Action=Recover para hosts sem sensor instalado" [ref=e318]:
+                  - generic [ref=e321]: Migration script com Action=Recover para hosts sem sensor instalado
+                - cell "RTR Administrator and RTR Active Responder" [ref=e322]:
+                  - generic [ref=e325]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e326]:
+                  - generic [ref=e329]: Windows
+                - cell "51" [ref=e330]:
+                  - generic [ref=e333]: "51"
+                - cell "Open menu" [ref=e334]:
+                  - button "Open menu" [ref=e337]:
+                    - img [ref=e338]
+              - row "Restart service Jan. 28, 2026 09:31:05 asilvabetta.ext@intercement.com -- RTR Administrator and RTR Active Responder Linux 28 Open menu" [ref=e344] [cursor=pointer]:
+                - cell "Restart service" [ref=e345]:
+                  - generic [ref=e348]: Restart service
+                - cell "Jan. 28, 2026 09:31:05" [ref=e349]:
+                  - time [ref=e351]: Jan. 28, 2026 09:31:05
+                - cell "asilvabetta.ext@intercement.com" [ref=e352]:
+                  - generic [ref=e355]: asilvabetta.ext@intercement.com
+                - cell "--" [ref=e356]:
+                  - generic [ref=e359]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e360]:
+                  - generic [ref=e363]: RTR Administrator and RTR Active Responder
+                - cell "Linux" [ref=e364]:
+                  - generic [ref=e367]: Linux
+                - cell "28" [ref=e368]:
+                  - generic [ref=e371]: "28"
+                - cell "Open menu" [ref=e372]:
+                  - button "Open menu" [ref=e375]:
+                    - img [ref=e376]
+              - row "Migration Linux Jan. 28, 2026 09:30:49 asilvabetta.ext@intercement.com -- RTR Administrator and RTR Active Responder Linux 269 Open menu" [ref=e382] [cursor=pointer]:
+                - cell "Migration Linux" [ref=e383]:
+                  - generic [ref=e386]: Migration Linux
+                - cell "Jan. 28, 2026 09:30:49" [ref=e387]:
+                  - time [ref=e389]: Jan. 28, 2026 09:30:49
+                - cell "asilvabetta.ext@intercement.com" [ref=e390]:
+                  - generic [ref=e393]: asilvabetta.ext@intercement.com
+                - cell "--" [ref=e394]:
+                  - generic [ref=e397]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e398]:
+                  - generic [ref=e401]: RTR Administrator and RTR Active Responder
+                - cell "Linux" [ref=e402]:
+                  - generic [ref=e405]: Linux
+                - cell "269" [ref=e406]:
+                  - generic [ref=e409]: "269"
+                - cell "Open menu" [ref=e410]:
+                  - button "Open menu" [ref=e413]:
+                    - img [ref=e414]
+              - row "Migration Jan. 20, 2026 15:59:35 asilvabetta.ext@intercement.com -- RTR Administrator and RTR Active Responder Windows 4200 Open menu" [ref=e420] [cursor=pointer]:
+                - cell "Migration" [ref=e421]:
+                  - generic [ref=e424]: Migration
+                - cell "Jan. 20, 2026 15:59:35" [ref=e425]:
+                  - time [ref=e427]: Jan. 20, 2026 15:59:35
+                - cell "asilvabetta.ext@intercement.com" [ref=e428]:
+                  - generic [ref=e431]: asilvabetta.ext@intercement.com
+                - cell "--" [ref=e432]:
+                  - generic [ref=e435]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e436]:
+                  - generic [ref=e439]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e440]:
+                  - generic [ref=e443]: Windows
+                - cell "4200" [ref=e444]:
+                  - generic [ref=e447]: "4200"
+                - cell "Open menu" [ref=e448]:
+                  - button "Open menu" [ref=e451]:
+                    - img [ref=e452]
+              - row "Delete_sensor_file Jan. 20, 2026 11:49:23 asilvabetta.ext@intercement.com -- RTR Administrator and RTR Active Responder Windows 7832 Open menu" [ref=e458] [cursor=pointer]:
+                - cell "Delete_sensor_file" [ref=e459]:
+                  - generic [ref=e462]: Delete_sensor_file
+                - cell "Jan. 20, 2026 11:49:23" [ref=e463]:
+                  - time [ref=e465]: Jan. 20, 2026 11:49:23
+                - cell "asilvabetta.ext@intercement.com" [ref=e466]:
+                  - generic [ref=e469]: asilvabetta.ext@intercement.com
+                - cell "--" [ref=e470]:
+                  - generic [ref=e473]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e474]:
+                  - generic [ref=e477]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e478]:
+                  - generic [ref=e481]: Windows
+                - cell "7832" [ref=e482]:
+                  - generic [ref=e485]: "7832"
+                - cell "Open menu" [ref=e486]:
+                  - button "Open menu" [ref=e489]:
+                    - img [ref=e490]
+              - row "Migracaov3 Dec. 29, 2025 15:11:42 wellingtons@intercement.com -- RTR Administrator and RTR Active Responder Windows 171 Open menu" [ref=e496] [cursor=pointer]:
+                - cell "Migracaov3" [ref=e497]:
+                  - generic [ref=e500]: Migracaov3
+                - cell "Dec. 29, 2025 15:11:42" [ref=e501]:
+                  - time [ref=e503]: Dec. 29, 2025 15:11:42
+                - cell "wellingtons@intercement.com" [ref=e504]:
+                  - generic [ref=e507]: wellingtons@intercement.com
+                - cell "--" [ref=e508]:
+                  - generic [ref=e511]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e512]:
+                  - generic [ref=e515]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e516]:
+                  - generic [ref=e519]: Windows
+                - cell "171" [ref=e520]:
+                  - generic [ref=e523]: "171"
+                - cell "Open menu" [ref=e524]:
+                  - button "Open menu" [ref=e527]:
+                    - img [ref=e528]
+              - row "TesteMigracaov2 Dec. 29, 2025 14:59:17 wellingtons@intercement.com -- RTR Administrator and RTR Active Responder Windows 989 Open menu" [ref=e534] [cursor=pointer]:
+                - cell "TesteMigracaov2" [ref=e535]:
+                  - generic [ref=e538]: TesteMigracaov2
+                - cell "Dec. 29, 2025 14:59:17" [ref=e539]:
+                  - time [ref=e541]: Dec. 29, 2025 14:59:17
+                - cell "wellingtons@intercement.com" [ref=e542]:
+                  - generic [ref=e545]: wellingtons@intercement.com
+                - cell "--" [ref=e546]:
+                  - generic [ref=e549]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e550]:
+                  - generic [ref=e553]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e554]:
+                  - generic [ref=e557]: Windows
+                - cell "989" [ref=e558]:
+                  - generic [ref=e561]: "989"
+                - cell "Open menu" [ref=e562]:
+                  - button "Open menu" [ref=e565]:
+                    - img [ref=e566]
+              - row "DeleteFileSensor Dec. 29, 2025 14:04:39 wellingtons@intercement.com -- RTR Administrator and RTR Active Responder Windows 1362 Open menu" [ref=e572] [cursor=pointer]:
+                - cell "DeleteFileSensor" [ref=e573]:
+                  - generic [ref=e576]: DeleteFileSensor
+                - cell "Dec. 29, 2025 14:04:39" [ref=e577]:
+                  - time [ref=e579]: Dec. 29, 2025 14:04:39
+                - cell "wellingtons@intercement.com" [ref=e580]:
+                  - generic [ref=e583]: wellingtons@intercement.com
+                - cell "--" [ref=e584]:
+                  - generic [ref=e587]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e588]:
+                  - generic [ref=e591]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e592]:
+                  - generic [ref=e595]: Windows
+                - cell "1362" [ref=e596]:
+                  - generic [ref=e599]: "1362"
+                - cell "Open menu" [ref=e600]:
+                  - button "Open menu" [ref=e603]:
+                    - img [ref=e604]
+              - row "Get-UserLogins.ps1 Sep. 24, 2025 18:12:25 wellingtons@intercement.com Listar usuários que logaram na maquina RTR Administrator and RTR Active Responder Windows 9 Open menu" [ref=e610] [cursor=pointer]:
+                - cell "Get-UserLogins.ps1" [ref=e611]:
+                  - generic [ref=e614]: Get-UserLogins.ps1
+                - cell "Sep. 24, 2025 18:12:25" [ref=e615]:
+                  - time [ref=e617]: Sep. 24, 2025 18:12:25
+                - cell "wellingtons@intercement.com" [ref=e618]:
+                  - generic [ref=e621]: wellingtons@intercement.com
+                - cell "Listar usuários que logaram na maquina" [ref=e622]:
+                  - generic [ref=e625]: Listar usuários que logaram na maquina
+                - cell "RTR Administrator and RTR Active Responder" [ref=e626]:
+                  - generic [ref=e629]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e630]:
+                  - generic [ref=e633]: Windows
+                - cell "9" [ref=e634]:
+                  - generic [ref=e637]: "9"
+                - cell "Open menu" [ref=e638]:
+                  - button "Open menu" [ref=e641]:
+                    - img [ref=e642]
+              - row "Listar subredes todas interfaces Aug. 18, 2025 15:03:49 wellingtons@intercement.com Listar subredes de todas interfaces RTR Administrator and RTR Active Responder Windows 8 Open menu" [ref=e648] [cursor=pointer]:
+                - cell "Listar subredes todas interfaces" [ref=e649]:
+                  - generic [ref=e652]: Listar subredes todas interfaces
+                - cell "Aug. 18, 2025 15:03:49" [ref=e653]:
+                  - time [ref=e655]: Aug. 18, 2025 15:03:49
+                - cell "wellingtons@intercement.com" [ref=e656]:
+                  - generic [ref=e659]: wellingtons@intercement.com
+                - cell "Listar subredes de todas interfaces" [ref=e660]:
+                  - generic [ref=e663]: Listar subredes de todas interfaces
+                - cell "RTR Administrator and RTR Active Responder" [ref=e664]:
+                  - generic [ref=e667]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e668]:
+                  - generic [ref=e671]: Windows
+                - cell "8" [ref=e672]:
+                  - generic [ref=e675]: "8"
+                - cell "Open menu" [ref=e676]:
+                  - button "Open menu" [ref=e679]:
+                    - img [ref=e680]
+              - row "update Firefox Jul. 14, 2025 17:23:14 wellingtons@intercement.com -- RTR Administrator and RTR Active Responder Windows 19355 Open menu" [ref=e686] [cursor=pointer]:
+                - cell "update Firefox" [ref=e687]:
+                  - generic [ref=e690]: update Firefox
+                - cell "Jul. 14, 2025 17:23:14" [ref=e691]:
+                  - time [ref=e693]: Jul. 14, 2025 17:23:14
+                - cell "wellingtons@intercement.com" [ref=e694]:
+                  - generic [ref=e697]: wellingtons@intercement.com
+                - cell "--" [ref=e698]:
+                  - generic [ref=e701]: "--"
+                - cell "RTR Administrator and RTR Active Responder" [ref=e702]:
+                  - generic [ref=e705]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e706]:
+                  - generic [ref=e709]: Windows
+                - cell "19355" [ref=e710]:
+                  - generic [ref=e713]: "19355"
+                - cell "Open menu" [ref=e714]:
+                  - button "Open menu" [ref=e717]:
+                    - img [ref=e718]
+              - row "Remove - GPO May 8, 2025 16:26:00 joao.cezar.intercement@shieldsec.com.br Script de remoção de GPO nos grupos da áfrica. RTR Administrator and RTR Active Responder Windows 10871 Open menu" [ref=e724] [cursor=pointer]:
+                - cell "Remove - GPO" [ref=e725]:
+                  - generic [ref=e728]: Remove - GPO
+                - cell "May 8, 2025 16:26:00" [ref=e729]:
+                  - time [ref=e731]: May 8, 2025 16:26:00
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e732]:
+                  - generic [ref=e735]: joao.cezar.intercement@shieldsec.com.br
+                - cell "Script de remoção de GPO nos grupos da áfrica." [ref=e736]:
+                  - generic [ref=e739]: Script de remoção de GPO nos grupos da áfrica.
+                - cell "RTR Administrator and RTR Active Responder" [ref=e740]:
+                  - generic [ref=e743]: RTR Administrator and RTR Active Responder
+                - cell "Windows" [ref=e744]:
+                  - generic [ref=e747]: Windows
+                - cell "10871" [ref=e748]:
+                  - generic [ref=e751]: "10871"
+                - cell "Open menu" [ref=e752]:
+                  - button "Open menu" [ref=e755]:
+                    - img [ref=e756]
+              - row "Troca de Senha Admin Local Jan. 17, 2025 13:30:04 ebachiega@intercement.com -- RTR Administrator Windows 0 Open menu" [ref=e762] [cursor=pointer]:
+                - cell "Troca de Senha Admin Local" [ref=e763]:
+                  - generic [ref=e766]: Troca de Senha Admin Local
+                - cell "Jan. 17, 2025 13:30:04" [ref=e767]:
+                  - time [ref=e769]: Jan. 17, 2025 13:30:04
+                - cell "ebachiega@intercement.com" [ref=e770]:
+                  - generic [ref=e773]: ebachiega@intercement.com
+                - cell "--" [ref=e774]:
+                  - generic [ref=e777]: "--"
+                - cell "RTR Administrator" [ref=e778]:
+                  - generic [ref=e781]: RTR Administrator
+                - cell "Windows" [ref=e782]:
+                  - generic [ref=e785]: Windows
+                - cell "0" [ref=e786]:
+                  - generic [ref=e789]: "0"
+                - cell "Open menu" [ref=e790]:
+                  - button "Open menu" [ref=e793]:
+                    - img [ref=e794]
+              - row "Troca de Senha Admin Local Jan. 17, 2025 13:30:04 ebachiega@intercement.com -- RTR Administrator Windows 0 Open menu" [ref=e800] [cursor=pointer]:
+                - cell "Troca de Senha Admin Local" [ref=e801]:
+                  - generic [ref=e804]: Troca de Senha Admin Local
+                - cell "Jan. 17, 2025 13:30:04" [ref=e805]:
+                  - time [ref=e807]: Jan. 17, 2025 13:30:04
+                - cell "ebachiega@intercement.com" [ref=e808]:
+                  - generic [ref=e811]: ebachiega@intercement.com
+                - cell "--" [ref=e812]:
+                  - generic [ref=e815]: "--"
+                - cell "RTR Administrator" [ref=e816]:
+                  - generic [ref=e819]: RTR Administrator
+                - cell "Windows" [ref=e820]:
+                  - generic [ref=e823]: Windows
+                - cell "0" [ref=e824]:
+                  - generic [ref=e827]: "0"
+                - cell "Open menu" [ref=e828]:
+                  - button "Open menu" [ref=e831]:
+                    - img [ref=e832]
+              - row "Uninstall Jan. 2, 2025 17:05:05 joao.cezar.intercement@shieldsec.com.br Script de desinstalação RTR Administrator Windows 11609 Open menu" [ref=e838] [cursor=pointer]:
+                - cell "Uninstall" [ref=e839]:
+                  - generic [ref=e842]: Uninstall
+                - cell "Jan. 2, 2025 17:05:05" [ref=e843]:
+                  - time [ref=e845]: Jan. 2, 2025 17:05:05
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e846]:
+                  - generic [ref=e849]: joao.cezar.intercement@shieldsec.com.br
+                - cell "Script de desinstalação" [ref=e850]:
+                  - generic [ref=e853]: Script de desinstalação
+                - cell "RTR Administrator" [ref=e854]:
+                  - generic [ref=e857]: RTR Administrator
+                - cell "Windows" [ref=e858]:
+                  - generic [ref=e861]: Windows
+                - cell "11609" [ref=e862]:
+                  - generic [ref=e865]: "11609"
+                - cell "Open menu" [ref=e866]:
+                  - button "Open menu" [ref=e869]:
+                    - img [ref=e870]
+              - row "Start-Process Dec. 4, 2024 08:22:55 joao.cezar.intercement@shieldsec.com.br -- Only joao.cezar.intercement@shieldsec.com.br Windows 0 Open menu" [ref=e876] [cursor=pointer]:
+                - cell "Start-Process" [ref=e877]:
+                  - generic [ref=e880]: Start-Process
+                - cell "Dec. 4, 2024 08:22:55" [ref=e881]:
+                  - time [ref=e883]: Dec. 4, 2024 08:22:55
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e884]:
+                  - generic [ref=e887]: joao.cezar.intercement@shieldsec.com.br
+                - cell "--" [ref=e888]:
+                  - generic [ref=e891]: "--"
+                - cell "Only joao.cezar.intercement@shieldsec.com.br" [ref=e892]:
+                  - generic [ref=e895]: Only joao.cezar.intercement@shieldsec.com.br
+                - cell "Windows" [ref=e896]:
+                  - generic [ref=e899]: Windows
+                - cell "0" [ref=e900]:
+                  - generic [ref=e903]: "0"
+                - cell "Open menu" [ref=e904]:
+                  - button "Open menu" [ref=e907]:
+                    - img [ref=e908]
+              - row "Uninstall script Oct. 10, 2024 10:30:13 joao.cezar.intercement@shieldsec.com.br -- RTR Administrator Windows 0 Open menu" [ref=e914] [cursor=pointer]:
+                - cell "Uninstall script" [ref=e915]:
+                  - generic [ref=e918]: Uninstall script
+                - cell "Oct. 10, 2024 10:30:13" [ref=e919]:
+                  - time [ref=e921]: Oct. 10, 2024 10:30:13
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e922]:
+                  - generic [ref=e925]: joao.cezar.intercement@shieldsec.com.br
+                - cell "--" [ref=e926]:
+                  - generic [ref=e929]: "--"
+                - cell "RTR Administrator" [ref=e930]:
+                  - generic [ref=e933]: RTR Administrator
+                - cell "Windows" [ref=e934]:
+                  - generic [ref=e937]: Windows
+                - cell "0" [ref=e938]:
+                  - generic [ref=e941]: "0"
+                - cell "Open menu" [ref=e942]:
+                  - button "Open menu" [ref=e945]:
+                    - img [ref=e946]
+          - navigation "Table pagination" [ref=e952]:
+            - generic [ref=e953]:
+              - generic [ref=e954]: 20 results (1-20 shown)
+              - generic [ref=e956]:
+                - generic [ref=e957]: Items per page
+                - button "Items per page 50" [ref=e959] [cursor=pointer]:
+                  - generic [ref=e961]: "50"
+                  - img [ref=e962]
+            - generic [ref=e964]:
+              - generic [ref=e965]: Page 1 of 1
+              - generic [ref=e966]:
+                - button "Previous page" [disabled] [ref=e967]:
+                  - img [ref=e968]
+                - button "Next page" [disabled] [ref=e970]:
+                  - img [ref=e971]
+        - dialog "Migration - fix PS3 (v4.3)" [ref=e975]:
+          - generic [ref=e978]:
+            - heading "Migration - fix PS3 (v4.3)" [active] [level=2] [ref=e979]:
+              - generic [ref=e981]: Migration - fix PS3 (v4.3)
+            - button "Close" [ref=e983] [cursor=pointer]:
+              - img [ref=e984]
+          - generic [ref=e989]:
+            - generic [ref=e991]:
+              - term [ref=e992]: Last updated
+              - definition [ref=e993]:
+                - time [ref=e994]:
+                  - generic [ref=e996]: Jun. 12, 2026 10:11:35
+            - generic [ref=e998]:
+              - term [ref=e999]: Created on
+              - definition [ref=e1000]:
+                - time [ref=e1001]:
+                  - generic [ref=e1003]: May 29, 2026 12:40:31
+            - generic [ref=e1005]:
+              - term [ref=e1006]: Description
+              - definition [ref=e1007]: "--"
+            - generic [ref=e1008]:
+              - term [ref=e1009]: Platform
+              - definition [ref=e1010]:
+                - generic [ref=e1011]:
+                  - img [ref=e1012]
+                  - generic [ref=e1015]: Windows
+            - generic [ref=e1017]:
+              - term [ref=e1018]: Shell type
+              - definition [ref=e1019]:
+                - generic [ref=e1021]: PowerShell
+            - generic [ref=e1023]:
+              - term [ref=e1024]: Access
+              - definition [ref=e1025]:
+                - generic [ref=e1027]: RTR Administrator and RTR Active Responder
+            - generic [ref=e1029]:
+              - term [ref=e1030]: Shared with workflows
+              - definition [ref=e1031]:
+                - img [ref=e1032]
+                - text: "Yes"
+            - generic [ref=e1034]:
+              - term [ref=e1035]: Script content
+              - definition [ref=e1036]:
+                - generic [ref=e1037]:
+                  - button "Copy to clipboard" [ref=e1038] [cursor=pointer]:
+                    - img [ref=e1039]
+                  - generic [ref=e1042]:
+                    - textbox [disabled] [ref=e1043]
+                    - generic [ref=e1048]:
+                      - generic [ref=e1049]:
+                        - generic [ref=e1050]: "1"
+                        - text: <#
+                      - generic [ref=e1051]:
+                        - generic [ref=e1052]: "2"
+                        - text: .SYNOPSIS
+                      - generic [ref=e1054]: "3"
+                      - generic [ref=e1055]:
+                        - generic [ref=e1056]: "4"
+                        - text: Uninstall and re-install the Falcon Sensor to the same or different CIDs, and Clouds, recover borken installs (best effort),
+                      - generic [ref=e1057]:
+                        - generic [ref=e1058]: "5"
+                        - text: uninstall sensor using RTR or by standard PowerShell with privileged execution.
+                      - generic [ref=e1059]:
+                        - generic [ref=e1060]: "6"
+                        - text: PS v3 or higher required
+                      - generic [ref=e1061]:
+                        - generic [ref=e1062]: "7"
+                        - text: TLS 1.2 required
+                      - generic [ref=e1063]:
+                        - generic [ref=e1064]: "8"
+                        - text: .NOTES
+                      - generic [ref=e1065]:
+                        - generic [ref=e1066]: "9"
+                        - text: "Version: 4.2"
+                      - generic [ref=e1067]:
+                        - generic [ref=e1068]: "10"
+                        - text: "Authors: Betta"
+                      - generic [ref=e1069]:
+                        - generic [ref=e1070]: "11"
+                        - text: "Last Updater: Betta"
+                      - generic [ref=e1071]:
+                        - generic [ref=e1072]: "12"
+                        - text: "Creation Date: 2021-03-20"
+                      - generic [ref=e1073]:
+                        - generic [ref=e1074]: "13"
+                        - text: "Update Date: 2022-11-18"
+                      - generic [ref=e1075]:
+                        - generic [ref=e1076]: "14"
+                        - text: "Purpose/Change: Initial version"
+                      - generic [ref=e1077]:
+                        - generic [ref=e1078]: "15"
+                        - text: "Usage: Use at your own risk. While all efforts have been made to ensure this script works as expected, you should test"
+                      - generic [ref=e1079]:
+                        - generic [ref=e1080]: "16"
+                        - text: in your own environment. This script uses security details that could allow bypass of sensor security controls, and
+                      - generic [ref=e1081]:
+                        - generic [ref=e1082]: "17"
+                        - text: availability should be controlled.
+                      - generic [ref=e1083]:
+                        - generic [ref=e1084]: "18"
+                        - text: "Reference: To create the API client and secrets required please follow the below support article."
+                      - generic [ref=e1085]:
+                        - generic [ref=e1086]: "19"
+                        - text: https://supportportal.crowdstrike.com/s/article/How-to-Retrieve-an-Uninstall-Token-When-a-Host-Has-Aged-Out-of-the-Falcon-Console
+                      - generic [ref=e1087]:
+                        - generic [ref=e1088]: "20"
+                        - text: "Requirements:"
+                      - generic [ref=e1089]:
+                        - generic [ref=e1090]: "21"
+                        - text: Falcon Administrator role required for Created API access
+                      - generic [ref=e1091]:
+                        - generic [ref=e1092]: "22"
+                        - text: PowerShell v3 or higher
+                      - generic [ref=e1093]:
+                        - generic [ref=e1094]: "23"
+                        - text: TLS 1.2 minimum
+                      - generic [ref=e1095]:
+                        - generic [ref=e1096]: "24"
+                        - text: Sign the script, or execute with bypass
+                      - generic [ref=e1098]: "25"
+                      - generic [ref=e1100]: "26"
+                      - generic [ref=e1101]:
+                        - generic [ref=e1102]: "27"
+                        - text: .DESCRIPTION
+                      - generic [ref=e1103]:
+                        - generic [ref=e1104]: "28"
+                        - text: Uninstall and re-install the Falcon Sensor using RTR or PowerShell via an automation process.
+                      - generic [ref=e1105]:
+                        - generic [ref=e1106]: "29"
+                        - text: "Privileged escalation of powershell required. One way to do this is:"
+                      - generic [ref=e1107]:
+                        - generic [ref=e1108]: "30"
+                        - text: powershell -ep Bypass .\ReplaceFalcon.ps1
+                      - generic [ref=e1109]:
+                        - generic [ref=e1110]: "31"
+                        - text: Uninstallation token is obtained via reveal-uninstall-token API call to the source cloud.
+                      - generic [ref=e1111]:
+                        - generic [ref=e1112]: "32"
+                        - text: Installatin package will be downloaded via download-installer API call to the destination cloud.
+                      - generic [ref=e1114]: "33"
+                      - generic [ref=e1115]:
+                        - generic [ref=e1116]: "34"
+                        - text: .PARAMETER Action
+                      - generic [ref=e1117]:
+                        - generic [ref=e1118]: "35"
+                        - text: "Define action to be used. Valid options: 'Migrate','Recover','Uninstall'"
+                      - generic [ref=e1120]: "36"
+                      - generic [ref=e1121]:
+                        - generic [ref=e1122]: "37"
+                        - text: .PARAMETER SourceId
+                      - generic [ref=e1123]:
+                        - generic [ref=e1124]: "38"
+                        - text: OAuth2 API Client Id from the source tenant.
+                      - generic [ref=e1126]: "39"
+                      - generic [ref=e1127]:
+                        - generic [ref=e1128]: "40"
+                        - text: .PARAMETER SourceSecret
+                      - generic [ref=e1129]:
+                        - generic [ref=e1130]: "41"
+                        - text: OAuth2 API Client Secret from the source tenant.
+                      - generic [ref=e1132]: "42"
+                      - generic [ref=e1133]:
+                        - generic [ref=e1134]: "43"
+                        - text: .PARAMETER DestinationId
+                      - generic [ref=e1135]:
+                        - generic [ref=e1136]: "44"
+                        - text: OAuth2 API Client Id from the destination tenant.
+                      - generic [ref=e1138]: "45"
+                      - generic [ref=e1139]:
+                        - generic [ref=e1140]: "46"
+                        - text: .PARAMETER DestinationSecret
+                      - generic [ref=e1141]:
+                        - generic [ref=e1142]: "47"
+                        - text: OAuth2 API Client Secret from the destination tenant.
+                      - generic [ref=e1144]: "48"
+                      - generic [ref=e1145]:
+                        - generic [ref=e1146]: "49"
+                        - text: .PARAMETER FromCloud
+                      - generic [ref=e1147]:
+                        - generic [ref=e1148]: "50"
+                        - text: Specifies the source Cloud. If you don't specify the script will try to autodiscover.
+                      - generic [ref=e1149]:
+                        - generic [ref=e1150]: "51"
+                        - text: "'eu-1' = https://api.eu-1.crowdstrike.com"
+                      - generic [ref=e1151]:
+                        - generic [ref=e1152]: "52"
+                        - text: "'us-1' = https://api.crowdstrike.com"
+                      - generic [ref=e1153]:
+                        - generic [ref=e1154]: "53"
+                        - text: "'us-2' = https://api.us-2.crowdstrike.com"
+                      - generic [ref=e1155]:
+                        - generic [ref=e1156]: "54"
+                        - text: "'us-gov-1' = https://api.laggar.gcw.crowdstrike.com"
+                      - generic [ref=e1158]: "55"
+                      - generic [ref=e1159]:
+                        - generic [ref=e1160]: "56"
+                        - text: .PARAMETER ToCloud
+                      - generic [ref=e1161]:
+                        - generic [ref=e1162]: "57"
+                        - text: Specifies the destination Cloud.
+                      - generic [ref=e1163]:
+                        - generic [ref=e1164]: "58"
+                        - text: See list above
+                      - generic [ref=e1166]: "59"
+                      - generic [ref=e1167]:
+                        - generic [ref=e1168]: "60"
+                        - text: .PARAMETER InstallerPath
+                      - generic [ref=e1169]:
+                        - generic [ref=e1170]: "61"
+                        - text: Specifies installation file package path. Change to match your environment. If file not present, it will download from the cloud.
+                      - generic [ref=e1172]: "62"
+                      - generic [ref=e1173]:
+                        - generic [ref=e1174]: "63"
+                        - text: .PARAMETER InstallArgs
+                      - generic [ref=e1175]:
+                        - generic [ref=e1176]: "64"
+                        - text: Specifies installation arguments. Use Recommended options.
+                      - generic [ref=e1178]: "65"
+                      - generic [ref=e1179]:
+                        - generic [ref=e1180]: "66"
+                        - text: .PARAMETER SensorProxyCheck
+                      - generic [ref=e1181]:
+                        - generic [ref=e1182]: "67"
+                        - text: Check if the current installation have proxy configuration and if the InstallArgs have it as well.
+                      - generic [ref=e1184]: "68"
+                      - generic [ref=e1185]:
+                        - generic [ref=e1186]: "69"
+                        - text: .PARAMETER KeepSensorConfiguration
+                      - generic [ref=e1187]:
+                        - generic [ref=e1188]: "70"
+                        - text: Keep sensor configuration such as PROXY, TAG, modules.
+                      - generic [ref=e1190]: "71"
+                      - generic [ref=e1191]:
+                        - generic [ref=e1192]: "72"
+                        - text: .PARAMETER BulkToken
+                      - generic [ref=e1193]:
+                        - generic [ref=e1194]: "73"
+                        - text: Specifies maitenance token to be used.
+                      - generic [ref=e1196]: "74"
+                      - generic [ref=e1197]:
+                        - generic [ref=e1198]: "75"
+                        - text: .PARAMETER CID
+                      - generic [ref=e1199]:
+                        - generic [ref=e1200]: "76"
+                        - text: Specifies destination CID with checksum. Obtained on sensor download page.
+                      - generic [ref=e1202]: "77"
+                      - generic [ref=e1203]:
+                        - generic [ref=e1204]: "78"
+                        - text: .PARAMETER Hash
+                      - generic [ref=e1205]:
+                        - generic [ref=e1206]: "79"
+                        - text: Specifies the installation package hash (SHA256) of the Sensor version you wish to install. Obtained on sensor download page.
+                      - generic [ref=e1208]: "80"
+                      - generic [ref=e1209]:
+                        - generic [ref=e1210]: "81"
+                        - text: .PARAMETER AuditMessage
+                      - generic [ref=e1211]:
+                        - generic [ref=e1212]: "82"
+                        - text: Add a custom message for audit records in the Falcon UI.
+                      - generic [ref=e1214]: "83"
+                      - generic [ref=e1215]:
+                        - generic [ref=e1216]: "84"
+                        - text: .PARAMETER Proxy
+                      - generic [ref=e1217]:
+                        - generic [ref=e1218]: "85"
+                        - text: Set proxy to be used by this script.
+                      - generic [ref=e1219]:
+                        - generic [ref=e1220]: "86"
+                        - text: "#>"
+                      - generic [ref=e1221]:
+                        - generic [ref=e1222]: "87"
+                        - text: "<# ------------------- Begin Editable Region. -------------- #>"
+                      - generic [ref=e1224]: "88"
+                      - generic [ref=e1225]:
+                        - generic [ref=e1226]: "89"
+                        - text: "[CmdletBinding()]"
+                      - generic [ref=e1227]:
+                        - generic [ref=e1228]: "90"
+                        - text: param(
+                      - generic [ref=e1229]:
+                        - generic [ref=e1230]: "91"
+                        - text: "[Parameter(Mandatory=$false)]"
+                      - generic [ref=e1231]:
+                        - generic [ref=e1232]: "92"
+                        - text: "[ValidateSet('Migrate','Recover','Uninstall',IgnoreCase=$false)]"
+                      - generic [ref=e1233]:
+                        - generic [ref=e1234]: "93"
+                        - text: "[string]"
+                      - generic [ref=e1235]:
+                        - generic [ref=e1236]: "94"
+                        - text: $Action = 'Migrate',
+                      - generic [ref=e1238]: "95"
+                      - generic [ref=e1239]:
+                        - generic [ref=e1240]: "96"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1241]:
+                        - generic [ref=e1242]: "97"
+                        - text: "[string]"
+                      - generic [ref=e1243]:
+                        - generic [ref=e1244]: "98"
+                        - text: $SourceId = '91ddf80501f44d698ae6f42764377fea',
+                      - generic [ref=e1246]: "99"
+                      - generic [ref=e1247]:
+                        - generic [ref=e1248]: "100"
+                        - generic [ref=e1249]: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1250]:
+                        - generic [ref=e1251]: "101"
+                        - text: "[string]"
+                      - generic [ref=e1252]:
+                        - generic [ref=e1253]: "102"
+                        - text: $SourceSecret = '1T8fwtvHVZ2g3Ub5xOqrmLMBy9e6c0CFEioJ74ha',
+                      - generic [ref=e1255]: "103"
+                      - generic [ref=e1256]:
+                        - generic [ref=e1257]: "104"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1258]:
+                        - generic [ref=e1259]: "105"
+                        - text: "[string]"
+                      - generic [ref=e1260]:
+                        - generic [ref=e1261]: "106"
+                        - text: $DestinationId = '1d1fb061807c4d1784d73d673eb796dc',
+                      - generic [ref=e1262]:
+                        - generic [ref=e1263]: "107"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1264]:
+                        - generic [ref=e1265]: "108"
+                        - text: "[string]"
+                      - generic [ref=e1266]:
+                        - generic [ref=e1267]: "109"
+                        - text: $DestinationSecret = 'omuX8CJfF4POe0nvRiWI217t6bTr3QwkDZc9Uxp5',
+                      - generic [ref=e1269]: "110"
+                      - generic [ref=e1270]:
+                        - generic [ref=e1271]: "111"
+                        - text: "[ValidateSet('eu-1', 'us-1', 'us-2', 'us-gov-1')]"
+                      - generic [ref=e1272]:
+                        - generic [ref=e1273]: "112"
+                        - text: "[string]"
+                      - generic [ref=e1274]:
+                        - generic [ref=e1275]: "113"
+                        - text: $FromCloud = 'us-2',
+                      - generic [ref=e1277]: "114"
+                      - generic [ref=e1278]:
+                        - generic [ref=e1279]: "115"
+                        - text: "[ValidateSet('eu-1', 'us-1', 'us-2', 'us-gov-1')]"
+                      - generic [ref=e1280]:
+                        - generic [ref=e1281]: "116"
+                        - text: "[string]"
+                      - generic [ref=e1282]:
+                        - generic [ref=e1283]: "117"
+                        - text: $ToCloud = 'us-2',
+                      - generic [ref=e1285]: "118"
+                      - generic [ref=e1286]:
+                        - generic [ref=e1287]: "119"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1288]:
+                        - generic [ref=e1289]: "120"
+                        - text: "[string]"
+                      - generic [ref=e1290]:
+                        - generic [ref=e1291]: "121"
+                        - text: $InstallerPath = 'C:\FalconSensor_Win.exe',
+                      - generic [ref=e1293]: "122"
+                      - generic [ref=e1294]:
+                        - generic [ref=e1295]: "123"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1296]:
+                        - generic [ref=e1297]: "124"
+                        - text: "[string]"
+                      - generic [ref=e1298]:
+                        - generic [ref=e1299]: "125"
+                        - text: $InstallArgs = '/install /quiet /norestart ProvNoWait=1',
+                      - generic [ref=e1301]: "126"
+                      - generic [ref=e1302]:
+                        - generic [ref=e1303]: "127"
+                        - text: "[Parameter(Mandatory=$false)]"
+                      - generic [ref=e1304]:
+                        - generic [ref=e1305]: "128"
+                        - text: "[ValidateNotNullOrEmpty()]"
+                      - generic [ref=e1306]:
+                        - generic [ref=e1307]: "129"
+                        - text: "[ValidateSet($false,$true)]"
+                      - generic [ref=e1308]:
+                        - generic [ref=e1309]: "130"
+                        - text: $SensorProxyCheck = $true,
+                      - generic [ref=e1311]: "131"
+                      - generic [ref=e1312]:
+                        - generic [ref=e1313]: "132"
+                        - text: "[Parameter(Mandatory=$false)]"
+                      - generic [ref=e1314]:
+                        - generic [ref=e1315]: "133"
+                        - text: "[ValidateNotNullOrEmpty()]"
+                      - generic [ref=e1316]:
+                        - generic [ref=e1317]: "134"
+                        - text: "[ValidateSet($false,$true)]"
+                      - generic [ref=e1318]:
+                        - generic [ref=e1319]: "135"
+                        - text: $KeepSensorConfiguration = $true,
+                      - generic [ref=e1321]: "136"
+                      - generic [ref=e1322]:
+                        - generic [ref=e1323]: "137"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1324]:
+                        - generic [ref=e1325]: "138"
+                        - text: "[string]"
+                      - generic [ref=e1326]:
+                        - generic [ref=e1327]: "139"
+                        - text: $BulkToken = '',
+                      - generic [ref=e1329]: "140"
+                      - generic [ref=e1330]:
+                        - generic [ref=e1331]: "141"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1332]:
+                        - generic [ref=e1333]: "142"
+                        - text: "[string]"
+                      - generic [ref=e1334]:
+                        - generic [ref=e1335]: "143"
+                        - text: $CID = '',
+                      - generic [ref=e1337]: "144"
+                      - generic [ref=e1339]: "145"
+                      - generic [ref=e1340]:
+                        - generic [ref=e1341]: "146"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1342]:
+                        - generic [ref=e1343]: "147"
+                        - text: "[string]"
+                      - generic [ref=e1344]:
+                        - generic [ref=e1345]: "148"
+                        - text: $Hash = '6c9cc6d975c4260b11f3e663305045dafc9529430ab1ef155dce8354fd26bcb8',
+                      - generic [ref=e1347]: "149"
+                      - generic [ref=e1348]:
+                        - generic [ref=e1349]: "150"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1350]:
+                        - generic [ref=e1351]: "151"
+                        - text: "[string]"
+                      - generic [ref=e1352]:
+                        - generic [ref=e1353]: "152"
+                        - text: $AuditMessage = 'ReplaceFalcon Real-Time Response script',
+                      - generic [ref=e1355]: "153"
+                      - generic [ref=e1356]:
+                        - generic [ref=e1357]: "154"
+                        - text: "[Parameter(Mandatory = $false)]"
+                      - generic [ref=e1358]:
+                        - generic [ref=e1359]: "155"
+                        - text: "[string]"
+                      - generic [ref=e1360]:
+                        - generic [ref=e1361]: "156"
+                        - text: $Proxy = ''
+                      - generic [ref=e1362]:
+                        - generic [ref=e1363]: "157"
+                        - text: )
+                      - generic [ref=e1364]:
+                        - generic [ref=e1365]: "158"
+                        - text: "<# ---------------- END Editable Region. ----------------- #>"
+                      - generic [ref=e1366]:
+                        - generic [ref=e1367]: "159"
+                        - text: "begin {"
+                      - generic [ref=e1368]:
+                        - generic [ref=e1369]: "160"
+                        - text: if ($PSVersionTable.PSVersion -lt '3.0')
+                      - generic [ref=e1370]:
+                        - generic [ref=e1371]: "161"
+                        - text: "{ throw \"This script requires a miniumum PowerShell 3.0\" }"
+                      - generic [ref=e1372]:
+                        - generic [ref=e1373]: "162"
+                        - text: "if ($null -eq $PSDefaultParameterValues) { $PSDefaultParameterValues = @{} }"
+                      - generic [ref=e1374]:
+                        - generic [ref=e1375]: "163"
+                        - text: $ConfirmPreference = 'None'
+                      - generic [ref=e1376]:
+                        - generic [ref=e1377]: "164"
+                        - text: $ProgressPreference = 'SilentlyContinue'
+                      - generic [ref=e1378]:
+                        - generic [ref=e1379]: "165"
+                        - text: $PSDefaultParameterValues['Invoke-WebRequest:UseBasicParsing'] = $true
+                      - generic [ref=e1380]:
+                        - generic [ref=e1381]: "166"
+                        - text: "function Get-Sha256Hash {"
+                      - generic [ref=e1382]:
+                        - generic [ref=e1383]: "167"
+                        - text: param([string]$Path)
+                      - generic [ref=e1384]:
+                        - generic [ref=e1385]: "168"
+                        - text: $sha = [System.Security.Cryptography.SHA256]::Create()
+                      - generic [ref=e1386]:
+                        - generic [ref=e1387]: "169"
+                        - text: "try {"
+                      - generic [ref=e1388]:
+                        - generic [ref=e1389]: "170"
+                        - text: $stream = [System.IO.File]::OpenRead($Path)
+                      - generic [ref=e1390]:
+                        - generic [ref=e1391]: "171"
+                        - text: "try {"
+                      - generic [ref=e1392]:
+                        - generic [ref=e1393]: "172"
+                        - text: "(-join ($sha.ComputeHash($stream) | ForEach-Object { $_.ToString(\"x2\") }))"
+                      - generic [ref=e1394]:
+                        - generic [ref=e1395]: "173"
+                        - text: "} finally { $stream.Close() }"
+                      - generic [ref=e1396]:
+                        - generic [ref=e1397]: "174"
+                        - text: "} finally { $sha.Dispose() }"
+                      - generic [ref=e1398]:
+                        - generic [ref=e1399]: "175"
+                        - text: "}"
+                      - generic [ref=e1400]:
+                        - generic [ref=e1401]: "176"
+                        - text: "if (!([Net.ServicePointManager]::SecurityProtocol -match 'Tls12')) {"
+                      - generic [ref=e1402]:
+                        - generic [ref=e1403]: "177"
+                        - text: "if (([enum]::GetNames([Net.SecurityProtocolType]) -contains [Net.SecurityProtocolType]::Tls12)) {"
+                      - generic [ref=e1404]:
+                        - generic [ref=e1405]: "178"
+                        - text: "[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12"
+                      - generic [ref=e1406]:
+                        - generic [ref=e1407]: "179"
+                        - text: "} else {"
+                      - generic [ref=e1408]:
+                        - generic [ref=e1409]: "180"
+                        - text: throw "Unable to use Tls12. Please review .NET and PowerShell requirenments."
+                      - generic [ref=e1410]:
+                        - generic [ref=e1411]: "181"
+                        - text: "}"
+                      - generic [ref=e1412]:
+                        - generic [ref=e1413]: "182"
+                        - text: "}"
+                      - generic [ref=e1415]: "183"
+                      - generic [ref=e1416]:
+                        - generic [ref=e1417]: "184"
+                        - text: "# Proxy value from registry"
+                      - generic [ref=e1418]:
+                        - generic [ref=e1419]: "185"
+                        - text: "if ((Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name CsProxyHostname -ErrorAction SilentlyContinue) -or (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name CsProxyHostname -ErrorAction SilentlyContinue)) {"
+                      - generic [ref=e1420]:
+                        - generic [ref=e1421]: "186"
+                        - text: "if ($KeepSensorConfiguration) {"
+                      - generic [ref=e1422]:
+                        - generic [ref=e1423]: "187"
+                        - text: "if (Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name CsProxyHostname -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1424]:
+                        - generic [ref=e1425]: "188"
+                        - text: $csproxyname = (Get-ItemProperty ("HKLM:\SYSTEM\CurrentControlSet\Services\CSAgent\Sim") -Name CsProxyHostname -ErrorAction SilentlyContinue | Select -ExpandProperty CsProxyHostname) -join ','
+                      - generic [ref=e1426]:
+                        - generic [ref=e1427]: "189"
+                        - text: "$csproxyname = ($csproxyname.Split(\",\",[System.StringSplitOptions]::RemoveEmptyEntries) | ?{$_ -gt '0'} | ForEach{[char][int]\"$($_)\"}) -join ''"
+                      - generic [ref=e1428]:
+                        - generic [ref=e1429]: "190"
+                        - text: "} elseif (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name CsProxyHostname -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1430]:
+                        - generic [ref=e1431]: "191"
+                        - text: "$csproxyname = (Get-ItemProperty -Path 'HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default' -ErrorAction Stop).CsProxyHostname"
+                      - generic [ref=e1432]:
+                        - generic [ref=e1433]: "192"
+                        - text: "}"
+                      - generic [ref=e1434]:
+                        - generic [ref=e1435]: "193"
+                        - text: "if ($InstallArgs -match 'APP_PROXYNAME=(\\w|\\.)+($|\\s)') {"
+                      - generic [ref=e1436]:
+                        - generic [ref=e1437]: "194"
+                        - text: $InstallArgs = $InstallArgs -replace 'APP_PROXYNAME=(?<hostname>(\w|\.)+)',"APP_PROXYNAME=$csproxyname"
+                      - generic [ref=e1438]:
+                        - generic [ref=e1439]: "195"
+                        - text: "} else {"
+                      - generic [ref=e1440]:
+                        - generic [ref=e1441]: "196"
+                        - text: $InstallArgs += " APP_PROXYNAME=$csproxyname"
+                      - generic [ref=e1442]:
+                        - generic [ref=e1443]: "197"
+                        - text: "}"
+                      - generic [ref=e1444]:
+                        - generic [ref=e1445]: "198"
+                        - text: "}"
+                      - generic [ref=e1446]:
+                        - generic [ref=e1447]: "199"
+                        - text: "if ($SensorProxyCheck -and !($InstallArgs -match 'APP_PROXYNAME=(\\w|\\.)+($|\\s)')) {"
+                      - generic [ref=e1448]:
+                        - generic [ref=e1449]: "200"
+                        - text: "throw \"Please review APP_PROXYNAME declaration from your `$InstallArgs.\""
+                      - generic [ref=e1450]:
+                        - generic [ref=e1451]: "201"
+                        - text: "}"
+                      - generic [ref=e1452]:
+                        - generic [ref=e1453]: "202"
+                        - text: "}"
+                      - generic [ref=e1454]:
+                        - generic [ref=e1455]: "203"
+                        - text: "if ((Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name CsProxyPort -ErrorAction SilentlyContinue) -or (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name CsProxyPort -ErrorAction SilentlyContinue)) {"
+                      - generic [ref=e1456]:
+                        - generic [ref=e1457]: "204"
+                        - text: "if ($KeepSensorConfiguration) {"
+                      - generic [ref=e1458]:
+                        - generic [ref=e1459]: "205"
+                        - text: "if (Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name CsProxyPort -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1460]:
+                        - generic [ref=e1461]: "206"
+                        - text: $csproxyport = [bitconverter]::ToInt16((Get-ItemProperty ("HKLM:\SYSTEM\CurrentControlSet\Services\CSAgent\Sim") -Name CsProxyPort -ErrorAction SilentlyContinue | Select -ExpandProperty CsProxyPort),0)
+                      - generic [ref=e1462]:
+                        - generic [ref=e1463]: "207"
+                        - text: "} elseif (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name CsProxyPort -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1464]:
+                        - generic [ref=e1465]: "208"
+                        - text: "$csproxyport = (Get-ItemProperty -Path 'HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default' -ErrorAction Stop).CsProxyPort"
+                      - generic [ref=e1466]:
+                        - generic [ref=e1467]: "209"
+                        - text: "}"
+                      - generic [ref=e1468]:
+                        - generic [ref=e1469]: "210"
+                        - text: "if ($InstallArgs -match 'APP_PROXYPORT=(\\w|\\.)+($|\\s)') {"
+                      - generic [ref=e1470]:
+                        - generic [ref=e1471]: "211"
+                        - text: $InstallArgs = $InstallArgs -replace 'APP_PROXYPORT=(?<port>\d+)',"APP_PROXYPORT=$csproxyport"
+                      - generic [ref=e1472]:
+                        - generic [ref=e1473]: "212"
+                        - text: "} else {"
+                      - generic [ref=e1474]:
+                        - generic [ref=e1475]: "213"
+                        - text: $InstallArgs += " APP_PROXYPORT=$csproxyport"
+                      - generic [ref=e1476]:
+                        - generic [ref=e1477]: "214"
+                        - text: "}"
+                      - generic [ref=e1478]:
+                        - generic [ref=e1479]: "215"
+                        - text: "}"
+                      - generic [ref=e1480]:
+                        - generic [ref=e1481]: "216"
+                        - text: "if ($SensorProxyCheck -and !($InstallArgs -match 'APP_PROXYPORT=(?<port>\\d+)($|\\s)')) {"
+                      - generic [ref=e1482]:
+                        - generic [ref=e1483]: "217"
+                        - text: "throw \"Please review APP_PROXYPORT declaration from your `$InstallArgs.\""
+                      - generic [ref=e1484]:
+                        - generic [ref=e1485]: "218"
+                        - text: "}"
+                      - generic [ref=e1486]:
+                        - generic [ref=e1487]: "219"
+                        - text: "}"
+                      - generic [ref=e1489]: "220"
+                      - generic [ref=e1490]:
+                        - generic [ref=e1491]: "221"
+                        - text: "if ($KeepSensorConfiguration) {"
+                      - generic [ref=e1492]:
+                        - generic [ref=e1493]: "222"
+                        - text: "# Check group tagging"
+                      - generic [ref=e1494]:
+                        - generic [ref=e1495]: "223"
+                        - text: "if (Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name GroupingTags -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1496]:
+                        - generic [ref=e1497]: "224"
+                        - text: $cstags = (Get-ItemProperty ("HKLM:\SYSTEM\CurrentControlSet\Services\CSAgent\Sim") -Name GroupingTags -ErrorAction SilentlyContinue | Select -ExpandProperty GroupingTags) -join ','
+                      - generic [ref=e1498]:
+                        - generic [ref=e1499]: "225"
+                        - text: "$cstags = ($cstags.Split(\",\",[System.StringSplitOptions]::RemoveEmptyEntries) | ?{$_ -gt '0'} | ForEach{[char][int]\"$($_)\"}) -join ''"
+                      - generic [ref=e1500]:
+                        - generic [ref=e1501]: "226"
+                        - text: "} elseif (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name GroupingTags -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1502]:
+                        - generic [ref=e1503]: "227"
+                        - text: "$cstags = (Get-ItemProperty -Path 'HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default' -ErrorAction Stop).GroupingTags"
+                      - generic [ref=e1504]:
+                        - generic [ref=e1505]: "228"
+                        - text: "}"
+                      - generic [ref=e1506]:
+                        - generic [ref=e1507]: "229"
+                        - text: "if ($InstallArgs -match 'GROUPING_TAGS=\\\"(?<tag>(\\S)+)\\\"($|\\s)') {"
+                      - generic [ref=e1508]:
+                        - generic [ref=e1509]: "230"
+                        - text: $InstallArgs = $InstallArgs -replace 'GROUPING_TAGS=\"(?<tag>(\S)+)\"',"GROUPING_TAGS=""$cstags"""
+                      - generic [ref=e1510]:
+                        - generic [ref=e1511]: "231"
+                        - text: "} else {"
+                      - generic [ref=e1512]:
+                        - generic [ref=e1513]: "232"
+                        - text: $InstallArgs += " GROUPING_TAGS=""$cstags"""
+                      - generic [ref=e1514]:
+                        - generic [ref=e1515]: "233"
+                        - text: "}"
+                      - generic [ref=e1516]:
+                        - generic [ref=e1517]: "234"
+                        - text: "}"
+                      - generic [ref=e1519]: "235"
+                      - generic [ref=e1520]:
+                        - generic [ref=e1521]: "236"
+                        - text: "if (-not $FromCloud) { $FromCloud = 'us-1' }"
+                      - generic [ref=e1522]:
+                        - generic [ref=e1523]: "237"
+                        - text: "switch ($FromCloud) {"
+                      - generic [ref=e1524]:
+                        - generic [ref=e1525]: "238"
+                        - text: "'eu-1' { $SrcHostname = 'https://api.eu-1.crowdstrike.com' }"
+                      - generic [ref=e1526]:
+                        - generic [ref=e1527]: "239"
+                        - text: "'us-1' { $SrcHostname = 'https://api.crowdstrike.com' }"
+                      - generic [ref=e1528]:
+                        - generic [ref=e1529]: "240"
+                        - text: "'us-2' { $SrcHostname = 'https://api.us-2.crowdstrike.com' }"
+                      - generic [ref=e1530]:
+                        - generic [ref=e1531]: "241"
+                        - text: "'us-gov-1' { $SrcHostname = 'https://api.laggar.gcw.crowdstrike.com' }"
+                      - generic [ref=e1532]:
+                        - generic [ref=e1533]: "242"
+                        - text: "}"
+                      - generic [ref=e1535]: "243"
+                      - generic [ref=e1536]:
+                        - generic [ref=e1537]: "244"
+                        - text: "if (-not $ToCloud) { $ToCloud = 'us-1' }"
+                      - generic [ref=e1538]:
+                        - generic [ref=e1539]: "245"
+                        - text: "switch ($ToCloud) {"
+                      - generic [ref=e1540]:
+                        - generic [ref=e1541]: "246"
+                        - text: "'eu-1' { $DstHostname = 'https://api.eu-1.crowdstrike.com' }"
+                      - generic [ref=e1542]:
+                        - generic [ref=e1543]: "247"
+                        - text: "'us-1' { $DstHostname = 'https://api.crowdstrike.com' }"
+                      - generic [ref=e1544]:
+                        - generic [ref=e1545]: "248"
+                        - text: "'us-2' { $DstHostname = 'https://api.us-2.crowdstrike.com' }"
+                      - generic [ref=e1546]:
+                        - generic [ref=e1547]: "249"
+                        - text: "'us-gov-1' { $DstHostname = 'https://api.laggar.gcw.crowdstrike.com' }"
+                      - generic [ref=e1548]:
+                        - generic [ref=e1549]: "250"
+                        - text: "}"
+                      - generic [ref=e1550]:
+                        - generic [ref=e1551]: "251"
+                        - text: "# Check for necessary cmdlets"
+                      - generic [ref=e1552]:
+                        - generic [ref=e1553]: "252"
+                        - text: $cmds = @(
+                      - generic [ref=e1554]:
+                        - generic [ref=e1555]: "253"
+                        - text: "\"ConvertFrom-Json\","
+                      - generic [ref=e1556]:
+                        - generic [ref=e1557]: "254"
+                        - text: "\"ConvertTo-Json\","
+                      - generic [ref=e1558]:
+                        - generic [ref=e1559]: "255"
+                        - text: "\"Get-ChildItem\","
+                      - generic [ref=e1560]:
+                        - generic [ref=e1561]: "256"
+                        - text: "\"Get-Process\","
+                      - generic [ref=e1562]:
+                        - generic [ref=e1563]: "257"
+                        - text: "\"Get-Service\","
+                      - generic [ref=e1564]:
+                        - generic [ref=e1565]: "258"
+                        - text: "\"Invoke-WebRequest\","
+                      - generic [ref=e1566]:
+                        - generic [ref=e1567]: "259"
+                        - text: "\"Measure-Object\","
+                      - generic [ref=e1568]:
+                        - generic [ref=e1569]: "260"
+                        - text: "\"Remove-Item\","
+                      - generic [ref=e1570]:
+                        - generic [ref=e1571]: "261"
+                        - text: "\"Start-Process\","
+                      - generic [ref=e1572]:
+                        - generic [ref=e1573]: "262"
+                        - text: "\"Test-Path\","
+                      - generic [ref=e1574]:
+                        - generic [ref=e1575]: "263"
+                        - text: "\"Write-Output\""
+                      - generic [ref=e1576]:
+                        - generic [ref=e1577]: "264"
+                        - text: )
+                      - generic [ref=e1578]:
+                        - generic [ref=e1579]: "265"
+                        - text: "foreach ($cmd in $cmds) {"
+                      - generic [ref=e1580]:
+                        - generic [ref=e1581]: "266"
+                        - text: "if (-not (Get-Command $cmd -errorAction SilentlyContinue)) {"
+                      - generic [ref=e1582]:
+                        - generic [ref=e1583]: "267"
+                        - text: throw "The term '$($cmd)' is not recognized as the name of a cmdlet."
+                      - generic [ref=e1584]:
+                        - generic [ref=e1585]: "268"
+                        - text: "}"
+                      - generic [ref=e1586]:
+                        - generic [ref=e1587]: "269"
+                        - text: "}"
+                      - generic [ref=e1588]:
+                        - generic [ref=e1589]: "270"
+                        - text: "if ($Proxy) {"
+                      - generic [ref=e1590]:
+                        - generic [ref=e1591]: "271"
+                        - text: $PSDefaultParameterValues.Add('Invoke-WebRequest:Proxy', $Proxy)
+                      - generic [ref=e1592]:
+                        - generic [ref=e1593]: "272"
+                        - text: "$PSDefaultParameterValues = @{"
+                      - generic [ref=e1594]:
+                        - generic [ref=e1595]: "273"
+                        - text: "'Invoke-WebRequest:Proxy' = $Proxy"
+                      - generic [ref=e1596]:
+                        - generic [ref=e1597]: "274"
+                        - text: "}"
+                      - generic [ref=e1598]:
+                        - generic [ref=e1599]: "275"
+                        - text: "}"
+                      - generic [ref=e1600]:
+                        - generic [ref=e1601]: "276"
+                        - text: "# Registry paths for uninstall information"
+                      - generic [ref=e1602]:
+                        - generic [ref=e1603]: "277"
+                        - text: $UninstallKeys = @('HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall',
+                      - generic [ref=e1604]:
+                        - generic [ref=e1605]: "278"
+                        - text: "'HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall')"
+                      - generic [ref=e1606]:
+                        - generic [ref=e1607]: "279"
+                        - text: "# CID value from registry"
+                      - generic [ref=e1608]:
+                        - generic [ref=e1609]: "280"
+                        - text: $CurrentCID = ''
+                      - generic [ref=e1610]:
+                        - generic [ref=e1611]: "281"
+                        - text: "if (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name CU -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1612]:
+                        - generic [ref=e1613]: "282"
+                        - text: $CurrentCID = ([System.BitConverter]::ToString(((Get-ItemProperty ("HKLM:\SYSTEM\CrowdStrike\" +
+                      - generic [ref=e1614]:
+                        - generic [ref=e1615]: "283"
+                        - text: "\"{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\" +"
+                      - generic [ref=e1616]:
+                        - generic [ref=e1617]: "284"
+                        - text: "\"\\Default\") -Name CU -ErrorAction SilentlyContinue).CU)).ToLower() -replace '-','')"
+                      - generic [ref=e1618]:
+                        - generic [ref=e1619]: "285"
+                        - text: "} elseif (Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name AG -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1620]:
+                        - generic [ref=e1621]: "286"
+                        - text: $CurrentCID = ([System.BitConverter]::ToString(((Get-ItemProperty ("HKLM:\SYSTEM\CurrentControlSet\Services" +
+                      - generic [ref=e1622]:
+                        - generic [ref=e1623]: "287"
+                        - text: "\"\\CSAgent\\Sim\") -Name CU -ErrorAction SilentlyContinue).CU)).ToLower() -replace '-','')"
+                      - generic [ref=e1624]:
+                        - generic [ref=e1625]: "288"
+                        - text: "}"
+                      - generic [ref=e1626]:
+                        - generic [ref=e1627]: "289"
+                        - text: "# HostId value from registry"
+                      - generic [ref=e1628]:
+                        - generic [ref=e1629]: "290"
+                        - text: $HostId = ''
+                      - generic [ref=e1630]:
+                        - generic [ref=e1631]: "291"
+                        - text: "if (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name AG -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1632]:
+                        - generic [ref=e1633]: "292"
+                        - text: $HostId = ([System.BitConverter]::ToString(((Get-ItemProperty ("HKLM:\SYSTEM\CrowdStrike\" +
+                      - generic [ref=e1634]:
+                        - generic [ref=e1635]: "293"
+                        - text: "\"{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\" +"
+                      - generic [ref=e1636]:
+                        - generic [ref=e1637]: "294"
+                        - text: "\"\\Default\") -Name AG -ErrorAction SilentlyContinue).AG)).ToLower() -replace '-','')"
+                      - generic [ref=e1638]:
+                        - generic [ref=e1639]: "295"
+                        - text: "} elseif (Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name AG -ErrorAction SilentlyContinue) {"
+                      - generic [ref=e1640]:
+                        - generic [ref=e1641]: "296"
+                        - text: $HostId = ([System.BitConverter]::ToString(((Get-ItemProperty ("HKLM:\SYSTEM\CurrentControlSet\Services" +
+                      - generic [ref=e1642]:
+                        - generic [ref=e1643]: "297"
+                        - text: "\"\\CSAgent\\Sim\") -Name AG -ErrorAction SilentlyContinue).AG)).ToLower() -replace '-','')"
+                      - generic [ref=e1644]:
+                        - generic [ref=e1645]: "298"
+                        - text: "}"
+                      - generic [ref=e1646]:
+                        - generic [ref=e1647]: "299"
+                        - text: "}"
+                      - generic [ref=e1649]: "300"
+                      - generic [ref=e1650]:
+                        - generic [ref=e1651]: "301"
+                        - text: "process {"
+                      - generic [ref=e1652]:
+                        - generic [ref=e1653]: "302"
+                        - text: "# Validate if API credentials have been set."
+                      - generic [ref=e1654]:
+                        - generic [ref=e1655]: "303"
+                        - text: "if ($Action -eq 'Migrate') {"
+                      - generic [ref=e1656]:
+                        - generic [ref=e1657]: "304"
+                        - text: "if ((-not $SourceId) -or (-not $SourceSecret) -or (-not $DestinationId) -or (-not $DestinationSecret)) {"
+                      - generic [ref=e1658]:
+                        - generic [ref=e1659]: "305"
+                        - text: throw "API credentials not configured properly"
+                      - generic [ref=e1660]:
+                        - generic [ref=e1661]: "306"
+                        - text: "}"
+                      - generic [ref=e1662]:
+                        - generic [ref=e1663]: "307"
+                        - text: "} else {"
+                      - generic [ref=e1664]:
+                        - generic [ref=e1665]: "308"
+                        - text: "if ((-not $SourceId) -or (-not $SourceSecret)) {"
+                      - generic [ref=e1666]:
+                        - generic [ref=e1667]: "309"
+                        - text: throw "API credentials not configured properly"
+                      - generic [ref=e1668]:
+                        - generic [ref=e1669]: "310"
+                        - text: "} else {"
+                      - generic [ref=e1670]:
+                        - generic [ref=e1671]: "311"
+                        - text: $DestinationId = $SourceId
+                      - generic [ref=e1672]:
+                        - generic [ref=e1673]: "312"
+                        - text: $DestinationSecret = $SourceSecret
+                      - generic [ref=e1674]:
+                        - generic [ref=e1675]: "313"
+                        - text: "}"
+                      - generic [ref=e1676]:
+                        - generic [ref=e1677]: "314"
+                        - text: "}"
+                      - generic [ref=e1678]:
+                        - generic [ref=e1679]: "315"
+                        - text: $Retries=0
+                      - generic [ref=e1680]:
+                        - generic [ref=e1681]: "316"
+                        - text: "do {"
+                      - generic [ref=e1682]:
+                        - generic [ref=e1683]: "317"
+                        - text: "switch ($FromCloud) {"
+                      - generic [ref=e1684]:
+                        - generic [ref=e1685]: "318"
+                        - text: "'eu-1' { $SrcHostname = 'https://api.eu-1.crowdstrike.com' }"
+                      - generic [ref=e1686]:
+                        - generic [ref=e1687]: "319"
+                        - text: "'us-1' { $SrcHostname = 'https://api.crowdstrike.com' }"
+                      - generic [ref=e1688]:
+                        - generic [ref=e1689]: "320"
+                        - text: "'us-2' { $SrcHostname = 'https://api.us-2.crowdstrike.com' }"
+                      - generic [ref=e1690]:
+                        - generic [ref=e1691]: "321"
+                        - text: "'us-gov-1' { $SrcHostname = 'https://api.laggar.gcw.crowdstrike.com' }"
+                      - generic [ref=e1692]:
+                        - generic [ref=e1693]: "322"
+                        - text: "}"
+                      - generic [ref=e1694]:
+                        - generic [ref=e1695]: "323"
+                        - text: "$Param = @{"
+                      - generic [ref=e1696]:
+                        - generic [ref=e1697]: "324"
+                        - text: Uri = "$($SrcHostname)/oauth2/token"
+                      - generic [ref=e1698]:
+                        - generic [ref=e1699]: "325"
+                        - text: Method = 'post'
+                      - generic [ref=e1700]:
+                        - generic [ref=e1701]: "326"
+                        - text: "Headers = @{"
+                      - generic [ref=e1702]:
+                        - generic [ref=e1703]: "327"
+                        - text: accept = 'application/json'
+                      - generic [ref=e1704]:
+                        - generic [ref=e1705]: "328"
+                        - text: "'content-type' = 'application/x-www-form-urlencoded'"
+                      - generic [ref=e1706]:
+                        - generic [ref=e1707]: "329"
+                        - text: "}"
+                      - generic [ref=e1708]:
+                        - generic [ref=e1709]: "330"
+                        - text: "Body = @{"
+                      - generic [ref=e1710]:
+                        - generic [ref=e1711]: "331"
+                        - text: "'client_id' = $SourceId"
+                      - generic [ref=e1712]:
+                        - generic [ref=e1713]: "332"
+                        - text: "'client_secret' = $SourceSecret"
+                      - generic [ref=e1714]:
+                        - generic [ref=e1715]: "333"
+                        - text: "}"
+                      - generic [ref=e1716]:
+                        - generic [ref=e1717]: "334"
+                        - text: "}"
+                      - generic [ref=e1719]: "335"
+                      - generic [ref=e1720]:
+                        - generic [ref=e1721]: "336"
+                        - text: "# Get API Token"
+                      - generic [ref=e1722]:
+                        - generic [ref=e1723]: "337"
+                        - text: "$SrcToken = try {(Invoke-WebRequest @Param -UseBasicParsing -MaximumRedirection 0)"
+                      - generic [ref=e1724]:
+                        - generic [ref=e1725]: "338"
+                        - text: "} catch {"
+                      - generic [ref=e1726]:
+                        - generic [ref=e1727]: "339"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e1728]:
+                        - generic [ref=e1729]: "340"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e1730]:
+                        - generic [ref=e1731]: "341"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e1732]:
+                        - generic [ref=e1733]: "342"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e1734]:
+                        - generic [ref=e1735]: "343"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e1736]:
+                        - generic [ref=e1737]: "344"
+                        - text: "throw \"Unable to request token from source cloud $($FromCloud) using client id $($SourceId) due to error $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review source API credentials.\""
+                      - generic [ref=e1738]:
+                        - generic [ref=e1739]: "345"
+                        - text: "}"
+                      - generic [ref=e1740]:
+                        - generic [ref=e1741]: "346"
+                        - text: "} else {"
+                      - generic [ref=e1742]:
+                        - generic [ref=e1743]: "347"
+                        - text: $_.Exception
+                      - generic [ref=e1744]:
+                        - generic [ref=e1745]: "348"
+                        - text: "}"
+                      - generic [ref=e1746]:
+                        - generic [ref=e1747]: "349"
+                        - text: "}"
+                      - generic [ref=e1749]: "350"
+                      - generic [ref=e1750]:
+                        - generic [ref=e1751]: "351"
+                        - text: "if ($SrcToken.StatusCode -ne 201) {"
+                      - generic [ref=e1752]:
+                        - generic [ref=e1753]: "352"
+                        - text: "if (!$SrcToken.Headers) {"
+                      - generic [ref=e1754]:
+                        - generic [ref=e1755]: "353"
+                        - text: "throw \"Unable to request token from source cloud $($FromCloud). Please check API credentials, proxy, TLS, DNS, or connectivity. Current response is: $($SrcToken)\""
+                      - generic [ref=e1756]:
+                        - generic [ref=e1757]: "354"
+                        - text: "} else {"
+                      - generic [ref=e1758]:
+                        - generic [ref=e1759]: "355"
+                        - text: $FromCloud=$SrcToken.Headers.'X-Cs-Region'
+                      - generic [ref=e1760]:
+                        - generic [ref=e1761]: "356"
+                        - text: "}"
+                      - generic [ref=e1762]:
+                        - generic [ref=e1763]: "357"
+                        - text: "}"
+                      - generic [ref=e1764]:
+                        - generic [ref=e1765]: "358"
+                        - text: $Retries++
+                      - generic [ref=e1766]:
+                        - generic [ref=e1767]: "359"
+                        - text: "} while ($SrcToken.StatusCode -ne 201 -and $Retries -le 4)"
+                      - generic [ref=e1769]: "360"
+                      - generic [ref=e1770]:
+                        - generic [ref=e1771]: "361"
+                        - text: $SrcToken = ($SrcToken | ConvertFrom-Json)
+                      - generic [ref=e1773]: "362"
+                      - generic [ref=e1774]:
+                        - generic [ref=e1775]: "363"
+                        - text: "if (-not $SrcToken.access_token) {"
+                      - generic [ref=e1776]:
+                        - generic [ref=e1777]: "364"
+                        - text: "throw \"Unable to request token from source cloud $($FromCloud) using client id $($SourceId). Return was: $($SrcToken)\""
+                      - generic [ref=e1778]:
+                        - generic [ref=e1779]: "365"
+                        - text: "}"
+                      - generic [ref=e1781]: "366"
+                      - generic [ref=e1782]:
+                        - generic [ref=e1783]: "367"
+                        - text: $Retries=0
+                      - generic [ref=e1784]:
+                        - generic [ref=e1785]: "368"
+                        - text: "do {"
+                      - generic [ref=e1786]:
+                        - generic [ref=e1787]: "369"
+                        - text: "switch ($ToCloud) {"
+                      - generic [ref=e1788]:
+                        - generic [ref=e1789]: "370"
+                        - text: "'eu-1' { $DstHostname = 'https://api.eu-1.crowdstrike.com' }"
+                      - generic [ref=e1790]:
+                        - generic [ref=e1791]: "371"
+                        - text: "'us-1' { $DstHostname = 'https://api.crowdstrike.com' }"
+                      - generic [ref=e1792]:
+                        - generic [ref=e1793]: "372"
+                        - text: "'us-2' { $DstHostname = 'https://api.us-2.crowdstrike.com' }"
+                      - generic [ref=e1794]:
+                        - generic [ref=e1795]: "373"
+                        - text: "'us-gov-1' { $DstHostname = 'https://api.laggar.gcw.crowdstrike.com' }"
+                      - generic [ref=e1796]:
+                        - generic [ref=e1797]: "374"
+                        - text: "}"
+                      - generic [ref=e1799]: "375"
+                      - generic [ref=e1800]:
+                        - generic [ref=e1801]: "376"
+                        - text: "$Param = @{"
+                      - generic [ref=e1802]:
+                        - generic [ref=e1803]: "377"
+                        - text: Uri = "$($DstHostname)/oauth2/token"
+                      - generic [ref=e1804]:
+                        - generic [ref=e1805]: "378"
+                        - text: Method = 'post'
+                      - generic [ref=e1806]:
+                        - generic [ref=e1807]: "379"
+                        - text: "Headers = @{"
+                      - generic [ref=e1808]:
+                        - generic [ref=e1809]: "380"
+                        - text: accept = 'application/json'
+                      - generic [ref=e1810]:
+                        - generic [ref=e1811]: "381"
+                        - text: "'content-type' = 'application/x-www-form-urlencoded'"
+                      - generic [ref=e1812]:
+                        - generic [ref=e1813]: "382"
+                        - text: "}"
+                      - generic [ref=e1814]:
+                        - generic [ref=e1815]: "383"
+                        - text: "Body = @{"
+                      - generic [ref=e1816]:
+                        - generic [ref=e1817]: "384"
+                        - text: "'client_id' = $DestinationId"
+                      - generic [ref=e1818]:
+                        - generic [ref=e1819]: "385"
+                        - text: "'client_secret' = $DestinationSecret"
+                      - generic [ref=e1820]:
+                        - generic [ref=e1821]: "386"
+                        - text: "}"
+                      - generic [ref=e1822]:
+                        - generic [ref=e1823]: "387"
+                        - text: "}"
+                      - generic [ref=e1825]: "388"
+                      - generic [ref=e1826]:
+                        - generic [ref=e1827]: "389"
+                        - text: "# Get API Token"
+                      - generic [ref=e1828]:
+                        - generic [ref=e1829]: "390"
+                        - text: "$DstToken = try {(Invoke-WebRequest @Param -UseBasicParsing -MaximumRedirection 0)"
+                      - generic [ref=e1830]:
+                        - generic [ref=e1831]: "391"
+                        - text: "} catch {"
+                      - generic [ref=e1832]:
+                        - generic [ref=e1833]: "392"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e1834]:
+                        - generic [ref=e1835]: "393"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e1836]:
+                        - generic [ref=e1837]: "394"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e1838]:
+                        - generic [ref=e1839]: "395"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e1840]:
+                        - generic [ref=e1841]: "396"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e1842]:
+                        - generic [ref=e1843]: "397"
+                        - text: "throw \"Unable to request token from destination cloud $($ToCloud) using client id $($DestinationId) due to error $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review destination API credentials.\""
+                      - generic [ref=e1844]:
+                        - generic [ref=e1845]: "398"
+                        - text: "}"
+                      - generic [ref=e1846]:
+                        - generic [ref=e1847]: "399"
+                        - text: "} else {"
+                      - generic [ref=e1848]:
+                        - generic [ref=e1849]: "400"
+                        - text: $_.Exception
+                      - generic [ref=e1850]:
+                        - generic [ref=e1851]: "401"
+                        - text: "}"
+                      - generic [ref=e1852]:
+                        - generic [ref=e1853]: "402"
+                        - text: "}"
+                      - generic [ref=e1855]: "403"
+                      - generic [ref=e1856]:
+                        - generic [ref=e1857]: "404"
+                        - text: "if ($DstToken.StatusCode -ne 201) {"
+                      - generic [ref=e1858]:
+                        - generic [ref=e1859]: "405"
+                        - text: "if (!$DstToken.Headers) {"
+                      - generic [ref=e1860]:
+                        - generic [ref=e1861]: "406"
+                        - text: "throw \"Unable to request token from destination cloud $($ToCloud). Please check API credentials, proxy, TLS, DNS, or connectivity. Current response is: $($DstToken)\""
+                      - generic [ref=e1862]:
+                        - generic [ref=e1863]: "407"
+                        - text: "} else {"
+                      - generic [ref=e1864]:
+                        - generic [ref=e1865]: "408"
+                        - text: $ToCloud=$DstToken.Headers.'X-Cs-Region'
+                      - generic [ref=e1866]:
+                        - generic [ref=e1867]: "409"
+                        - text: "}"
+                      - generic [ref=e1868]:
+                        - generic [ref=e1869]: "410"
+                        - text: "}"
+                      - generic [ref=e1870]:
+                        - generic [ref=e1871]: "411"
+                        - text: $Retries++
+                      - generic [ref=e1872]:
+                        - generic [ref=e1873]: "412"
+                        - text: "} while ($DstToken.StatusCode -ne 201 -and $Retries -le 4)"
+                      - generic [ref=e1875]: "413"
+                      - generic [ref=e1876]:
+                        - generic [ref=e1877]: "414"
+                        - text: $DstToken = ($DstToken | ConvertFrom-Json)
+                      - generic [ref=e1879]: "415"
+                      - generic [ref=e1880]:
+                        - generic [ref=e1881]: "416"
+                        - text: "if (-not $DstToken.access_token) {"
+                      - generic [ref=e1882]:
+                        - generic [ref=e1883]: "417"
+                        - text: "throw \"Unable to request token from destination cloud $($ToCloud) using client id $($DestinationId). Return was: $($DstToken)\""
+                      - generic [ref=e1884]:
+                        - generic [ref=e1885]: "418"
+                        - text: "}"
+                      - generic [ref=e1887]: "419"
+                      - generic [ref=e1888]:
+                        - generic [ref=e1889]: "420"
+                        - text: "if ((-not $CID) -Or ($CID -NotMatch '[A-z0-9]{32}-[A-z0-9]{2}')) {"
+                      - generic [ref=e1890]:
+                        - generic [ref=e1891]: "421"
+                        - text: "$Param = @{"
+                      - generic [ref=e1892]:
+                        - generic [ref=e1893]: "422"
+                        - text: Uri = "$($DstHostname)/sensors/queries/installers/ccid/v1"
+                      - generic [ref=e1894]:
+                        - generic [ref=e1895]: "423"
+                        - text: Method = 'get'
+                      - generic [ref=e1896]:
+                        - generic [ref=e1897]: "424"
+                        - text: "Header = @{"
+                      - generic [ref=e1898]:
+                        - generic [ref=e1899]: "425"
+                        - text: accept = 'application/json'
+                      - generic [ref=e1900]:
+                        - generic [ref=e1901]: "426"
+                        - text: "'content-type' = 'application/json'"
+                      - generic [ref=e1902]:
+                        - generic [ref=e1903]: "427"
+                        - text: authorization = "$($DstToken.token_type) $($DstToken.access_token)"
+                      - generic [ref=e1904]:
+                        - generic [ref=e1905]: "428"
+                        - text: "}"
+                      - generic [ref=e1906]:
+                        - generic [ref=e1907]: "429"
+                        - text: "}"
+                      - generic [ref=e1909]: "430"
+                      - generic [ref=e1910]:
+                        - generic [ref=e1911]: "431"
+                        - text: "# Get destination CID"
+                      - generic [ref=e1912]:
+                        - generic [ref=e1913]: "432"
+                        - text: "$CID = try {((Invoke-WebRequest @Param -UseBasicParsing) | ConvertFrom-Json).resources[0]"
+                      - generic [ref=e1914]:
+                        - generic [ref=e1915]: "433"
+                        - text: "} catch {"
+                      - generic [ref=e1916]:
+                        - generic [ref=e1917]: "434"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e1918]:
+                        - generic [ref=e1919]: "435"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e1920]:
+                        - generic [ref=e1921]: "436"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e1922]:
+                        - generic [ref=e1923]: "437"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e1924]:
+                        - generic [ref=e1925]: "438"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e1926]:
+                        - generic [ref=e1927]: "439"
+                        - text: "throw \"Unable to determine CID due to $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review Sensor Download scope for client id $($DestinationId) or set destination CID manually.\""
+                      - generic [ref=e1928]:
+                        - generic [ref=e1929]: "440"
+                        - text: "}"
+                      - generic [ref=e1930]:
+                        - generic [ref=e1931]: "441"
+                        - text: "} else {"
+                      - generic [ref=e1932]:
+                        - generic [ref=e1933]: "442"
+                        - text: $_.Exception
+                      - generic [ref=e1934]:
+                        - generic [ref=e1935]: "443"
+                        - text: "}"
+                      - generic [ref=e1936]:
+                        - generic [ref=e1937]: "444"
+                        - text: "}"
+                      - generic [ref=e1939]: "445"
+                      - generic [ref=e1940]:
+                        - generic [ref=e1941]: "446"
+                        - text: "if ((-not $CID) -Or ($CID -NotMatch '[A-z0-9]{32}-[A-z0-9]{2}')) {"
+                      - generic [ref=e1942]:
+                        - generic [ref=e1943]: "447"
+                        - text: "throw \"Unable to determine CID used in this process. Please use -CID or define `$CID default value in this script.\""
+                      - generic [ref=e1944]:
+                        - generic [ref=e1945]: "448"
+                        - text: "}"
+                      - generic [ref=e1946]:
+                        - generic [ref=e1947]: "449"
+                        - text: "}"
+                      - generic [ref=e1949]: "450"
+                      - generic [ref=e1950]:
+                        - generic [ref=e1951]: "451"
+                        - text: "if ($Action -eq 'Migrate' -and ($CID.SubString(0,32).ToLower() -eq $CurrentCID)) {"
+                      - generic [ref=e1952]:
+                        - generic [ref=e1953]: "452"
+                        - text: throw "Current sensor CID is equal to destination CID. Consider changing the action. Nothing to do here."
+                      - generic [ref=e1954]:
+                        - generic [ref=e1955]: "453"
+                        - text: "} elseif ($Action -eq 'Recover' -and !($CID.SubString(0,32).ToLower() -eq $CurrentCID) -and !($CurrentCID.Length -eq 0)) {"
+                      - generic [ref=e1956]:
+                        - generic [ref=e1957]: "454"
+                        - text: throw "Unable to try to recover when using API keys from different CID. Make sure to use API keys from CID $($CurrentCID)"
+                      - generic [ref=e1958]:
+                        - generic [ref=e1959]: "455"
+                        - text: "}"
+                      - generic [ref=e1961]: "456"
+                      - generic [ref=e1962]:
+                        - generic [ref=e1963]: "457"
+                        - text: $InstallArgs += " CID=$CID"
+                      - generic [ref=e1965]: "458"
+                      - generic [ref=e1966]:
+                        - generic [ref=e1967]: "459"
+                        - text: "if (-not $Hash -and !($Action -eq 'Uninstall')) {"
+                      - generic [ref=e1968]:
+                        - generic [ref=e1969]: "460"
+                        - text: "$Param = @{"
+                      - generic [ref=e1970]:
+                        - generic [ref=e1971]: "461"
+                        - text: Uri = "$($DstHostname)/policy/combined/sensor-update/v2?filter=platform_name%3A%20%27Windows%27%2Bname%3A%20%27platform_default%27"
+                      - generic [ref=e1972]:
+                        - generic [ref=e1973]: "462"
+                        - text: Method = 'get'
+                      - generic [ref=e1974]:
+                        - generic [ref=e1975]: "463"
+                        - text: "Header = @{"
+                      - generic [ref=e1976]:
+                        - generic [ref=e1977]: "464"
+                        - text: accept = 'application/json'
+                      - generic [ref=e1978]:
+                        - generic [ref=e1979]: "465"
+                        - text: "'content-type' = 'application/json'"
+                      - generic [ref=e1980]:
+                        - generic [ref=e1981]: "466"
+                        - text: authorization = "$($DstToken.token_type) $($DstToken.access_token)"
+                      - generic [ref=e1982]:
+                        - generic [ref=e1983]: "467"
+                        - text: "}"
+                      - generic [ref=e1984]:
+                        - generic [ref=e1985]: "468"
+                        - text: "}"
+                      - generic [ref=e1987]: "469"
+                      - generic [ref=e1988]:
+                        - generic [ref=e1989]: "470"
+                        - text: "# Find sensor build from default policy"
+                      - generic [ref=e1990]:
+                        - generic [ref=e1991]: "471"
+                        - text: "$SensorVersion = try {"
+                      - generic [ref=e1992]:
+                        - generic [ref=e1993]: "472"
+                        - text: (((Invoke-WebRequest @Param -UseBasicParsing) | ConvertFrom-Json).resources[0].settings.sensor_version)
+                      - generic [ref=e1994]:
+                        - generic [ref=e1995]: "473"
+                        - text: "}"
+                      - generic [ref=e1997]: "474"
+                      - generic [ref=e1998]:
+                        - generic [ref=e1999]: "475"
+                        - text: "catch {"
+                      - generic [ref=e2000]:
+                        - generic [ref=e2001]: "476"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e2002]:
+                        - generic [ref=e2003]: "477"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e2004]:
+                        - generic [ref=e2005]: "478"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e2006]:
+                        - generic [ref=e2007]: "479"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e2008]:
+                        - generic [ref=e2009]: "480"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e2010]:
+                        - generic [ref=e2011]: "481"
+                        - text: "throw \"Unable to determine hash to be used due to error $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review Sensor update policies scope for client id $($DestinationId) with read permission or set sensor hash manually.\""
+                      - generic [ref=e2012]:
+                        - generic [ref=e2013]: "482"
+                        - text: "}"
+                      - generic [ref=e2014]:
+                        - generic [ref=e2015]: "483"
+                        - text: "} else {"
+                      - generic [ref=e2016]:
+                        - generic [ref=e2017]: "484"
+                        - text: $_.Exception
+                      - generic [ref=e2018]:
+                        - generic [ref=e2019]: "485"
+                        - text: "}"
+                      - generic [ref=e2020]:
+                        - generic [ref=e2021]: "486"
+                        - text: "}"
+                      - generic [ref=e2023]: "487"
+                      - generic [ref=e2024]:
+                        - generic [ref=e2025]: "488"
+                        - text: "$Param = @{"
+                      - generic [ref=e2026]:
+                        - generic [ref=e2027]: "489"
+                        - text: Uri = "$($DstHostname)/sensors/combined/installers/v1?filter=platform%3A%27windows%27"
+                      - generic [ref=e2028]:
+                        - generic [ref=e2029]: "490"
+                        - text: Method = 'get'
+                      - generic [ref=e2030]:
+                        - generic [ref=e2031]: "491"
+                        - text: "Header = @{"
+                      - generic [ref=e2032]:
+                        - generic [ref=e2033]: "492"
+                        - text: accept = 'application/json'
+                      - generic [ref=e2034]:
+                        - generic [ref=e2035]: "493"
+                        - text: "'content-type' = 'application/json'"
+                      - generic [ref=e2036]:
+                        - generic [ref=e2037]: "494"
+                        - text: authorization = "$($DstToken.token_type) $($DstToken.access_token)"
+                      - generic [ref=e2038]:
+                        - generic [ref=e2039]: "495"
+                        - text: "}"
+                      - generic [ref=e2040]:
+                        - generic [ref=e2041]: "496"
+                        - text: "}"
+                      - generic [ref=e2043]: "497"
+                      - generic [ref=e2044]:
+                        - generic [ref=e2045]: "498"
+                        - text: "$Installers = try {"
+                      - generic [ref=e2046]:
+                        - generic [ref=e2047]: "499"
+                        - text: (Invoke-WebRequest @Param -UseBasicParsing | ConvertFrom-Json)
+                      - generic [ref=e2048]:
+                        - generic [ref=e2049]: "500"
+                        - text: "} catch {"
+                      - generic [ref=e2050]:
+                        - generic [ref=e2051]: "501"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e2052]:
+                        - generic [ref=e2053]: "502"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e2054]:
+                        - generic [ref=e2055]: "503"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e2056]:
+                        - generic [ref=e2057]: "504"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e2058]:
+                        - generic [ref=e2059]: "505"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e2060]:
+                        - generic [ref=e2061]: "506"
+                        - text: "throw \"Unable to determine hash to be used due to error $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review Sensor Download scope for client id $($DestinationId) or set sensor hash manually.\""
+                      - generic [ref=e2062]:
+                        - generic [ref=e2063]: "507"
+                        - text: "}"
+                      - generic [ref=e2064]:
+                        - generic [ref=e2065]: "508"
+                        - text: "} else {"
+                      - generic [ref=e2066]:
+                        - generic [ref=e2067]: "509"
+                        - text: $_.Exception
+                      - generic [ref=e2068]:
+                        - generic [ref=e2069]: "510"
+                        - text: "}"
+                      - generic [ref=e2070]:
+                        - generic [ref=e2071]: "511"
+                        - text: "}"
+                      - generic [ref=e2073]: "512"
+                      - generic [ref=e2074]:
+                        - generic [ref=e2075]: "513"
+                        - text: "foreach ($findBuild in $Installers.resources) {"
+                      - generic [ref=e2076]:
+                        - generic [ref=e2077]: "514"
+                        - text: "if ($findBuild.version -eq $SensorVersion) {"
+                      - generic [ref=e2078]:
+                        - generic [ref=e2079]: "515"
+                        - text: $Hash = $findBuild.sha256
+                      - generic [ref=e2080]:
+                        - generic [ref=e2081]: "516"
+                        - text: break
+                      - generic [ref=e2082]:
+                        - generic [ref=e2083]: "517"
+                        - text: "}"
+                      - generic [ref=e2084]:
+                        - generic [ref=e2085]: "518"
+                        - text: "}"
+                      - generic [ref=e2086]:
+                        - generic [ref=e2087]: "519"
+                        - text: "if (-not $Hash) {"
+                      - generic [ref=e2088]:
+                        - generic [ref=e2089]: "520"
+                        - text: "throw \"Unable to determine installation package hash to be used in this process. Please use -hash or define `$Hash default value in this script.\""
+                      - generic [ref=e2090]:
+                        - generic [ref=e2091]: "521"
+                        - text: "}"
+                      - generic [ref=e2092]:
+                        - generic [ref=e2093]: "522"
+                        - text: "}"
+                      - generic [ref=e2095]: "523"
+                      - generic [ref=e2096]:
+                        - generic [ref=e2097]: "524"
+                        - text: "if (Test-Path $InstallerPath) {"
+                      - generic [ref=e2098]:
+                        - generic [ref=e2099]: "525"
+                        - text: "if ((Get-Sha256Hash $InstallerPath).ToUpper() -ne $Hash.ToUpper()) {"
+                      - generic [ref=e2100]:
+                        - generic [ref=e2101]: "526"
+                        - text: Remove-Item $InstallerPath
+                      - generic [ref=e2102]:
+                        - generic [ref=e2103]: "527"
+                        - text: "}"
+                      - generic [ref=e2104]:
+                        - generic [ref=e2105]: "528"
+                        - text: "}"
+                      - generic [ref=e2107]: "529"
+                      - generic [ref=e2108]:
+                        - generic [ref=e2109]: "530"
+                        - text: "if ((Test-Path $InstallerPath) -eq $false -and !($Action -eq 'Uninstall')) {"
+                      - generic [ref=e2110]:
+                        - generic [ref=e2111]: "531"
+                        - text: "if (-not $Hash) {"
+                      - generic [ref=e2112]:
+                        - generic [ref=e2113]: "532"
+                        - text: throw "Hash not configured in script"
+                      - generic [ref=e2114]:
+                        - generic [ref=e2115]: "533"
+                        - text: "}"
+                      - generic [ref=e2116]:
+                        - generic [ref=e2117]: "534"
+                        - text: "$Param = @{"
+                      - generic [ref=e2118]:
+                        - generic [ref=e2119]: "535"
+                        - text: Uri = "$($DstHostname)/sensors/entities/download-installer/v1?id=" + $Hash
+                      - generic [ref=e2120]:
+                        - generic [ref=e2121]: "536"
+                        - text: Method = 'get'
+                      - generic [ref=e2122]:
+                        - generic [ref=e2123]: "537"
+                        - text: "Header = @{"
+                      - generic [ref=e2124]:
+                        - generic [ref=e2125]: "538"
+                        - text: accept = 'application/json'
+                      - generic [ref=e2126]:
+                        - generic [ref=e2127]: "539"
+                        - text: "'content-type' = 'application/json'"
+                      - generic [ref=e2128]:
+                        - generic [ref=e2129]: "540"
+                        - text: authorization = "$($DstToken.token_type) $($DstToken.access_token)"
+                      - generic [ref=e2130]:
+                        - generic [ref=e2131]: "541"
+                        - text: "}"
+                      - generic [ref=e2132]:
+                        - generic [ref=e2133]: "542"
+                        - text: OutFile = $InstallerPath
+                      - generic [ref=e2134]:
+                        - generic [ref=e2135]: "543"
+                        - text: "}"
+                      - generic [ref=e2136]:
+                        - generic [ref=e2137]: "544"
+                        - text: "$Request = try {"
+                      - generic [ref=e2138]:
+                        - generic [ref=e2139]: "545"
+                        - text: Invoke-WebRequest @Param -UseBasicParsing
+                      - generic [ref=e2140]:
+                        - generic [ref=e2141]: "546"
+                        - text: "}"
+                      - generic [ref=e2143]: "547"
+                      - generic [ref=e2144]:
+                        - generic [ref=e2145]: "548"
+                        - text: "catch {"
+                      - generic [ref=e2146]:
+                        - generic [ref=e2147]: "549"
+                        - text: "if ($_.ErrorDetails -and $_.ErrorDetails.Length -gt 1) {"
+                      - generic [ref=e2148]:
+                        - generic [ref=e2149]: "550"
+                        - text: Write-Output $_.ErrorDetails.Length
+                      - generic [ref=e2150]:
+                        - generic [ref=e2151]: "551"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e2152]:
+                        - generic [ref=e2153]: "552"
+                        - text: "} elseif ($_.Exception.Response) {"
+                      - generic [ref=e2154]:
+                        - generic [ref=e2155]: "553"
+                        - text: "if ($_.Exception.Response.StatusCode -eq 403) {"
+                      - generic [ref=e2156]:
+                        - generic [ref=e2157]: "554"
+                        - text: "throw \"Unable to download sensor file to be used due to error $([int] $_.Exception.Response.StatusCode): $($_.Exception.Response.StatusDescription). Please review Sensor Download scope for client id $($DestinationId) or upload sensor file manually at $($InstallerPath).\""
+                      - generic [ref=e2158]:
+                        - generic [ref=e2159]: "555"
+                        - text: "}"
+                      - generic [ref=e2160]:
+                        - generic [ref=e2161]: "556"
+                        - text: "} else {"
+                      - generic [ref=e2162]:
+                        - generic [ref=e2163]: "557"
+                        - text: $_.Exception
+                      - generic [ref=e2164]:
+                        - generic [ref=e2165]: "558"
+                        - text: "}"
+                      - generic [ref=e2166]:
+                        - generic [ref=e2167]: "559"
+                        - text: "}"
+                      - generic [ref=e2169]: "560"
+                      - generic [ref=e2170]:
+                        - generic [ref=e2171]: "561"
+                        - text: "if ((Test-Path $InstallerPath) -eq $false) {"
+                      - generic [ref=e2172]:
+                        - generic [ref=e2173]: "562"
+                        - text: throw "Unable to locate $($InstallerPath)"
+                      - generic [ref=e2174]:
+                        - generic [ref=e2175]: "563"
+                        - text: "}"
+                      - generic [ref=e2176]:
+                        - generic [ref=e2177]: "564"
+                        - text: "if ((Get-Sha256Hash $InstallerPath).ToUpper() -ne $Hash.ToUpper()) {"
+                      - generic [ref=e2178]:
+                        - generic [ref=e2179]: "565"
+                        - text: throw "$($InstallerPath) hash differs. File looks like corrupted."
+                      - generic [ref=e2180]:
+                        - generic [ref=e2181]: "566"
+                        - text: "}"
+                      - generic [ref=e2182]:
+                        - generic [ref=e2183]: "567"
+                        - text: "}"
+                      - generic [ref=e2185]: "568"
+                      - generic [ref=e2186]:
+                        - generic [ref=e2187]: "569"
+                        - text: "if (-not $InstallArgs -and !($Action -eq 'Uninstall')) {"
+                      - generic [ref=e2188]:
+                        - generic [ref=e2189]: "570"
+                        - text: throw "No installation arguments configured in script"
+                      - generic [ref=e2190]:
+                        - generic [ref=e2191]: "571"
+                        - text: "}"
+                      - generic [ref=e2193]: "572"
+                      - generic [ref=e2194]:
+                        - generic [ref=e2195]: "573"
+                        - text: "if (-not $HostId -and (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name PW -ErrorAction SilentlyContinue)) {"
+                      - generic [ref=e2196]:
+                        - generic [ref=e2197]: "574"
+                        - text: throw "Unable to retrieve host identifier"
+                      - generic [ref=e2198]:
+                        - generic [ref=e2199]: "575"
+                        - text: "}"
+                      - generic [ref=e2201]: "576"
+                      - generic [ref=e2202]:
+                        - generic [ref=e2203]: "577"
+                        - text: "if ($FixInstall) {"
+                      - generic [ref=e2204]:
+                        - generic [ref=e2205]: "578"
+                        - text: Clean-FalconInstall -Action $FixInstallAction -Backup $FixInstallBackup -Force $FixInstallForce | Out-Null
+                      - generic [ref=e2206]:
+                        - generic [ref=e2207]: "579"
+                        - text: "}"
+                      - generic [ref=e2209]: "580"
+                      - generic [ref=e2210]:
+                        - generic [ref=e2211]: "581"
+                        - text: $UninstallKey=@()
+                      - generic [ref=e2212]:
+                        - generic [ref=e2213]: "582"
+                        - text: "foreach ($Key in (Get-ChildItem $UninstallKeys)) {"
+                      - generic [ref=e2214]:
+                        - generic [ref=e2215]: "583"
+                        - text: "if ($Key.GetValue(\"DisplayName\") -like \"*CrowdStrike Windows Sensor*\") {"
+                      - generic [ref=e2216]:
+                        - generic [ref=e2217]: "584"
+                        - text: $Output = "" | Select KeyPath,Version,Uninstall
+                      - generic [ref=e2218]:
+                        - generic [ref=e2219]: "585"
+                        - text: $Output.KeyPath = $Key.PSPath
+                      - generic [ref=e2220]:
+                        - generic [ref=e2221]: "586"
+                        - text: $Output.Version = $($Key.GetValue("DisplayVersion"))
+                      - generic [ref=e2222]:
+                        - generic [ref=e2223]: "587"
+                        - text: $Output.Uninstall = "/min /c set __COMPAT_LAYER=RUNASINVOKER && $($Key.GetValue("QuietUninstallString"))"
+                      - generic [ref=e2224]:
+                        - generic [ref=e2225]: "588"
+                        - text: $UninstallKey += $Output
+                      - generic [ref=e2226]:
+                        - generic [ref=e2227]: "589"
+                        - text: "}"
+                      - generic [ref=e2228]:
+                        - generic [ref=e2229]: "590"
+                        - text: "}"
+                      - generic [ref=e2231]: "591"
+                      - generic [ref=e2232]:
+                        - generic [ref=e2233]: "592"
+                        - text: "# Create uninstall string"
+                      - generic [ref=e2234]:
+                        - generic [ref=e2235]: "593"
+                        - text: "if ($UninstallKey.count -gt 1) {"
+                      - generic [ref=e2236]:
+                        - generic [ref=e2237]: "594"
+                        - text: Write-Output "Multiple uninstall key found in registry. Please review this host. Script will continue."
+                      - generic [ref=e2238]:
+                        - generic [ref=e2239]: "595"
+                        - text: "}"
+                      - generic [ref=e2240]:
+                        - generic [ref=e2241]: "596"
+                        - text: "foreach ($_key in $UninstallKey) {"
+                      - generic [ref=e2242]:
+                        - generic [ref=e2243]: "597"
+                        - text: "if ($_key.Version -eq (Get-Item 'C:\\Program Files\\CrowdStrike\\CSFalconService.exe').VersionInfo.FileVersion) {"
+                      - generic [ref=e2244]:
+                        - generic [ref=e2245]: "598"
+                        - text: $Uninstall = $_key.Uninstall
+                      - generic [ref=e2246]:
+                        - generic [ref=e2247]: "599"
+                        - text: "}"
+                      - generic [ref=e2248]:
+                        - generic [ref=e2249]: "600"
+                        - text: "}"
+                      - generic [ref=e2251]: "601"
+                      - generic [ref=e2252]:
+                        - generic [ref=e2253]: "602"
+                        - text: "if (-not $Uninstall) {"
+                      - generic [ref=e2254]:
+                        - generic [ref=e2255]: "603"
+                        - text: throw "QuietUninstallString not found for CrowdStrike Windows Sensor"
+                      - generic [ref=e2256]:
+                        - generic [ref=e2257]: "604"
+                        - text: "}"
+                      - generic [ref=e2259]: "605"
+                      - generic [ref=e2260]:
+                        - generic [ref=e2261]: "606"
+                        - text: "if (-not $BulkToken -and ((Get-ItemProperty (\"HKLM:\\SYSTEM\\CurrentControlSet\\Services\\CSAgent\\Sim\") -Name PW -ErrorAction SilentlyContinue) -or (Get-ItemProperty (\"HKLM:\\SYSTEM\\CrowdStrike\\{9b03c1d9-3138-44ed-9fae-d9f4c034b88d}\\{16e0423f-7058-48c9-a204-725362b67639}\\Default\") -Name PW -ErrorAction SilentlyContinue))) {"
+                      - generic [ref=e2262]:
+                        - generic [ref=e2263]: "607"
+                        - text: "$Param = @{"
+                      - generic [ref=e2264]:
+                        - generic [ref=e2265]: "608"
+                        - text: Uri = "$($SrcHostname)/policy/combined/reveal-uninstall-token/v1"
+                      - generic [ref=e2266]:
+                        - generic [ref=e2267]: "609"
+                        - text: Method = 'post'
+                      - generic [ref=e2268]:
+                        - generic [ref=e2269]: "610"
+                        - text: "Headers = @{"
+                      - generic [ref=e2270]:
+                        - generic [ref=e2271]: "611"
+                        - text: accept = 'application/json'
+                      - generic [ref=e2272]:
+                        - generic [ref=e2273]: "612"
+                        - text: "'content-type' = 'application/json'"
+                      - generic [ref=e2274]:
+                        - generic [ref=e2275]: "613"
+                        - text: authorization = "$($SrcToken.token_type) $($SrcToken.access_token)"
+                      - generic [ref=e2276]:
+                        - generic [ref=e2277]: "614"
+                        - text: "}"
+                      - generic [ref=e2278]:
+                        - generic [ref=e2279]: "615"
+                        - text: "Body = @{"
+                      - generic [ref=e2280]:
+                        - generic [ref=e2281]: "616"
+                        - text: audit_message = $AuditMessage
+                      - generic [ref=e2282]:
+                        - generic [ref=e2283]: "617"
+                        - text: device_id = $HostId
+                      - generic [ref=e2284]:
+                        - generic [ref=e2285]: "618"
+                        - text: "} | ConvertTo-Json"
+                      - generic [ref=e2286]:
+                        - generic [ref=e2287]: "619"
+                        - text: "}"
+                      - generic [ref=e2289]: "620"
+                      - generic [ref=e2290]:
+                        - generic [ref=e2291]: "621"
+                        - text: "# Get sensor uninstall token"
+                      - generic [ref=e2292]:
+                        - generic [ref=e2293]: "622"
+                        - text: "$Request = try {Invoke-WebRequest @Param -UseBasicParsing | ConvertFrom-Json"
+                      - generic [ref=e2294]:
+                        - generic [ref=e2295]: "623"
+                        - text: "} catch {"
+                      - generic [ref=e2296]:
+                        - generic [ref=e2297]: "624"
+                        - text: "if ($_.ErrorDetails) {"
+                      - generic [ref=e2298]:
+                        - generic [ref=e2299]: "625"
+                        - text: $_.ErrorDetails | ConvertFrom-Json
+                      - generic [ref=e2300]:
+                        - generic [ref=e2301]: "626"
+                        - text: "}"
+                      - generic [ref=e2302]:
+                        - generic [ref=e2303]: "627"
+                        - text: "else {"
+                      - generic [ref=e2304]:
+                        - generic [ref=e2305]: "628"
+                        - text: $_.Exception
+                      - generic [ref=e2306]:
+                        - generic [ref=e2307]: "629"
+                        - text: "}"
+                      - generic [ref=e2308]:
+                        - generic [ref=e2309]: "630"
+                        - text: "}"
+                      - generic [ref=e2310]:
+                        - generic [ref=e2311]: "631"
+                        - text: "if (-not $Request.resources) {"
+                      - generic [ref=e2312]:
+                        - generic [ref=e2313]: "632"
+                        - text: "throw \"Unable to retrieve uninstall token from source cloud $($FromCloud) using client id $($SourceId). Return was: $($Request)\""
+                      - generic [ref=e2314]:
+                        - generic [ref=e2315]: "633"
+                        - text: "}"
+                      - generic [ref=e2316]:
+                        - generic [ref=e2317]: "634"
+                        - text: $Uninstall += " MAINTENANCE_TOKEN=$($Request.resources.uninstall_token)"
+                      - generic [ref=e2318]:
+                        - generic [ref=e2319]: "635"
+                        - text: "} elseif ($BulkToken) {"
+                      - generic [ref=e2320]:
+                        - generic [ref=e2321]: "636"
+                        - text: $Uninstall += " MAINTENANCE_TOKEN=$($BulkToken)"
+                      - generic [ref=e2322]:
+                        - generic [ref=e2323]: "637"
+                        - text: "}"
+                      - generic [ref=e2325]: "638"
+                      - generic [ref=e2326]:
+                        - generic [ref=e2327]: "639"
+                        - text: "if ($Action -eq 'Migrate') {"
+                      - generic [ref=e2328]:
+                        - generic [ref=e2329]: "640"
+                        - text: "Start-Process -FilePath cmd.exe -ArgumentList $Uninstall -PassThru | ForEach-Object {"
+                      - generic [ref=e2330]:
+                        - generic [ref=e2331]: "641"
+                        - text: Write-Output "[$($_.Id)] '$($_.ProcessName)' beginning removal; sensor will become unresponsive..."
+                      - generic [ref=e2332]:
+                        - generic [ref=e2333]: "642"
+                        - text: "$WaitInstall = (\"-WindowStyle Hidden -Command &{ Wait-Process -Id $($_.Id); do { Start-Sleep -Seconds 5 } until ((Get-Service\" +"
+                      - generic [ref=e2334]:
+                        - generic [ref=e2335]: "643"
+                        - text: "\" -Name CSFalconService -ErrorAction SilentlyContinue) -eq `$null -And @(Get-Process -ErrorAction\" +"
+                      - generic [ref=e2336]:
+                        - generic [ref=e2337]: "644"
+                        - text: "\" SilentlyContinue msiexec).count -le 1); set __COMPAT_LAYER=RUNASINVOKER ; Start-Process -FilePath\" +"
+                      - generic [ref=e2338]:
+                        - generic [ref=e2339]: "645"
+                        - text: "\" $InstallerPath -ArgumentList '$InstallArgs'}\")"
+                      - generic [ref=e2340]:
+                        - generic [ref=e2341]: "646"
+                        - text: Start-Process -FilePath powershell.exe -ArgumentList $WaitInstall
+                      - generic [ref=e2342]:
+                        - generic [ref=e2343]: "647"
+                        - text: "}"
+                      - generic [ref=e2344]:
+                        - generic [ref=e2345]: "648"
+                        - text: "} elseif ($Action -eq 'Recover') {"
+                      - generic [ref=e2346]:
+                        - generic [ref=e2347]: "649"
+                        - text: $InstallArgs += " MAINTENANCE_TOKEN=$($Request.resources.uninstall_token)"
+                      - generic [ref=e2348]:
+                        - generic [ref=e2349]: "650"
+                        - text: "set __COMPAT_LAYER=RUNASINVOKER ; Start-Process -FilePath $InstallerPath -ArgumentList '$InstallArgs' -PassThru | ForEach-Object {"
+                      - generic [ref=e2350]:
+                        - generic [ref=e2351]: "651"
+                        - text: Write-Output "[$($_.Id)] '$($_.ProcessName)' beginning recover; sensor will become unresponsive..."
+                      - generic [ref=e2352]:
+                        - generic [ref=e2353]: "652"
+                        - text: "Write-Output \"[$($_.Id)] Beginning recover using the following arguments: '$($InstallArgs)' ...\""
+                      - generic [ref=e2354]:
+                        - generic [ref=e2355]: "653"
+                        - text: "}"
+                      - generic [ref=e2356]:
+                        - generic [ref=e2357]: "654"
+                        - text: "} elseif ($Action -eq 'Uninstall') {"
+                      - generic [ref=e2358]:
+                        - generic [ref=e2359]: "655"
+                        - text: "Start-Process -FilePath cmd.exe -ArgumentList $Uninstall -PassThru | ForEach-Object {"
+                      - generic [ref=e2360]:
+                        - generic [ref=e2361]: "656"
+                        - text: Write-Output "[$($_.Id)] '$($_.ProcessName)' beginning removal; sensor will become unresponsive..."
+                      - generic [ref=e2362]:
+                        - generic [ref=e2363]: "657"
+                        - text: "}"
+                      - generic [ref=e2364]:
+                        - generic [ref=e2365]: "658"
+                        - text: "}"
+                      - generic [ref=e2367]: "659"
+                      - generic [ref=e2368]:
+                        - generic [ref=e2369]: "660"
+                        - text: "}"
+                      - generic [ref=e2371]: "661"
+          - generic [ref=e2376]:
+            - button "Previous record" [disabled] [ref=e2377]:
+              - img [ref=e2378]
+            - button "Next record" [ref=e2380] [cursor=pointer]:
+              - img [ref=e2381]
+            - button "Edit script" [ref=e2383] [cursor=pointer]:
+              - img [ref=e2384]
+              - text: Edit script

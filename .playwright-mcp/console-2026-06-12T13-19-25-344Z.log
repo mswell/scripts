@@ -1,0 +1,49 @@
+[    6156ms] [WARNING] You have set a custom wheel sensitivity.  This will make your app zoom unnaturally when using mainstream mice.  You should change this value from the default only if you can guarantee that all your users will use the same hardware and OS configuration as your current machine. @ https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.4bd80f92c96e4aa58538.maverick.js:1
+[    6225ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.4bd80f92c96e4aa58538.maverick.js:1
+[    6226ms] [ERROR] SyntaxError: Expected ',' or '}' after property value in JSON at position 80035 (line 1 column 80036)
+    at JSON.parse (<anonymous>)
+    at m.deserializeSitemap (https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.16ecc0358a862e1e916d.maverick.js:5:6386919)
+    at m.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.16ecc0358a862e1e916d.maverick.js:5:6386076)
+    at async f.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.16ecc0358a862e1e916d.maverick.js:2:429849) @ https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.4bd80f92c96e4aa58538.maverick.js:1
+[    6450ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://falcon.us-2.crowdstrike.com/api2/uilogging/entities/logs/v1:0
+[   19004ms] [WARNING] You have set a custom wheel sensitivity.  This will make your app zoom unnaturally when using mainstream mice.  You should change this value from the default only if you can guarantee that all your users will use the same hardware and OS configuration as your current machine. @ https://assets.falcon.us-2.crowdstrike.com/workflow/509d387767/assets/chunk.4bd80f92c96e4aa58538.maverick.js:1
+[   84711ms] [WARNING] Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more info.
+Arguments: 
+[0] _isAMomentObject: true, _isUTC: false, _useUTC: false, _l: undefined, _i: 2026-06-12 13:06:27.385 +0000 UTC, _f: undefined, _strict: undefined, _locale: [object Object]
+Error
+    at r.createFromInputFallback (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1514345)
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536062
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536113
+    at It (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536425)
+    at Dt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536686)
+    at Lt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536768)
+    at r (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1511267)
+    at get isWithinGracePeriod (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2656556)
+    at y.verify (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2650457) @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   85410ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   85415ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   85420ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   85426ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   88564ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets.falcon.us-2.crowdstrike.com/complete/2b1b3ab1ef/assets/chunk.6619aad1bfecdbdb680b.maverick.js:1
+[   88565ms] [ERROR] SyntaxError: Expected ',' or '}' after property value in JSON at position 80035 (line 1 column 80036)
+    at JSON.parse (<anonymous>)
+    at m.deserializeSitemap (https://assets.falcon.us-2.crowdstrike.com/complete/2b1b3ab1ef/assets/chunk.2b1c36519db8145fee9d.maverick.js:5:1719960)
+    at m.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/complete/2b1b3ab1ef/assets/chunk.2b1c36519db8145fee9d.maverick.js:5:1719117)
+    at async C.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/complete/2b1b3ab1ef/assets/chunk.2b1c36519db8145fee9d.maverick.js:5:1714919) @ https://assets.falcon.us-2.crowdstrike.com/complete/2b1b3ab1ef/assets/chunk.6619aad1bfecdbdb680b.maverick.js:1
+[   99086ms] [WARNING] Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more info.
+Arguments: 
+[0] _isAMomentObject: true, _isUTC: false, _useUTC: false, _l: undefined, _i: 2026-06-12 13:06:27.385 +0000 UTC, _f: undefined, _strict: undefined, _locale: [object Object]
+Error
+    at r.createFromInputFallback (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1514345)
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536062
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536113
+    at It (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536425)
+    at Dt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536686)
+    at Lt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536768)
+    at r (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1511267)
+    at get isWithinGracePeriod (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2656556)
+    at y.verify (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2650457) @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   99704ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   99708ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   99711ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   99717ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1

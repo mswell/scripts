@@ -1,0 +1,1984 @@
+- generic [ref=e6]:
+  - banner [ref=e7]:
+    - button "Skip to main content" [ref=e8] [cursor=pointer]
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - button "Menu" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Menu
+        - generic [ref=e17]:
+          - img [ref=e18]
+          - heading "Next-Gen SIEM" [level=1] [ref=e22]:
+            - generic [ref=e24]: Next-Gen SIEM
+          - img [ref=e25]
+          - navigation "Breadcrumb" [ref=e27]:
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "Workflows" [ref=e30] [cursor=pointer]:
+                  - /url: /workflow/fusion
+                  - generic [ref=e32]: Workflows
+                - img [ref=e33]
+              - listitem [ref=e35]:
+                - generic [ref=e38]: Execution log
+        - button "Bookmark this page" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: Bookmark this page
+          - img [ref=e42]
+        - button "Set as landing page" [ref=e44] [cursor=pointer]:
+          - generic [ref=e45]: Set as landing page
+          - img [ref=e46]
+      - button "Search" [ref=e51] [cursor=pointer]:
+        - img [ref=e52]
+        - generic [ref=e54]: Search
+      - generic [ref=e55]:
+        - button "Intercement" [ref=e57] [cursor=pointer]:
+          - generic [ref=e61]: Intercement
+          - img [ref=e62]
+        - generic [ref=e64]:
+          - button "Critical alerts and announcements" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - generic [ref=e69]: Critical alerts and announcements
+          - button "Support quick links" [ref=e71] [cursor=pointer]:
+            - img [ref=e72]
+            - generic [ref=e74]: Support quick links
+          - button "Developer tools" [ref=e76] [cursor=pointer]:
+            - generic [ref=e77]: Developer tools
+            - img [ref=e78]
+          - button "User profile" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: User profile
+          - button "Switch to dark mode" [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]: Switch to dark mode
+            - img [ref=e86]
+    - navigation [ref=e89]:
+      - link "Dashboard" [ref=e90] [cursor=pointer]:
+        - /url: /workflow/fusion/dashboard
+      - link "Content library" [ref=e91] [cursor=pointer]:
+        - /url: /workflow/fusion/executions
+      - link "All workflows" [ref=e92] [cursor=pointer]:
+        - /url: /workflow/fusion/
+      - link "Execution log" [ref=e93] [cursor=pointer]:
+        - /url: /workflow/fusion/executions
+        - text: Execution log
+      - link "Audit log" [ref=e95] [cursor=pointer]:
+        - /url: /workflow/fusion/versions
+      - link "Settings" [ref=e96] [cursor=pointer]:
+        - /url: /workflow/fusion/settings
+  - generic [ref=e99]:
+    - heading "Execution log" [level=1] [ref=e100]:
+      - generic [ref=e101]: Execution log
+      - status [ref=e102]: 84 items
+    - generic [ref=e105]:
+      - generic [ref=e106]:
+        - button "Workflow name" [ref=e109] [cursor=pointer]:
+          - generic [ref=e112]: Workflow name
+          - img
+        - button "Execution date" [ref=e115] [cursor=pointer]:
+          - generic [ref=e118]: Execution date
+          - img
+        - button "Execution status" [ref=e121] [cursor=pointer]:
+          - generic [ref=e124]: Execution status
+          - img
+        - button "Trigger" [ref=e127] [cursor=pointer]:
+          - generic [ref=e130]: Trigger
+          - img
+        - button "Action" [ref=e133] [cursor=pointer]:
+          - generic [ref=e136]: Action
+          - img
+        - button "Last modified by" [ref=e139] [cursor=pointer]:
+          - generic [ref=e142]: Last modified by
+          - img
+      - button "Clear all applied filters" [disabled] [ref=e144]:
+        - generic [ref=e145]:
+          - text: Clear all
+          - img [ref=e146]
+    - grid [ref=e153]:
+      - rowgroup [ref=e154]:
+        - row "Execution date Sort by Execution date in ascending order Workflow name Sort by Workflow name in descending order Resize column Workflow name Version Sort by Version in descending order Resize column Version Execution status Sort by Execution status in descending order Resize column Execution status Trigger Sort by Trigger in descending order Resize column Trigger Last modified by Resize column Last modified by Action Resize column Action Resize column Resize column" [ref=e155]:
+          - columnheader "Execution date Sort by Execution date in ascending order" [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e161]: Execution date
+              - button "Sort by Execution date in ascending order" [ref=e162] [cursor=pointer]:
+                - img [ref=e163]
+          - columnheader "Workflow name Sort by Workflow name in descending order Resize column Workflow name" [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e172]: Workflow name
+              - button "Sort by Workflow name in descending order" [ref=e173] [cursor=pointer]:
+                - img [ref=e174]
+            - button "Resize column Workflow name" [ref=e179]
+          - columnheader "Version Sort by Version in descending order Resize column Version" [ref=e180]:
+            - generic [ref=e181]:
+              - generic [ref=e185]: Version
+              - button "Sort by Version in descending order" [ref=e186] [cursor=pointer]:
+                - img [ref=e187]
+            - button "Resize column Version" [ref=e192]
+          - columnheader "Execution status Sort by Execution status in descending order Resize column Execution status" [ref=e193]:
+            - generic [ref=e194]:
+              - generic [ref=e198]: Execution status
+              - button "Sort by Execution status in descending order" [ref=e199] [cursor=pointer]:
+                - img [ref=e200]
+            - button "Resize column Execution status" [ref=e205]
+          - columnheader "Trigger Sort by Trigger in descending order Resize column Trigger" [ref=e206]:
+            - generic [ref=e207]:
+              - generic [ref=e211]: Trigger
+              - button "Sort by Trigger in descending order" [ref=e212] [cursor=pointer]:
+                - img [ref=e213]
+            - button "Resize column Trigger" [ref=e218]
+          - columnheader "Last modified by Resize column Last modified by" [ref=e219]:
+            - generic [ref=e224]: Last modified by
+            - button "Resize column Last modified by" [ref=e227]
+          - columnheader "Action Resize column Action" [ref=e228]:
+            - generic [ref=e233]: Action
+            - button "Resize column Action" [ref=e236]
+          - columnheader "Resize column" [ref=e237]:
+            - button "Resize column" [ref=e240]
+          - columnheader "Resize column" [ref=e241]:
+            - button "Resize column" [ref=e242]
+      - rowgroup [ref=e243]:
+        - row "Jun. 12, 2026 10:37:35 Migracao - Tenant Workstations (fix - no continue on failure) 6 In progress On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e244] [cursor=pointer]:
+          - cell "Jun. 12, 2026 10:37:35" [ref=e245]:
+            - time [ref=e247]: Jun. 12, 2026 10:37:35
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e248]:
+            - generic [ref=e251]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "6" [ref=e252]:
+            - link "6" [ref=e253]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/6
+          - cell "In progress" [ref=e254]:
+            - generic [ref=e258]: In progress
+          - cell "On demand" [ref=e259]:
+            - generic [ref=e262]: On demand
+          - cell "wellingtons@intercement.com" [ref=e263]:
+            - generic [ref=e265]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e266]:
+            - generic [ref=e269]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e270]:
+            - button "Open menu" [ref=e272]:
+              - img [ref=e273]
+          - cell "View execution details" [ref=e279]:
+            - button "View execution details" [ref=e281]:
+              - img [ref=e282]
+        - row "Jun. 12, 2026 10:17:19 Migracao - Tenant Workstations (fix - no continue on failure) 6 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e284] [cursor=pointer]:
+          - cell "Jun. 12, 2026 10:17:19" [ref=e285]:
+            - time [ref=e287]: Jun. 12, 2026 10:17:19
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e288]:
+            - generic [ref=e291]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "6" [ref=e292]:
+            - link "6" [ref=e293]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/6
+          - cell "Failed" [ref=e294]:
+            - generic [ref=e298]: Failed
+          - cell "On demand" [ref=e299]:
+            - generic [ref=e302]: On demand
+          - cell "wellingtons@intercement.com" [ref=e303]:
+            - generic [ref=e305]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e306]:
+            - generic [ref=e309]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e310]:
+            - button "Open menu" [ref=e312]:
+              - img [ref=e313]
+          - cell "View execution details" [ref=e319]:
+            - button "View execution details" [ref=e321]:
+              - img [ref=e322]
+        - row "Jun. 1, 2026 16:49:44 Migracao - Tenant Workstations (fix - no continue on failure) 6 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e324] [cursor=pointer]:
+          - cell "Jun. 1, 2026 16:49:44" [ref=e325]:
+            - time [ref=e327]: Jun. 1, 2026 16:49:44
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e328]:
+            - generic [ref=e331]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "6" [ref=e332]:
+            - link "6" [ref=e333]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/6
+          - cell "Failed" [ref=e334]:
+            - generic [ref=e338]: Failed
+          - cell "On demand" [ref=e339]:
+            - generic [ref=e342]: On demand
+          - cell "wellingtons@intercement.com" [ref=e343]:
+            - generic [ref=e345]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e346]:
+            - generic [ref=e349]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e350]:
+            - button "Open menu" [ref=e352]:
+              - img [ref=e353]
+          - cell "View execution details" [ref=e359]:
+            - button "View execution details" [ref=e361]:
+              - img [ref=e362]
+        - row "Jun. 1, 2026 16:44:57 Migracao - Tenant Workstations (fix - no continue on failure) 5 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e364] [cursor=pointer]:
+          - cell "Jun. 1, 2026 16:44:57" [ref=e365]:
+            - time [ref=e367]: Jun. 1, 2026 16:44:57
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e368]:
+            - generic [ref=e371]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "5" [ref=e372]:
+            - link "5" [ref=e373]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/5
+          - cell "Failed" [ref=e374]:
+            - generic [ref=e378]: Failed
+          - cell "On demand" [ref=e379]:
+            - generic [ref=e382]: On demand
+          - cell "wellingtons@intercement.com" [ref=e383]:
+            - generic [ref=e385]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e386]:
+            - generic [ref=e389]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e390]:
+            - button "Open menu" [ref=e392]:
+              - img [ref=e393]
+          - cell "View execution details" [ref=e399]:
+            - button "View execution details" [ref=e401]:
+              - img [ref=e402]
+        - row "Jun. 1, 2026 15:38:38 Migracao - Tenant Workstations (fix - no continue on failure) 5 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e404] [cursor=pointer]:
+          - cell "Jun. 1, 2026 15:38:38" [ref=e405]:
+            - time [ref=e407]: Jun. 1, 2026 15:38:38
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e408]:
+            - generic [ref=e411]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "5" [ref=e412]:
+            - link "5" [ref=e413]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/5
+          - cell "Failed" [ref=e414]:
+            - generic [ref=e418]: Failed
+          - cell "On demand" [ref=e419]:
+            - generic [ref=e422]: On demand
+          - cell "wellingtons@intercement.com" [ref=e423]:
+            - generic [ref=e425]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e426]:
+            - generic [ref=e429]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e430]:
+            - button "Open menu" [ref=e432]:
+              - img [ref=e433]
+          - cell "View execution details" [ref=e439]:
+            - button "View execution details" [ref=e441]:
+              - img [ref=e442]
+        - row "Jun. 1, 2026 15:16:05 Migracao - Tenant Workstations (fix - no continue on failure) 4 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e444] [cursor=pointer]:
+          - cell "Jun. 1, 2026 15:16:05" [ref=e445]:
+            - time [ref=e447]: Jun. 1, 2026 15:16:05
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e448]:
+            - generic [ref=e451]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "4" [ref=e452]:
+            - link "4" [ref=e453]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/4
+          - cell "Failed" [ref=e454]:
+            - generic [ref=e458]: Failed
+          - cell "On demand" [ref=e459]:
+            - generic [ref=e462]: On demand
+          - cell "wellingtons@intercement.com" [ref=e463]:
+            - generic [ref=e465]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e466]:
+            - generic [ref=e469]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e470]:
+            - button "Open menu" [ref=e472]:
+              - img [ref=e473]
+          - cell "View execution details" [ref=e479]:
+            - button "View execution details" [ref=e481]:
+              - img [ref=e482]
+        - row "Jun. 1, 2026 14:13:37 Migracao - Tenant Workstations (fix - no continue on failure) 4 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Open menu View execution details" [ref=e484] [cursor=pointer]:
+          - cell "Jun. 1, 2026 14:13:37" [ref=e485]:
+            - time [ref=e487]: Jun. 1, 2026 14:13:37
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e488]:
+            - generic [ref=e491]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "4" [ref=e492]:
+            - link "4" [ref=e493]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/4
+          - cell "Failed" [ref=e494]:
+            - generic [ref=e498]: Failed
+          - cell "On demand" [ref=e499]:
+            - generic [ref=e502]: On demand
+          - cell "wellingtons@intercement.com" [ref=e503]:
+            - generic [ref=e505]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e506]:
+            - generic [ref=e509]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+          - cell "Open menu" [ref=e510]:
+            - button "Open menu" [ref=e512]:
+              - img [ref=e513]
+          - cell "View execution details" [ref=e519]:
+            - button "View execution details" [ref=e521]:
+              - img [ref=e522]
+        - row "May 29, 2026 13:24:59 Migracao - Tenant Workstations (fix - no continue on failure) 3 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file Open menu View execution details" [ref=e524] [cursor=pointer]:
+          - cell "May 29, 2026 13:24:59" [ref=e525]:
+            - time [ref=e527]: May 29, 2026 13:24:59
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e528]:
+            - generic [ref=e531]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "3" [ref=e532]:
+            - link "3" [ref=e533]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/3
+          - cell "Failed" [ref=e534]:
+            - generic [ref=e538]: Failed
+          - cell "On demand" [ref=e539]:
+            - generic [ref=e542]: On demand
+          - cell "wellingtons@intercement.com" [ref=e543]:
+            - generic [ref=e545]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file" [ref=e546]:
+            - generic [ref=e549]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file
+          - cell "Open menu" [ref=e550]:
+            - button "Open menu" [ref=e552]:
+              - img [ref=e553]
+          - cell "View execution details" [ref=e559]:
+            - button "View execution details" [ref=e561]:
+              - img [ref=e562]
+        - row "May 29, 2026 12:58:40 Migracao - Tenant Workstations (fix - no continue on failure) 2 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file Open menu View execution details" [ref=e564] [cursor=pointer]:
+          - cell "May 29, 2026 12:58:40" [ref=e565]:
+            - time [ref=e567]: May 29, 2026 12:58:40
+          - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e568]:
+            - generic [ref=e571]: Migracao - Tenant Workstations (fix - no continue on failure)
+          - cell "2" [ref=e572]:
+            - link "2" [ref=e573]:
+              - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333/versions/2
+          - cell "Failed" [ref=e574]:
+            - generic [ref=e578]: Failed
+          - cell "On demand" [ref=e579]:
+            - generic [ref=e582]: On demand
+          - cell "wellingtons@intercement.com" [ref=e583]:
+            - generic [ref=e585]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file" [ref=e586]:
+            - generic [ref=e589]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3), Put file
+          - cell "Open menu" [ref=e590]:
+            - button "Open menu" [ref=e592]:
+              - img [ref=e593]
+          - cell "View execution details" [ref=e599]:
+            - button "View execution details" [ref=e601]:
+              - img [ref=e602]
+        - row "May 29, 2026 11:42:28 Migração - Tenant Workstations 14 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e604] [cursor=pointer]:
+          - cell "May 29, 2026 11:42:28" [ref=e605]:
+            - time [ref=e607]: May 29, 2026 11:42:28
+          - cell "Migração - Tenant Workstations" [ref=e608]:
+            - generic [ref=e611]: Migração - Tenant Workstations
+          - cell "14" [ref=e612]:
+            - link "14" [ref=e613]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/14
+          - cell "Failed" [ref=e614]:
+            - generic [ref=e618]: Failed
+          - cell "On demand" [ref=e619]:
+            - generic [ref=e622]: On demand
+          - cell "wellingtons@intercement.com" [ref=e623]:
+            - generic [ref=e625]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e626]:
+            - generic [ref=e629]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e630]:
+            - button "Open menu" [ref=e632]:
+              - img [ref=e633]
+          - cell "View execution details" [ref=e639]:
+            - button "View execution details" [ref=e641]:
+              - img [ref=e642]
+        - row "May 26, 2026 16:45:39 Migração - Tenant Workstations 14 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e644] [cursor=pointer]:
+          - cell "May 26, 2026 16:45:39" [ref=e645]:
+            - time [ref=e647]: May 26, 2026 16:45:39
+          - cell "Migração - Tenant Workstations" [ref=e648]:
+            - generic [ref=e651]: Migração - Tenant Workstations
+          - cell "14" [ref=e652]:
+            - link "14" [ref=e653]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/14
+          - cell "Failed" [ref=e654]:
+            - generic [ref=e658]: Failed
+          - cell "On demand" [ref=e659]:
+            - generic [ref=e662]: On demand
+          - cell "wellingtons@intercement.com" [ref=e663]:
+            - generic [ref=e665]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e666]:
+            - generic [ref=e669]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e670]:
+            - button "Open menu" [ref=e672]:
+              - img [ref=e673]
+          - cell "View execution details" [ref=e679]:
+            - button "View execution details" [ref=e681]:
+              - img [ref=e682]
+        - row "May 18, 2026 16:03:19 Migração - Tenant Workstations 14 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e684] [cursor=pointer]:
+          - cell "May 18, 2026 16:03:19" [ref=e685]:
+            - time [ref=e687]: May 18, 2026 16:03:19
+          - cell "Migração - Tenant Workstations" [ref=e688]:
+            - generic [ref=e691]: Migração - Tenant Workstations
+          - cell "14" [ref=e692]:
+            - link "14" [ref=e693]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/14
+          - cell "Failed" [ref=e694]:
+            - generic [ref=e698]: Failed
+          - cell "On demand" [ref=e699]:
+            - generic [ref=e702]: On demand
+          - cell "wellingtons@intercement.com" [ref=e703]:
+            - generic [ref=e705]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e706]:
+            - generic [ref=e709]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e710]:
+            - button "Open menu" [ref=e712]:
+              - img [ref=e713]
+          - cell "View execution details" [ref=e719]:
+            - button "View execution details" [ref=e721]:
+              - img [ref=e722]
+        - row "May 8, 2026 08:56:28 Migração - Tenant 5 Failed On demand asilvabetta.ext@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e724] [cursor=pointer]:
+          - cell "May 8, 2026 08:56:28" [ref=e725]:
+            - time [ref=e727]: May 8, 2026 08:56:28
+          - cell "Migração - Tenant" [ref=e728]:
+            - generic [ref=e731]: Migração - Tenant
+          - cell "5" [ref=e732]:
+            - link "5" [ref=e733]:
+              - /url: /workflow/fusion/b4af45fdce4d4df397726570fb8e6d79/versions/5
+          - cell "Failed" [ref=e734]:
+            - generic [ref=e738]: Failed
+          - cell "On demand" [ref=e739]:
+            - generic [ref=e742]: On demand
+          - cell "asilvabetta.ext@intercement.com" [ref=e743]:
+            - generic [ref=e745]: asilvabetta.ext@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e746]:
+            - generic [ref=e749]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e750]:
+            - button "Open menu" [ref=e752]:
+              - img [ref=e753]
+          - cell "View execution details" [ref=e759]:
+            - button "View execution details" [ref=e761]:
+              - img [ref=e762]
+        - row "May 7, 2026 13:23:13 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e764] [cursor=pointer]:
+          - cell "May 7, 2026 13:23:13" [ref=e765]:
+            - time [ref=e767]: May 7, 2026 13:23:13
+          - cell "Notification Email - Shield Security" [ref=e768]:
+            - generic [ref=e771]: Notification Email - Shield Security
+          - cell "5" [ref=e772]:
+            - link "5" [ref=e773]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e774]:
+            - generic [ref=e778]: Completed
+          - cell "Detection > EPP Detection" [ref=e779]:
+            - generic [ref=e782]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e783]:
+            - generic [ref=e785]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e786]:
+            - generic [ref=e789]: Send email
+          - cell "Open menu" [ref=e790]:
+            - button "Open menu" [ref=e792]:
+              - img [ref=e793]
+          - cell "View execution details" [ref=e799]:
+            - button "View execution details" [ref=e801]:
+              - img [ref=e802]
+        - row "May 7, 2026 13:23:09 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e804] [cursor=pointer]:
+          - cell "May 7, 2026 13:23:09" [ref=e805]:
+            - time [ref=e807]: May 7, 2026 13:23:09
+          - cell "Notification Email - Shield Security" [ref=e808]:
+            - generic [ref=e811]: Notification Email - Shield Security
+          - cell "5" [ref=e812]:
+            - link "5" [ref=e813]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e814]:
+            - generic [ref=e818]: Completed
+          - cell "Detection > EPP Detection" [ref=e819]:
+            - generic [ref=e822]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e823]:
+            - generic [ref=e825]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e826]:
+            - generic [ref=e829]: Send email
+          - cell "Open menu" [ref=e830]:
+            - button "Open menu" [ref=e832]:
+              - img [ref=e833]
+          - cell "View execution details" [ref=e839]:
+            - button "View execution details" [ref=e841]:
+              - img [ref=e842]
+        - row "May 4, 2026 13:14:55 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e844] [cursor=pointer]:
+          - cell "May 4, 2026 13:14:55" [ref=e845]:
+            - time [ref=e847]: May 4, 2026 13:14:55
+          - cell "Notification Email - Shield Security" [ref=e848]:
+            - generic [ref=e851]: Notification Email - Shield Security
+          - cell "5" [ref=e852]:
+            - link "5" [ref=e853]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e854]:
+            - generic [ref=e858]: Completed
+          - cell "Detection > EPP Detection" [ref=e859]:
+            - generic [ref=e862]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e863]:
+            - generic [ref=e865]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e866]:
+            - generic [ref=e869]: Send email
+          - cell "Open menu" [ref=e870]:
+            - button "Open menu" [ref=e872]:
+              - img [ref=e873]
+          - cell "View execution details" [ref=e879]:
+            - button "View execution details" [ref=e881]:
+              - img [ref=e882]
+        - row "May 4, 2026 13:14:41 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e884] [cursor=pointer]:
+          - cell "May 4, 2026 13:14:41" [ref=e885]:
+            - time [ref=e887]: May 4, 2026 13:14:41
+          - cell "Notification Email - Shield Security" [ref=e888]:
+            - generic [ref=e891]: Notification Email - Shield Security
+          - cell "5" [ref=e892]:
+            - link "5" [ref=e893]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e894]:
+            - generic [ref=e898]: Completed
+          - cell "Detection > EPP Detection" [ref=e899]:
+            - generic [ref=e902]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e903]:
+            - generic [ref=e905]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e906]:
+            - generic [ref=e909]: Send email
+          - cell "Open menu" [ref=e910]:
+            - button "Open menu" [ref=e912]:
+              - img [ref=e913]
+          - cell "View execution details" [ref=e919]:
+            - button "View execution details" [ref=e921]:
+              - img [ref=e922]
+        - row "Apr. 24, 2026 16:33:27 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e924] [cursor=pointer]:
+          - cell "Apr. 24, 2026 16:33:27" [ref=e925]:
+            - time [ref=e927]: Apr. 24, 2026 16:33:27
+          - cell "Notification Email - Shield Security" [ref=e928]:
+            - generic [ref=e931]: Notification Email - Shield Security
+          - cell "5" [ref=e932]:
+            - link "5" [ref=e933]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e934]:
+            - generic [ref=e938]: Completed
+          - cell "Detection > EPP Detection" [ref=e939]:
+            - generic [ref=e942]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e943]:
+            - generic [ref=e945]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e946]:
+            - generic [ref=e949]: Send email
+          - cell "Open menu" [ref=e950]:
+            - button "Open menu" [ref=e952]:
+              - img [ref=e953]
+          - cell "View execution details" [ref=e959]:
+            - button "View execution details" [ref=e961]:
+              - img [ref=e962]
+        - row "Apr. 24, 2026 10:05:40 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e964] [cursor=pointer]:
+          - cell "Apr. 24, 2026 10:05:40" [ref=e965]:
+            - time [ref=e967]: Apr. 24, 2026 10:05:40
+          - cell "Notification Email - Shield Security" [ref=e968]:
+            - generic [ref=e971]: Notification Email - Shield Security
+          - cell "5" [ref=e972]:
+            - link "5" [ref=e973]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e974]:
+            - generic [ref=e978]: Completed
+          - cell "Detection > EPP Detection" [ref=e979]:
+            - generic [ref=e982]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e983]:
+            - generic [ref=e985]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e986]:
+            - generic [ref=e989]: Send email
+          - cell "Open menu" [ref=e990]:
+            - button "Open menu" [ref=e992]:
+              - img [ref=e993]
+          - cell "View execution details" [ref=e999]:
+            - button "View execution details" [ref=e1001]:
+              - img [ref=e1002]
+        - row "Apr. 24, 2026 09:46:57 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1004] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:46:57" [ref=e1005]:
+            - time [ref=e1007]: Apr. 24, 2026 09:46:57
+          - cell "Notification Email - Shield Security" [ref=e1008]:
+            - generic [ref=e1011]: Notification Email - Shield Security
+          - cell "5" [ref=e1012]:
+            - link "5" [ref=e1013]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1014]:
+            - generic [ref=e1018]: Completed
+          - cell "Detection > EPP Detection" [ref=e1019]:
+            - generic [ref=e1022]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1023]:
+            - generic [ref=e1025]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1026]:
+            - generic [ref=e1029]: Send email
+          - cell "Open menu" [ref=e1030]:
+            - button "Open menu" [ref=e1032]:
+              - img [ref=e1033]
+          - cell "View execution details" [ref=e1039]:
+            - button "View execution details" [ref=e1041]:
+              - img [ref=e1042]
+        - row "Apr. 24, 2026 09:41:15 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1044] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:41:15" [ref=e1045]:
+            - time [ref=e1047]: Apr. 24, 2026 09:41:15
+          - cell "Notification Email - Shield Security" [ref=e1048]:
+            - generic [ref=e1051]: Notification Email - Shield Security
+          - cell "5" [ref=e1052]:
+            - link "5" [ref=e1053]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1054]:
+            - generic [ref=e1058]: Completed
+          - cell "Detection > EPP Detection" [ref=e1059]:
+            - generic [ref=e1062]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1063]:
+            - generic [ref=e1065]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1066]:
+            - generic [ref=e1069]: Send email
+          - cell "Open menu" [ref=e1070]:
+            - button "Open menu" [ref=e1072]:
+              - img [ref=e1073]
+          - cell "View execution details" [ref=e1079]:
+            - button "View execution details" [ref=e1081]:
+              - img [ref=e1082]
+        - row "Apr. 24, 2026 09:39:17 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1084] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:39:17" [ref=e1085]:
+            - time [ref=e1087]: Apr. 24, 2026 09:39:17
+          - cell "Notification Email - Shield Security" [ref=e1088]:
+            - generic [ref=e1091]: Notification Email - Shield Security
+          - cell "5" [ref=e1092]:
+            - link "5" [ref=e1093]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1094]:
+            - generic [ref=e1098]: Completed
+          - cell "Detection > EPP Detection" [ref=e1099]:
+            - generic [ref=e1102]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1103]:
+            - generic [ref=e1105]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1106]:
+            - generic [ref=e1109]: Send email
+          - cell "Open menu" [ref=e1110]:
+            - button "Open menu" [ref=e1112]:
+              - img [ref=e1113]
+          - cell "View execution details" [ref=e1119]:
+            - button "View execution details" [ref=e1121]:
+              - img [ref=e1122]
+        - row "Apr. 24, 2026 09:36:42 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1124] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:36:42" [ref=e1125]:
+            - time [ref=e1127]: Apr. 24, 2026 09:36:42
+          - cell "Notification Email - Shield Security" [ref=e1128]:
+            - generic [ref=e1131]: Notification Email - Shield Security
+          - cell "5" [ref=e1132]:
+            - link "5" [ref=e1133]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1134]:
+            - generic [ref=e1138]: Completed
+          - cell "Detection > EPP Detection" [ref=e1139]:
+            - generic [ref=e1142]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1143]:
+            - generic [ref=e1145]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1146]:
+            - generic [ref=e1149]: Send email
+          - cell "Open menu" [ref=e1150]:
+            - button "Open menu" [ref=e1152]:
+              - img [ref=e1153]
+          - cell "View execution details" [ref=e1159]:
+            - button "View execution details" [ref=e1161]:
+              - img [ref=e1162]
+        - row "Apr. 24, 2026 09:36:41 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1164] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:36:41" [ref=e1165]:
+            - time [ref=e1167]: Apr. 24, 2026 09:36:41
+          - cell "Notification Email - Shield Security" [ref=e1168]:
+            - generic [ref=e1171]: Notification Email - Shield Security
+          - cell "5" [ref=e1172]:
+            - link "5" [ref=e1173]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1174]:
+            - generic [ref=e1178]: Completed
+          - cell "Detection > EPP Detection" [ref=e1179]:
+            - generic [ref=e1182]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1183]:
+            - generic [ref=e1185]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1186]:
+            - generic [ref=e1189]: Send email
+          - cell "Open menu" [ref=e1190]:
+            - button "Open menu" [ref=e1192]:
+              - img [ref=e1193]
+          - cell "View execution details" [ref=e1199]:
+            - button "View execution details" [ref=e1201]:
+              - img [ref=e1202]
+        - row "Apr. 24, 2026 09:34:49 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1204] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:34:49" [ref=e1205]:
+            - time [ref=e1207]: Apr. 24, 2026 09:34:49
+          - cell "Notification Email - Shield Security" [ref=e1208]:
+            - generic [ref=e1211]: Notification Email - Shield Security
+          - cell "5" [ref=e1212]:
+            - link "5" [ref=e1213]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1214]:
+            - generic [ref=e1218]: Completed
+          - cell "Detection > EPP Detection" [ref=e1219]:
+            - generic [ref=e1222]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1223]:
+            - generic [ref=e1225]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1226]:
+            - generic [ref=e1229]: Send email
+          - cell "Open menu" [ref=e1230]:
+            - button "Open menu" [ref=e1232]:
+              - img [ref=e1233]
+          - cell "View execution details" [ref=e1239]:
+            - button "View execution details" [ref=e1241]:
+              - img [ref=e1242]
+        - row "Apr. 24, 2026 09:34:03 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1244] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:34:03" [ref=e1245]:
+            - time [ref=e1247]: Apr. 24, 2026 09:34:03
+          - cell "Notification Email - Shield Security" [ref=e1248]:
+            - generic [ref=e1251]: Notification Email - Shield Security
+          - cell "5" [ref=e1252]:
+            - link "5" [ref=e1253]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1254]:
+            - generic [ref=e1258]: Completed
+          - cell "Detection > EPP Detection" [ref=e1259]:
+            - generic [ref=e1262]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1263]:
+            - generic [ref=e1265]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1266]:
+            - generic [ref=e1269]: Send email
+          - cell "Open menu" [ref=e1270]:
+            - button "Open menu" [ref=e1272]:
+              - img [ref=e1273]
+          - cell "View execution details" [ref=e1279]:
+            - button "View execution details" [ref=e1281]:
+              - img [ref=e1282]
+        - row "Apr. 24, 2026 09:29:52 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1284] [cursor=pointer]:
+          - cell "Apr. 24, 2026 09:29:52" [ref=e1285]:
+            - time [ref=e1287]: Apr. 24, 2026 09:29:52
+          - cell "Notification Email - Shield Security" [ref=e1288]:
+            - generic [ref=e1291]: Notification Email - Shield Security
+          - cell "5" [ref=e1292]:
+            - link "5" [ref=e1293]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1294]:
+            - generic [ref=e1298]: Completed
+          - cell "Detection > EPP Detection" [ref=e1299]:
+            - generic [ref=e1302]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1303]:
+            - generic [ref=e1305]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1306]:
+            - generic [ref=e1309]: Send email
+          - cell "Open menu" [ref=e1310]:
+            - button "Open menu" [ref=e1312]:
+              - img [ref=e1313]
+          - cell "View execution details" [ref=e1319]:
+            - button "View execution details" [ref=e1321]:
+              - img [ref=e1322]
+        - row "Apr. 21, 2026 15:37:58 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1324] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:37:58" [ref=e1325]:
+            - time [ref=e1327]: Apr. 21, 2026 15:37:58
+          - cell "Notification Email - Shield Security" [ref=e1328]:
+            - generic [ref=e1331]: Notification Email - Shield Security
+          - cell "5" [ref=e1332]:
+            - link "5" [ref=e1333]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1334]:
+            - generic [ref=e1338]: Completed
+          - cell "Detection > EPP Detection" [ref=e1339]:
+            - generic [ref=e1342]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1343]:
+            - generic [ref=e1345]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1346]:
+            - generic [ref=e1349]: Send email
+          - cell "Open menu" [ref=e1350]:
+            - button "Open menu" [ref=e1352]:
+              - img [ref=e1353]
+          - cell "View execution details" [ref=e1359]:
+            - button "View execution details" [ref=e1361]:
+              - img [ref=e1362]
+        - row "Apr. 21, 2026 15:37:56 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1364] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:37:56" [ref=e1365]:
+            - time [ref=e1367]: Apr. 21, 2026 15:37:56
+          - cell "Notification Email - Shield Security" [ref=e1368]:
+            - generic [ref=e1371]: Notification Email - Shield Security
+          - cell "5" [ref=e1372]:
+            - link "5" [ref=e1373]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1374]:
+            - generic [ref=e1378]: Completed
+          - cell "Detection > EPP Detection" [ref=e1379]:
+            - generic [ref=e1382]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1383]:
+            - generic [ref=e1385]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1386]:
+            - generic [ref=e1389]: Send email
+          - cell "Open menu" [ref=e1390]:
+            - button "Open menu" [ref=e1392]:
+              - img [ref=e1393]
+          - cell "View execution details" [ref=e1399]:
+            - button "View execution details" [ref=e1401]:
+              - img [ref=e1402]
+        - row "Apr. 21, 2026 15:35:44 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1404] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:35:44" [ref=e1405]:
+            - time [ref=e1407]: Apr. 21, 2026 15:35:44
+          - cell "Notification Email - Shield Security" [ref=e1408]:
+            - generic [ref=e1411]: Notification Email - Shield Security
+          - cell "5" [ref=e1412]:
+            - link "5" [ref=e1413]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1414]:
+            - generic [ref=e1418]: Completed
+          - cell "Detection > EPP Detection" [ref=e1419]:
+            - generic [ref=e1422]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1423]:
+            - generic [ref=e1425]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1426]:
+            - generic [ref=e1429]: Send email
+          - cell "Open menu" [ref=e1430]:
+            - button "Open menu" [ref=e1432]:
+              - img [ref=e1433]
+          - cell "View execution details" [ref=e1439]:
+            - button "View execution details" [ref=e1441]:
+              - img [ref=e1442]
+        - row "Apr. 21, 2026 15:35:32 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1444] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:35:32" [ref=e1445]:
+            - time [ref=e1447]: Apr. 21, 2026 15:35:32
+          - cell "Notification Email - Shield Security" [ref=e1448]:
+            - generic [ref=e1451]: Notification Email - Shield Security
+          - cell "5" [ref=e1452]:
+            - link "5" [ref=e1453]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1454]:
+            - generic [ref=e1458]: Completed
+          - cell "Detection > EPP Detection" [ref=e1459]:
+            - generic [ref=e1462]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1463]:
+            - generic [ref=e1465]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1466]:
+            - generic [ref=e1469]: Send email
+          - cell "Open menu" [ref=e1470]:
+            - button "Open menu" [ref=e1472]:
+              - img [ref=e1473]
+          - cell "View execution details" [ref=e1479]:
+            - button "View execution details" [ref=e1481]:
+              - img [ref=e1482]
+        - row "Apr. 21, 2026 15:33:16 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1484] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:33:16" [ref=e1485]:
+            - time [ref=e1487]: Apr. 21, 2026 15:33:16
+          - cell "Notification Email - Shield Security" [ref=e1488]:
+            - generic [ref=e1491]: Notification Email - Shield Security
+          - cell "5" [ref=e1492]:
+            - link "5" [ref=e1493]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1494]:
+            - generic [ref=e1498]: Completed
+          - cell "Detection > EPP Detection" [ref=e1499]:
+            - generic [ref=e1502]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1503]:
+            - generic [ref=e1505]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1506]:
+            - generic [ref=e1509]: Send email
+          - cell "Open menu" [ref=e1510]:
+            - button "Open menu" [ref=e1512]:
+              - img [ref=e1513]
+          - cell "View execution details" [ref=e1519]:
+            - button "View execution details" [ref=e1521]:
+              - img [ref=e1522]
+        - row "Apr. 21, 2026 15:33:08 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1524] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:33:08" [ref=e1525]:
+            - time [ref=e1527]: Apr. 21, 2026 15:33:08
+          - cell "Notification Email - Shield Security" [ref=e1528]:
+            - generic [ref=e1531]: Notification Email - Shield Security
+          - cell "5" [ref=e1532]:
+            - link "5" [ref=e1533]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1534]:
+            - generic [ref=e1538]: Completed
+          - cell "Detection > EPP Detection" [ref=e1539]:
+            - generic [ref=e1542]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1543]:
+            - generic [ref=e1545]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1546]:
+            - generic [ref=e1549]: Send email
+          - cell "Open menu" [ref=e1550]:
+            - button "Open menu" [ref=e1552]:
+              - img [ref=e1553]
+          - cell "View execution details" [ref=e1559]:
+            - button "View execution details" [ref=e1561]:
+              - img [ref=e1562]
+        - row "Apr. 21, 2026 15:27:36 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1564] [cursor=pointer]:
+          - cell "Apr. 21, 2026 15:27:36" [ref=e1565]:
+            - time [ref=e1567]: Apr. 21, 2026 15:27:36
+          - cell "Notification Email - Shield Security" [ref=e1568]:
+            - generic [ref=e1571]: Notification Email - Shield Security
+          - cell "5" [ref=e1572]:
+            - link "5" [ref=e1573]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1574]:
+            - generic [ref=e1578]: Completed
+          - cell "Detection > EPP Detection" [ref=e1579]:
+            - generic [ref=e1582]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1583]:
+            - generic [ref=e1585]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1586]:
+            - generic [ref=e1589]: Send email
+          - cell "Open menu" [ref=e1590]:
+            - button "Open menu" [ref=e1592]:
+              - img [ref=e1593]
+          - cell "View execution details" [ref=e1599]:
+            - button "View execution details" [ref=e1601]:
+              - img [ref=e1602]
+        - row "Apr. 21, 2026 05:32:19 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1604] [cursor=pointer]:
+          - cell "Apr. 21, 2026 05:32:19" [ref=e1605]:
+            - time [ref=e1607]: Apr. 21, 2026 05:32:19
+          - cell "Notification Email - Shield Security" [ref=e1608]:
+            - generic [ref=e1611]: Notification Email - Shield Security
+          - cell "5" [ref=e1612]:
+            - link "5" [ref=e1613]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1614]:
+            - generic [ref=e1618]: Completed
+          - cell "Detection > EPP Detection" [ref=e1619]:
+            - generic [ref=e1622]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1623]:
+            - generic [ref=e1625]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1626]:
+            - generic [ref=e1629]: Send email
+          - cell "Open menu" [ref=e1630]:
+            - button "Open menu" [ref=e1632]:
+              - img [ref=e1633]
+          - cell "View execution details" [ref=e1639]:
+            - button "View execution details" [ref=e1641]:
+              - img [ref=e1642]
+        - row "Apr. 21, 2026 05:27:16 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1644] [cursor=pointer]:
+          - cell "Apr. 21, 2026 05:27:16" [ref=e1645]:
+            - time [ref=e1647]: Apr. 21, 2026 05:27:16
+          - cell "Notification Email - Shield Security" [ref=e1648]:
+            - generic [ref=e1651]: Notification Email - Shield Security
+          - cell "5" [ref=e1652]:
+            - link "5" [ref=e1653]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1654]:
+            - generic [ref=e1658]: Completed
+          - cell "Detection > EPP Detection" [ref=e1659]:
+            - generic [ref=e1662]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1663]:
+            - generic [ref=e1665]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1666]:
+            - generic [ref=e1669]: Send email
+          - cell "Open menu" [ref=e1670]:
+            - button "Open menu" [ref=e1672]:
+              - img [ref=e1673]
+          - cell "View execution details" [ref=e1679]:
+            - button "View execution details" [ref=e1681]:
+              - img [ref=e1682]
+        - row "Apr. 21, 2026 05:22:08 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1684] [cursor=pointer]:
+          - cell "Apr. 21, 2026 05:22:08" [ref=e1685]:
+            - time [ref=e1687]: Apr. 21, 2026 05:22:08
+          - cell "Notification Email - Shield Security" [ref=e1688]:
+            - generic [ref=e1691]: Notification Email - Shield Security
+          - cell "5" [ref=e1692]:
+            - link "5" [ref=e1693]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1694]:
+            - generic [ref=e1698]: Completed
+          - cell "Detection > EPP Detection" [ref=e1699]:
+            - generic [ref=e1702]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1703]:
+            - generic [ref=e1705]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1706]:
+            - generic [ref=e1709]: Send email
+          - cell "Open menu" [ref=e1710]:
+            - button "Open menu" [ref=e1712]:
+              - img [ref=e1713]
+          - cell "View execution details" [ref=e1719]:
+            - button "View execution details" [ref=e1721]:
+              - img [ref=e1722]
+        - row "Apr. 18, 2026 03:22:53 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1724] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:22:53" [ref=e1725]:
+            - time [ref=e1727]: Apr. 18, 2026 03:22:53
+          - cell "Notification Email - Shield Security" [ref=e1728]:
+            - generic [ref=e1731]: Notification Email - Shield Security
+          - cell "5" [ref=e1732]:
+            - link "5" [ref=e1733]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1734]:
+            - generic [ref=e1738]: Completed
+          - cell "Detection > EPP Detection" [ref=e1739]:
+            - generic [ref=e1742]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1743]:
+            - generic [ref=e1745]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1746]:
+            - generic [ref=e1749]: Send email
+          - cell "Open menu" [ref=e1750]:
+            - button "Open menu" [ref=e1752]:
+              - img [ref=e1753]
+          - cell "View execution details" [ref=e1759]:
+            - button "View execution details" [ref=e1761]:
+              - img [ref=e1762]
+        - row "Apr. 18, 2026 03:22:53 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1764] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:22:53" [ref=e1765]:
+            - time [ref=e1767]: Apr. 18, 2026 03:22:53
+          - cell "Notification Email - Shield Security" [ref=e1768]:
+            - generic [ref=e1771]: Notification Email - Shield Security
+          - cell "5" [ref=e1772]:
+            - link "5" [ref=e1773]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1774]:
+            - generic [ref=e1778]: Completed
+          - cell "Detection > EPP Detection" [ref=e1779]:
+            - generic [ref=e1782]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1783]:
+            - generic [ref=e1785]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1786]:
+            - generic [ref=e1789]: Send email
+          - cell "Open menu" [ref=e1790]:
+            - button "Open menu" [ref=e1792]:
+              - img [ref=e1793]
+          - cell "View execution details" [ref=e1799]:
+            - button "View execution details" [ref=e1801]:
+              - img [ref=e1802]
+        - row "Apr. 18, 2026 03:22:53 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1804] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:22:53" [ref=e1805]:
+            - time [ref=e1807]: Apr. 18, 2026 03:22:53
+          - cell "Notification Email - Shield Security" [ref=e1808]:
+            - generic [ref=e1811]: Notification Email - Shield Security
+          - cell "5" [ref=e1812]:
+            - link "5" [ref=e1813]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1814]:
+            - generic [ref=e1818]: Completed
+          - cell "Detection > EPP Detection" [ref=e1819]:
+            - generic [ref=e1822]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1823]:
+            - generic [ref=e1825]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1826]:
+            - generic [ref=e1829]: Send email
+          - cell "Open menu" [ref=e1830]:
+            - button "Open menu" [ref=e1832]:
+              - img [ref=e1833]
+          - cell "View execution details" [ref=e1839]:
+            - button "View execution details" [ref=e1841]:
+              - img [ref=e1842]
+        - row "Apr. 18, 2026 03:21:38 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1844] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:21:38" [ref=e1845]:
+            - time [ref=e1847]: Apr. 18, 2026 03:21:38
+          - cell "Notification Email - Shield Security" [ref=e1848]:
+            - generic [ref=e1851]: Notification Email - Shield Security
+          - cell "5" [ref=e1852]:
+            - link "5" [ref=e1853]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1854]:
+            - generic [ref=e1858]: Completed
+          - cell "Detection > EPP Detection" [ref=e1859]:
+            - generic [ref=e1862]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1863]:
+            - generic [ref=e1865]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1866]:
+            - generic [ref=e1869]: Send email
+          - cell "Open menu" [ref=e1870]:
+            - button "Open menu" [ref=e1872]:
+              - img [ref=e1873]
+          - cell "View execution details" [ref=e1879]:
+            - button "View execution details" [ref=e1881]:
+              - img [ref=e1882]
+        - row "Apr. 18, 2026 03:21:38 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1884] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:21:38" [ref=e1885]:
+            - time [ref=e1887]: Apr. 18, 2026 03:21:38
+          - cell "Notification Email - Shield Security" [ref=e1888]:
+            - generic [ref=e1891]: Notification Email - Shield Security
+          - cell "5" [ref=e1892]:
+            - link "5" [ref=e1893]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1894]:
+            - generic [ref=e1898]: Completed
+          - cell "Detection > EPP Detection" [ref=e1899]:
+            - generic [ref=e1902]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1903]:
+            - generic [ref=e1905]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1906]:
+            - generic [ref=e1909]: Send email
+          - cell "Open menu" [ref=e1910]:
+            - button "Open menu" [ref=e1912]:
+              - img [ref=e1913]
+          - cell "View execution details" [ref=e1919]:
+            - button "View execution details" [ref=e1921]:
+              - img [ref=e1922]
+        - row "Apr. 18, 2026 03:21:38 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1924] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:21:38" [ref=e1925]:
+            - time [ref=e1927]: Apr. 18, 2026 03:21:38
+          - cell "Notification Email - Shield Security" [ref=e1928]:
+            - generic [ref=e1931]: Notification Email - Shield Security
+          - cell "5" [ref=e1932]:
+            - link "5" [ref=e1933]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1934]:
+            - generic [ref=e1938]: Completed
+          - cell "Detection > EPP Detection" [ref=e1939]:
+            - generic [ref=e1942]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1943]:
+            - generic [ref=e1945]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1946]:
+            - generic [ref=e1949]: Send email
+          - cell "Open menu" [ref=e1950]:
+            - button "Open menu" [ref=e1952]:
+              - img [ref=e1953]
+          - cell "View execution details" [ref=e1959]:
+            - button "View execution details" [ref=e1961]:
+              - img [ref=e1962]
+        - row "Apr. 18, 2026 03:21:37 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e1964] [cursor=pointer]:
+          - cell "Apr. 18, 2026 03:21:37" [ref=e1965]:
+            - time [ref=e1967]: Apr. 18, 2026 03:21:37
+          - cell "Notification Email - Shield Security" [ref=e1968]:
+            - generic [ref=e1971]: Notification Email - Shield Security
+          - cell "5" [ref=e1972]:
+            - link "5" [ref=e1973]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e1974]:
+            - generic [ref=e1978]: Completed
+          - cell "Detection > EPP Detection" [ref=e1979]:
+            - generic [ref=e1982]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e1983]:
+            - generic [ref=e1985]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e1986]:
+            - generic [ref=e1989]: Send email
+          - cell "Open menu" [ref=e1990]:
+            - button "Open menu" [ref=e1992]:
+              - img [ref=e1993]
+          - cell "View execution details" [ref=e1999]:
+            - button "View execution details" [ref=e2001]:
+              - img [ref=e2002]
+        - row "Apr. 16, 2026 06:49:45 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2004] [cursor=pointer]:
+          - cell "Apr. 16, 2026 06:49:45" [ref=e2005]:
+            - time [ref=e2007]: Apr. 16, 2026 06:49:45
+          - cell "Notification Email - Shield Security" [ref=e2008]:
+            - generic [ref=e2011]: Notification Email - Shield Security
+          - cell "5" [ref=e2012]:
+            - link "5" [ref=e2013]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2014]:
+            - generic [ref=e2018]: Completed
+          - cell "Detection > EPP Detection" [ref=e2019]:
+            - generic [ref=e2022]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2023]:
+            - generic [ref=e2025]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2026]:
+            - generic [ref=e2029]: Send email
+          - cell "Open menu" [ref=e2030]:
+            - button "Open menu" [ref=e2032]:
+              - img [ref=e2033]
+          - cell "View execution details" [ref=e2039]:
+            - button "View execution details" [ref=e2041]:
+              - img [ref=e2042]
+        - row "Apr. 16, 2026 06:49:45 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2044] [cursor=pointer]:
+          - cell "Apr. 16, 2026 06:49:45" [ref=e2045]:
+            - time [ref=e2047]: Apr. 16, 2026 06:49:45
+          - cell "Notification Email - Shield Security" [ref=e2048]:
+            - generic [ref=e2051]: Notification Email - Shield Security
+          - cell "5" [ref=e2052]:
+            - link "5" [ref=e2053]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2054]:
+            - generic [ref=e2058]: Completed
+          - cell "Detection > EPP Detection" [ref=e2059]:
+            - generic [ref=e2062]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2063]:
+            - generic [ref=e2065]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2066]:
+            - generic [ref=e2069]: Send email
+          - cell "Open menu" [ref=e2070]:
+            - button "Open menu" [ref=e2072]:
+              - img [ref=e2073]
+          - cell "View execution details" [ref=e2079]:
+            - button "View execution details" [ref=e2081]:
+              - img [ref=e2082]
+        - row "Apr. 14, 2026 07:47:23 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2084] [cursor=pointer]:
+          - cell "Apr. 14, 2026 07:47:23" [ref=e2085]:
+            - time [ref=e2087]: Apr. 14, 2026 07:47:23
+          - cell "Notification Email - Shield Security" [ref=e2088]:
+            - generic [ref=e2091]: Notification Email - Shield Security
+          - cell "5" [ref=e2092]:
+            - link "5" [ref=e2093]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2094]:
+            - generic [ref=e2098]: Completed
+          - cell "Detection > EPP Detection" [ref=e2099]:
+            - generic [ref=e2102]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2103]:
+            - generic [ref=e2105]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2106]:
+            - generic [ref=e2109]: Send email
+          - cell "Open menu" [ref=e2110]:
+            - button "Open menu" [ref=e2112]:
+              - img [ref=e2113]
+          - cell "View execution details" [ref=e2119]:
+            - button "View execution details" [ref=e2121]:
+              - img [ref=e2122]
+        - row "Apr. 14, 2026 06:30:49 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2124] [cursor=pointer]:
+          - cell "Apr. 14, 2026 06:30:49" [ref=e2125]:
+            - time [ref=e2127]: Apr. 14, 2026 06:30:49
+          - cell "Notification Email - Shield Security" [ref=e2128]:
+            - generic [ref=e2131]: Notification Email - Shield Security
+          - cell "5" [ref=e2132]:
+            - link "5" [ref=e2133]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2134]:
+            - generic [ref=e2138]: Completed
+          - cell "Detection > EPP Detection" [ref=e2139]:
+            - generic [ref=e2142]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2143]:
+            - generic [ref=e2145]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2146]:
+            - generic [ref=e2149]: Send email
+          - cell "Open menu" [ref=e2150]:
+            - button "Open menu" [ref=e2152]:
+              - img [ref=e2153]
+          - cell "View execution details" [ref=e2159]:
+            - button "View execution details" [ref=e2161]:
+              - img [ref=e2162]
+        - row "Apr. 13, 2026 13:55:22 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2164] [cursor=pointer]:
+          - cell "Apr. 13, 2026 13:55:22" [ref=e2165]:
+            - time [ref=e2167]: Apr. 13, 2026 13:55:22
+          - cell "Notification Email - Shield Security" [ref=e2168]:
+            - generic [ref=e2171]: Notification Email - Shield Security
+          - cell "5" [ref=e2172]:
+            - link "5" [ref=e2173]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2174]:
+            - generic [ref=e2178]: Completed
+          - cell "Detection > EPP Detection" [ref=e2179]:
+            - generic [ref=e2182]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2183]:
+            - generic [ref=e2185]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2186]:
+            - generic [ref=e2189]: Send email
+          - cell "Open menu" [ref=e2190]:
+            - button "Open menu" [ref=e2192]:
+              - img [ref=e2193]
+          - cell "View execution details" [ref=e2199]:
+            - button "View execution details" [ref=e2201]:
+              - img [ref=e2202]
+        - row "Apr. 12, 2026 15:41:45 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2204] [cursor=pointer]:
+          - cell "Apr. 12, 2026 15:41:45" [ref=e2205]:
+            - time [ref=e2207]: Apr. 12, 2026 15:41:45
+          - cell "Notification Email - Shield Security" [ref=e2208]:
+            - generic [ref=e2211]: Notification Email - Shield Security
+          - cell "5" [ref=e2212]:
+            - link "5" [ref=e2213]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2214]:
+            - generic [ref=e2218]: Completed
+          - cell "Detection > EPP Detection" [ref=e2219]:
+            - generic [ref=e2222]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2223]:
+            - generic [ref=e2225]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2226]:
+            - generic [ref=e2229]: Send email
+          - cell "Open menu" [ref=e2230]:
+            - button "Open menu" [ref=e2232]:
+              - img [ref=e2233]
+          - cell "View execution details" [ref=e2239]:
+            - button "View execution details" [ref=e2241]:
+              - img [ref=e2242]
+        - row "Apr. 11, 2026 19:52:04 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2244] [cursor=pointer]:
+          - cell "Apr. 11, 2026 19:52:04" [ref=e2245]:
+            - time [ref=e2247]: Apr. 11, 2026 19:52:04
+          - cell "Notification Email - Shield Security" [ref=e2248]:
+            - generic [ref=e2251]: Notification Email - Shield Security
+          - cell "5" [ref=e2252]:
+            - link "5" [ref=e2253]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2254]:
+            - generic [ref=e2258]: Completed
+          - cell "Detection > EPP Detection" [ref=e2259]:
+            - generic [ref=e2262]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2263]:
+            - generic [ref=e2265]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2266]:
+            - generic [ref=e2269]: Send email
+          - cell "Open menu" [ref=e2270]:
+            - button "Open menu" [ref=e2272]:
+              - img [ref=e2273]
+          - cell "View execution details" [ref=e2279]:
+            - button "View execution details" [ref=e2281]:
+              - img [ref=e2282]
+        - row "Apr. 11, 2026 19:52:04 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2284] [cursor=pointer]:
+          - cell "Apr. 11, 2026 19:52:04" [ref=e2285]:
+            - time [ref=e2287]: Apr. 11, 2026 19:52:04
+          - cell "Notification Email - Shield Security" [ref=e2288]:
+            - generic [ref=e2291]: Notification Email - Shield Security
+          - cell "5" [ref=e2292]:
+            - link "5" [ref=e2293]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2294]:
+            - generic [ref=e2298]: Completed
+          - cell "Detection > EPP Detection" [ref=e2299]:
+            - generic [ref=e2302]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2303]:
+            - generic [ref=e2305]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2306]:
+            - generic [ref=e2309]: Send email
+          - cell "Open menu" [ref=e2310]:
+            - button "Open menu" [ref=e2312]:
+              - img [ref=e2313]
+          - cell "View execution details" [ref=e2319]:
+            - button "View execution details" [ref=e2321]:
+              - img [ref=e2322]
+        - row "Apr. 11, 2026 12:35:16 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2324] [cursor=pointer]:
+          - cell "Apr. 11, 2026 12:35:16" [ref=e2325]:
+            - time [ref=e2327]: Apr. 11, 2026 12:35:16
+          - cell "Notification Email - Shield Security" [ref=e2328]:
+            - generic [ref=e2331]: Notification Email - Shield Security
+          - cell "5" [ref=e2332]:
+            - link "5" [ref=e2333]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2334]:
+            - generic [ref=e2338]: Completed
+          - cell "Detection > EPP Detection" [ref=e2339]:
+            - generic [ref=e2342]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2343]:
+            - generic [ref=e2345]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2346]:
+            - generic [ref=e2349]: Send email
+          - cell "Open menu" [ref=e2350]:
+            - button "Open menu" [ref=e2352]:
+              - img [ref=e2353]
+          - cell "View execution details" [ref=e2359]:
+            - button "View execution details" [ref=e2361]:
+              - img [ref=e2362]
+        - row "Apr. 10, 2026 11:39:26 Copy of [Copy of [Migração - Tenant Workstations]] 1 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration_Recover Open menu View execution details" [ref=e2364] [cursor=pointer]:
+          - cell "Apr. 10, 2026 11:39:26" [ref=e2365]:
+            - time [ref=e2367]: Apr. 10, 2026 11:39:26
+          - cell "Copy of [Copy of [Migração - Tenant Workstations]]" [ref=e2368]:
+            - generic [ref=e2371]: Copy of [Copy of [Migração - Tenant Workstations]]
+          - cell "1" [ref=e2372]:
+            - link "1" [ref=e2373]:
+              - /url: /workflow/fusion/a1885255ff95421bab684bace0a8d9f9/versions/1
+          - cell "Failed" [ref=e2374]:
+            - generic [ref=e2378]: Failed
+          - cell "On demand" [ref=e2379]:
+            - generic [ref=e2382]: On demand
+          - cell "wellingtons@intercement.com" [ref=e2383]:
+            - generic [ref=e2385]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration_Recover" [ref=e2386]:
+            - generic [ref=e2389]: Delete_sensor_file, Device Query, Get device details, Migration_Recover
+          - cell "Open menu" [ref=e2390]:
+            - button "Open menu" [ref=e2392]:
+              - img [ref=e2393]
+          - cell "View execution details" [ref=e2399]:
+            - button "View execution details" [ref=e2401]:
+              - img [ref=e2402]
+        - row "Apr. 10, 2026 10:01:26 Copy of [Migração - Tenant Workstations] 1 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration Open menu View execution details" [ref=e2404] [cursor=pointer]:
+          - cell "Apr. 10, 2026 10:01:26" [ref=e2405]:
+            - time [ref=e2407]: Apr. 10, 2026 10:01:26
+          - cell "Copy of [Migração - Tenant Workstations]" [ref=e2408]:
+            - generic [ref=e2411]: Copy of [Migração - Tenant Workstations]
+          - cell "1" [ref=e2412]:
+            - link "1" [ref=e2413]:
+              - /url: /workflow/fusion/6733a125716f40c980cb199ca1d4a588/versions/1
+          - cell "Failed" [ref=e2414]:
+            - generic [ref=e2418]: Failed
+          - cell "On demand" [ref=e2419]:
+            - generic [ref=e2422]: On demand
+          - cell "wellingtons@intercement.com" [ref=e2423]:
+            - generic [ref=e2425]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration" [ref=e2426]:
+            - generic [ref=e2429]: Delete_sensor_file, Device Query, Get device details, Migration
+          - cell "Open menu" [ref=e2430]:
+            - button "Open menu" [ref=e2432]:
+              - img [ref=e2433]
+          - cell "View execution details" [ref=e2439]:
+            - button "View execution details" [ref=e2441]:
+              - img [ref=e2442]
+        - row "Apr. 10, 2026 09:26:13 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2444] [cursor=pointer]:
+          - cell "Apr. 10, 2026 09:26:13" [ref=e2445]:
+            - time [ref=e2447]: Apr. 10, 2026 09:26:13
+          - cell "Notification Email - Shield Security" [ref=e2448]:
+            - generic [ref=e2451]: Notification Email - Shield Security
+          - cell "5" [ref=e2452]:
+            - link "5" [ref=e2453]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2454]:
+            - generic [ref=e2458]: Completed
+          - cell "Detection > EPP Detection" [ref=e2459]:
+            - generic [ref=e2462]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2463]:
+            - generic [ref=e2465]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2466]:
+            - generic [ref=e2469]: Send email
+          - cell "Open menu" [ref=e2470]:
+            - button "Open menu" [ref=e2472]:
+              - img [ref=e2473]
+          - cell "View execution details" [ref=e2479]:
+            - button "View execution details" [ref=e2481]:
+              - img [ref=e2482]
+        - row "Apr. 10, 2026 09:26:13 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2484] [cursor=pointer]:
+          - cell "Apr. 10, 2026 09:26:13" [ref=e2485]:
+            - time [ref=e2487]: Apr. 10, 2026 09:26:13
+          - cell "Contencao - Workstation" [ref=e2488]:
+            - generic [ref=e2491]: Contencao - Workstation
+          - cell "3" [ref=e2492]:
+            - link "3" [ref=e2493]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2494]:
+            - generic [ref=e2498]: Completed
+          - cell "Detection > EPP Detection" [ref=e2499]:
+            - generic [ref=e2502]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2503]:
+            - generic [ref=e2505]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2506]:
+            - generic [ref=e2509]: Contain device, Send email
+          - cell "Open menu" [ref=e2510]:
+            - button "Open menu" [ref=e2512]:
+              - img [ref=e2513]
+          - cell "View execution details" [ref=e2519]:
+            - button "View execution details" [ref=e2521]:
+              - img [ref=e2522]
+        - row "Apr. 10, 2026 09:08:00 Migração - Tenant Workstations 13 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e2524] [cursor=pointer]:
+          - cell "Apr. 10, 2026 09:08:00" [ref=e2525]:
+            - time [ref=e2527]: Apr. 10, 2026 09:08:00
+          - cell "Migração - Tenant Workstations" [ref=e2528]:
+            - generic [ref=e2531]: Migração - Tenant Workstations
+          - cell "13" [ref=e2532]:
+            - link "13" [ref=e2533]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/13
+          - cell "Failed" [ref=e2534]:
+            - generic [ref=e2538]: Failed
+          - cell "On demand" [ref=e2539]:
+            - generic [ref=e2542]: On demand
+          - cell "wellingtons@intercement.com" [ref=e2543]:
+            - generic [ref=e2545]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e2546]:
+            - generic [ref=e2549]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e2550]:
+            - button "Open menu" [ref=e2552]:
+              - img [ref=e2553]
+          - cell "View execution details" [ref=e2559]:
+            - button "View execution details" [ref=e2561]:
+              - img [ref=e2562]
+        - row "Apr. 10, 2026 08:13:11 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2564] [cursor=pointer]:
+          - cell "Apr. 10, 2026 08:13:11" [ref=e2565]:
+            - time [ref=e2567]: Apr. 10, 2026 08:13:11
+          - cell "Notification Email - Shield Security" [ref=e2568]:
+            - generic [ref=e2571]: Notification Email - Shield Security
+          - cell "5" [ref=e2572]:
+            - link "5" [ref=e2573]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2574]:
+            - generic [ref=e2578]: Completed
+          - cell "Detection > EPP Detection" [ref=e2579]:
+            - generic [ref=e2582]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2583]:
+            - generic [ref=e2585]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2586]:
+            - generic [ref=e2589]: Send email
+          - cell "Open menu" [ref=e2590]:
+            - button "Open menu" [ref=e2592]:
+              - img [ref=e2593]
+          - cell "View execution details" [ref=e2599]:
+            - button "View execution details" [ref=e2601]:
+              - img [ref=e2602]
+        - row "Apr. 10, 2026 06:49:31 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2604] [cursor=pointer]:
+          - cell "Apr. 10, 2026 06:49:31" [ref=e2605]:
+            - time [ref=e2607]: Apr. 10, 2026 06:49:31
+          - cell "Contencao - Workstation" [ref=e2608]:
+            - generic [ref=e2611]: Contencao - Workstation
+          - cell "3" [ref=e2612]:
+            - link "3" [ref=e2613]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2614]:
+            - generic [ref=e2618]: Completed
+          - cell "Detection > EPP Detection" [ref=e2619]:
+            - generic [ref=e2622]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2623]:
+            - generic [ref=e2625]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2626]:
+            - generic [ref=e2629]: Contain device, Send email
+          - cell "Open menu" [ref=e2630]:
+            - button "Open menu" [ref=e2632]:
+              - img [ref=e2633]
+          - cell "View execution details" [ref=e2639]:
+            - button "View execution details" [ref=e2641]:
+              - img [ref=e2642]
+        - row "Apr. 10, 2026 06:49:31 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2644] [cursor=pointer]:
+          - cell "Apr. 10, 2026 06:49:31" [ref=e2645]:
+            - time [ref=e2647]: Apr. 10, 2026 06:49:31
+          - cell "Notification Email - Shield Security" [ref=e2648]:
+            - generic [ref=e2651]: Notification Email - Shield Security
+          - cell "5" [ref=e2652]:
+            - link "5" [ref=e2653]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2654]:
+            - generic [ref=e2658]: Completed
+          - cell "Detection > EPP Detection" [ref=e2659]:
+            - generic [ref=e2662]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2663]:
+            - generic [ref=e2665]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2666]:
+            - generic [ref=e2669]: Send email
+          - cell "Open menu" [ref=e2670]:
+            - button "Open menu" [ref=e2672]:
+              - img [ref=e2673]
+          - cell "View execution details" [ref=e2679]:
+            - button "View execution details" [ref=e2681]:
+              - img [ref=e2682]
+        - row "Apr. 10, 2026 05:36:23 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2684] [cursor=pointer]:
+          - cell "Apr. 10, 2026 05:36:23" [ref=e2685]:
+            - time [ref=e2687]: Apr. 10, 2026 05:36:23
+          - cell "Notification Email - Shield Security" [ref=e2688]:
+            - generic [ref=e2691]: Notification Email - Shield Security
+          - cell "5" [ref=e2692]:
+            - link "5" [ref=e2693]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2694]:
+            - generic [ref=e2698]: Completed
+          - cell "Detection > EPP Detection" [ref=e2699]:
+            - generic [ref=e2702]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2703]:
+            - generic [ref=e2705]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2706]:
+            - generic [ref=e2709]: Send email
+          - cell "Open menu" [ref=e2710]:
+            - button "Open menu" [ref=e2712]:
+              - img [ref=e2713]
+          - cell "View execution details" [ref=e2719]:
+            - button "View execution details" [ref=e2721]:
+              - img [ref=e2722]
+        - row "Apr. 9, 2026 23:08:07 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2724] [cursor=pointer]:
+          - cell "Apr. 9, 2026 23:08:07" [ref=e2725]:
+            - time [ref=e2727]: Apr. 9, 2026 23:08:07
+          - cell "Contencao - Workstation" [ref=e2728]:
+            - generic [ref=e2731]: Contencao - Workstation
+          - cell "3" [ref=e2732]:
+            - link "3" [ref=e2733]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2734]:
+            - generic [ref=e2738]: Completed
+          - cell "Detection > EPP Detection" [ref=e2739]:
+            - generic [ref=e2742]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2743]:
+            - generic [ref=e2745]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2746]:
+            - generic [ref=e2749]: Contain device, Send email
+          - cell "Open menu" [ref=e2750]:
+            - button "Open menu" [ref=e2752]:
+              - img [ref=e2753]
+          - cell "View execution details" [ref=e2759]:
+            - button "View execution details" [ref=e2761]:
+              - img [ref=e2762]
+        - row "Apr. 9, 2026 23:08:07 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2764] [cursor=pointer]:
+          - cell "Apr. 9, 2026 23:08:07" [ref=e2765]:
+            - time [ref=e2767]: Apr. 9, 2026 23:08:07
+          - cell "Notification Email - Shield Security" [ref=e2768]:
+            - generic [ref=e2771]: Notification Email - Shield Security
+          - cell "5" [ref=e2772]:
+            - link "5" [ref=e2773]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2774]:
+            - generic [ref=e2778]: Completed
+          - cell "Detection > EPP Detection" [ref=e2779]:
+            - generic [ref=e2782]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2783]:
+            - generic [ref=e2785]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2786]:
+            - generic [ref=e2789]: Send email
+          - cell "Open menu" [ref=e2790]:
+            - button "Open menu" [ref=e2792]:
+              - img [ref=e2793]
+          - cell "View execution details" [ref=e2799]:
+            - button "View execution details" [ref=e2801]:
+              - img [ref=e2802]
+        - row "Apr. 9, 2026 22:37:00 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2804] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:37:00" [ref=e2805]:
+            - time [ref=e2807]: Apr. 9, 2026 22:37:00
+          - cell "Notification Email - Shield Security" [ref=e2808]:
+            - generic [ref=e2811]: Notification Email - Shield Security
+          - cell "5" [ref=e2812]:
+            - link "5" [ref=e2813]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2814]:
+            - generic [ref=e2818]: Completed
+          - cell "Detection > EPP Detection" [ref=e2819]:
+            - generic [ref=e2822]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2823]:
+            - generic [ref=e2825]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2826]:
+            - generic [ref=e2829]: Send email
+          - cell "Open menu" [ref=e2830]:
+            - button "Open menu" [ref=e2832]:
+              - img [ref=e2833]
+          - cell "View execution details" [ref=e2839]:
+            - button "View execution details" [ref=e2841]:
+              - img [ref=e2842]
+        - row "Apr. 9, 2026 22:37:00 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2844] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:37:00" [ref=e2845]:
+            - time [ref=e2847]: Apr. 9, 2026 22:37:00
+          - cell "Contencao - Workstation" [ref=e2848]:
+            - generic [ref=e2851]: Contencao - Workstation
+          - cell "3" [ref=e2852]:
+            - link "3" [ref=e2853]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2854]:
+            - generic [ref=e2858]: Completed
+          - cell "Detection > EPP Detection" [ref=e2859]:
+            - generic [ref=e2862]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2863]:
+            - generic [ref=e2865]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2866]:
+            - generic [ref=e2869]: Contain device, Send email
+          - cell "Open menu" [ref=e2870]:
+            - button "Open menu" [ref=e2872]:
+              - img [ref=e2873]
+          - cell "View execution details" [ref=e2879]:
+            - button "View execution details" [ref=e2881]:
+              - img [ref=e2882]
+        - row "Apr. 9, 2026 22:33:57 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e2884] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:33:57" [ref=e2885]:
+            - time [ref=e2887]: Apr. 9, 2026 22:33:57
+          - cell "Notification Email - Shield Security" [ref=e2888]:
+            - generic [ref=e2891]: Notification Email - Shield Security
+          - cell "5" [ref=e2892]:
+            - link "5" [ref=e2893]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e2894]:
+            - generic [ref=e2898]: Completed
+          - cell "Detection > EPP Detection" [ref=e2899]:
+            - generic [ref=e2902]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e2903]:
+            - generic [ref=e2905]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e2906]:
+            - generic [ref=e2909]: Send email
+          - cell "Open menu" [ref=e2910]:
+            - button "Open menu" [ref=e2912]:
+              - img [ref=e2913]
+          - cell "View execution details" [ref=e2919]:
+            - button "View execution details" [ref=e2921]:
+              - img [ref=e2922]
+        - row "Apr. 9, 2026 22:33:57 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2924] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:33:57" [ref=e2925]:
+            - time [ref=e2927]: Apr. 9, 2026 22:33:57
+          - cell "Contencao - Workstation" [ref=e2928]:
+            - generic [ref=e2931]: Contencao - Workstation
+          - cell "3" [ref=e2932]:
+            - link "3" [ref=e2933]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2934]:
+            - generic [ref=e2938]: Completed
+          - cell "Detection > EPP Detection" [ref=e2939]:
+            - generic [ref=e2942]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2943]:
+            - generic [ref=e2945]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2946]:
+            - generic [ref=e2949]: Contain device, Send email
+          - cell "Open menu" [ref=e2950]:
+            - button "Open menu" [ref=e2952]:
+              - img [ref=e2953]
+          - cell "View execution details" [ref=e2959]:
+            - button "View execution details" [ref=e2961]:
+              - img [ref=e2962]
+        - row "Apr. 9, 2026 22:21:59 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e2964] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:21:59" [ref=e2965]:
+            - time [ref=e2967]: Apr. 9, 2026 22:21:59
+          - cell "Contencao - Workstation" [ref=e2968]:
+            - generic [ref=e2971]: Contencao - Workstation
+          - cell "3" [ref=e2972]:
+            - link "3" [ref=e2973]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e2974]:
+            - generic [ref=e2978]: Completed
+          - cell "Detection > EPP Detection" [ref=e2979]:
+            - generic [ref=e2982]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e2983]:
+            - generic [ref=e2985]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e2986]:
+            - generic [ref=e2989]: Contain device, Send email
+          - cell "Open menu" [ref=e2990]:
+            - button "Open menu" [ref=e2992]:
+              - img [ref=e2993]
+          - cell "View execution details" [ref=e2999]:
+            - button "View execution details" [ref=e3001]:
+              - img [ref=e3002]
+        - row "Apr. 9, 2026 22:21:59 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3004] [cursor=pointer]:
+          - cell "Apr. 9, 2026 22:21:59" [ref=e3005]:
+            - time [ref=e3007]: Apr. 9, 2026 22:21:59
+          - cell "Notification Email - Shield Security" [ref=e3008]:
+            - generic [ref=e3011]: Notification Email - Shield Security
+          - cell "5" [ref=e3012]:
+            - link "5" [ref=e3013]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3014]:
+            - generic [ref=e3018]: Completed
+          - cell "Detection > EPP Detection" [ref=e3019]:
+            - generic [ref=e3022]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3023]:
+            - generic [ref=e3025]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3026]:
+            - generic [ref=e3029]: Send email
+          - cell "Open menu" [ref=e3030]:
+            - button "Open menu" [ref=e3032]:
+              - img [ref=e3033]
+          - cell "View execution details" [ref=e3039]:
+            - button "View execution details" [ref=e3041]:
+              - img [ref=e3042]
+        - row "Apr. 9, 2026 20:53:37 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e3044] [cursor=pointer]:
+          - cell "Apr. 9, 2026 20:53:37" [ref=e3045]:
+            - time [ref=e3047]: Apr. 9, 2026 20:53:37
+          - cell "Contencao - Workstation" [ref=e3048]:
+            - generic [ref=e3051]: Contencao - Workstation
+          - cell "3" [ref=e3052]:
+            - link "3" [ref=e3053]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e3054]:
+            - generic [ref=e3058]: Completed
+          - cell "Detection > EPP Detection" [ref=e3059]:
+            - generic [ref=e3062]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e3063]:
+            - generic [ref=e3065]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e3066]:
+            - generic [ref=e3069]: Contain device, Send email
+          - cell "Open menu" [ref=e3070]:
+            - button "Open menu" [ref=e3072]:
+              - img [ref=e3073]
+          - cell "View execution details" [ref=e3079]:
+            - button "View execution details" [ref=e3081]:
+              - img [ref=e3082]
+        - row "Apr. 9, 2026 20:53:37 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3084] [cursor=pointer]:
+          - cell "Apr. 9, 2026 20:53:37" [ref=e3085]:
+            - time [ref=e3087]: Apr. 9, 2026 20:53:37
+          - cell "Notification Email - Shield Security" [ref=e3088]:
+            - generic [ref=e3091]: Notification Email - Shield Security
+          - cell "5" [ref=e3092]:
+            - link "5" [ref=e3093]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3094]:
+            - generic [ref=e3098]: Completed
+          - cell "Detection > EPP Detection" [ref=e3099]:
+            - generic [ref=e3102]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3103]:
+            - generic [ref=e3105]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3106]:
+            - generic [ref=e3109]: Send email
+          - cell "Open menu" [ref=e3110]:
+            - button "Open menu" [ref=e3112]:
+              - img [ref=e3113]
+          - cell "View execution details" [ref=e3119]:
+            - button "View execution details" [ref=e3121]:
+              - img [ref=e3122]
+        - row "Apr. 9, 2026 19:06:12 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3124] [cursor=pointer]:
+          - cell "Apr. 9, 2026 19:06:12" [ref=e3125]:
+            - time [ref=e3127]: Apr. 9, 2026 19:06:12
+          - cell "Notification Email - Shield Security" [ref=e3128]:
+            - generic [ref=e3131]: Notification Email - Shield Security
+          - cell "5" [ref=e3132]:
+            - link "5" [ref=e3133]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3134]:
+            - generic [ref=e3138]: Completed
+          - cell "Detection > EPP Detection" [ref=e3139]:
+            - generic [ref=e3142]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3143]:
+            - generic [ref=e3145]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3146]:
+            - generic [ref=e3149]: Send email
+          - cell "Open menu" [ref=e3150]:
+            - button "Open menu" [ref=e3152]:
+              - img [ref=e3153]
+          - cell "View execution details" [ref=e3159]:
+            - button "View execution details" [ref=e3161]:
+              - img [ref=e3162]
+        - row "Apr. 9, 2026 19:06:12 Contencao - Workstation 3 Completed Detection > EPP Detection wellingtons@intercement.com Contain device, Send email Open menu View execution details" [ref=e3164] [cursor=pointer]:
+          - cell "Apr. 9, 2026 19:06:12" [ref=e3165]:
+            - time [ref=e3167]: Apr. 9, 2026 19:06:12
+          - cell "Contencao - Workstation" [ref=e3168]:
+            - generic [ref=e3171]: Contencao - Workstation
+          - cell "3" [ref=e3172]:
+            - link "3" [ref=e3173]:
+              - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c/versions/3
+          - cell "Completed" [ref=e3174]:
+            - generic [ref=e3178]: Completed
+          - cell "Detection > EPP Detection" [ref=e3179]:
+            - generic [ref=e3182]: Detection > EPP Detection
+          - cell "wellingtons@intercement.com" [ref=e3183]:
+            - generic [ref=e3185]: wellingtons@intercement.com
+          - cell "Contain device, Send email" [ref=e3186]:
+            - generic [ref=e3189]: Contain device, Send email
+          - cell "Open menu" [ref=e3190]:
+            - button "Open menu" [ref=e3192]:
+              - img [ref=e3193]
+          - cell "View execution details" [ref=e3199]:
+            - button "View execution details" [ref=e3201]:
+              - img [ref=e3202]
+        - row "Apr. 8, 2026 14:54:40 Migração - Tenant Workstations 12 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3204] [cursor=pointer]:
+          - cell "Apr. 8, 2026 14:54:40" [ref=e3205]:
+            - time [ref=e3207]: Apr. 8, 2026 14:54:40
+          - cell "Migração - Tenant Workstations" [ref=e3208]:
+            - generic [ref=e3211]: Migração - Tenant Workstations
+          - cell "12" [ref=e3212]:
+            - link "12" [ref=e3213]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/12
+          - cell "Failed" [ref=e3214]:
+            - generic [ref=e3218]: Failed
+          - cell "On demand" [ref=e3219]:
+            - generic [ref=e3222]: On demand
+          - cell "wellingtons@intercement.com" [ref=e3223]:
+            - generic [ref=e3225]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3226]:
+            - generic [ref=e3229]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3230]:
+            - button "Open menu" [ref=e3232]:
+              - img [ref=e3233]
+          - cell "View execution details" [ref=e3239]:
+            - button "View execution details" [ref=e3241]:
+              - img [ref=e3242]
+        - row "Apr. 2, 2026 15:06:57 Migração - Tenant Workstations 12 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3244] [cursor=pointer]:
+          - cell "Apr. 2, 2026 15:06:57" [ref=e3245]:
+            - time [ref=e3247]: Apr. 2, 2026 15:06:57
+          - cell "Migração - Tenant Workstations" [ref=e3248]:
+            - generic [ref=e3251]: Migração - Tenant Workstations
+          - cell "12" [ref=e3252]:
+            - link "12" [ref=e3253]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/12
+          - cell "Failed" [ref=e3254]:
+            - generic [ref=e3258]: Failed
+          - cell "On demand" [ref=e3259]:
+            - generic [ref=e3262]: On demand
+          - cell "wellingtons@intercement.com" [ref=e3263]:
+            - generic [ref=e3265]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3266]:
+            - generic [ref=e3269]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3270]:
+            - button "Open menu" [ref=e3272]:
+              - img [ref=e3273]
+          - cell "View execution details" [ref=e3279]:
+            - button "View execution details" [ref=e3281]:
+              - img [ref=e3282]
+        - row "Apr. 2, 2026 09:29:03 Migração - Tenant Workstations 11 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3284] [cursor=pointer]:
+          - cell "Apr. 2, 2026 09:29:03" [ref=e3285]:
+            - time [ref=e3287]: Apr. 2, 2026 09:29:03
+          - cell "Migração - Tenant Workstations" [ref=e3288]:
+            - generic [ref=e3291]: Migração - Tenant Workstations
+          - cell "11" [ref=e3292]:
+            - link "11" [ref=e3293]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/11
+          - cell "Failed" [ref=e3294]:
+            - generic [ref=e3298]: Failed
+          - cell "On demand" [ref=e3299]:
+            - generic [ref=e3302]: On demand
+          - cell "wellingtons@intercement.com" [ref=e3303]:
+            - generic [ref=e3305]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3306]:
+            - generic [ref=e3309]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3310]:
+            - button "Open menu" [ref=e3312]:
+              - img [ref=e3313]
+          - cell "View execution details" [ref=e3319]:
+            - button "View execution details" [ref=e3321]:
+              - img [ref=e3322]
+        - row "Apr. 1, 2026 14:40:17 Migração - Tenant Workstations 11 Failed On demand wellingtons@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3324] [cursor=pointer]:
+          - cell "Apr. 1, 2026 14:40:17" [ref=e3325]:
+            - time [ref=e3327]: Apr. 1, 2026 14:40:17
+          - cell "Migração - Tenant Workstations" [ref=e3328]:
+            - generic [ref=e3331]: Migração - Tenant Workstations
+          - cell "11" [ref=e3332]:
+            - link "11" [ref=e3333]:
+              - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5/versions/11
+          - cell "Failed" [ref=e3334]:
+            - generic [ref=e3338]: Failed
+          - cell "On demand" [ref=e3339]:
+            - generic [ref=e3342]: On demand
+          - cell "wellingtons@intercement.com" [ref=e3343]:
+            - generic [ref=e3345]: wellingtons@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3346]:
+            - generic [ref=e3349]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3350]:
+            - button "Open menu" [ref=e3352]:
+              - img [ref=e3353]
+          - cell "View execution details" [ref=e3359]:
+            - button "View execution details" [ref=e3361]:
+              - img [ref=e3362]
+        - row "Mar. 31, 2026 09:11:12 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3364] [cursor=pointer]:
+          - cell "Mar. 31, 2026 09:11:12" [ref=e3365]:
+            - time [ref=e3367]: Mar. 31, 2026 09:11:12
+          - cell "Notification Email - Shield Security" [ref=e3368]:
+            - generic [ref=e3371]: Notification Email - Shield Security
+          - cell "5" [ref=e3372]:
+            - link "5" [ref=e3373]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3374]:
+            - generic [ref=e3378]: Completed
+          - cell "Detection > EPP Detection" [ref=e3379]:
+            - generic [ref=e3382]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3383]:
+            - generic [ref=e3385]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3386]:
+            - generic [ref=e3389]: Send email
+          - cell "Open menu" [ref=e3390]:
+            - button "Open menu" [ref=e3392]:
+              - img [ref=e3393]
+          - cell "View execution details" [ref=e3399]:
+            - button "View execution details" [ref=e3401]:
+              - img [ref=e3402]
+        - row "Mar. 31, 2026 09:11:12 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3404] [cursor=pointer]:
+          - cell "Mar. 31, 2026 09:11:12" [ref=e3405]:
+            - time [ref=e3407]: Mar. 31, 2026 09:11:12
+          - cell "Notification Email - Shield Security" [ref=e3408]:
+            - generic [ref=e3411]: Notification Email - Shield Security
+          - cell "5" [ref=e3412]:
+            - link "5" [ref=e3413]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3414]:
+            - generic [ref=e3418]: Completed
+          - cell "Detection > EPP Detection" [ref=e3419]:
+            - generic [ref=e3422]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3423]:
+            - generic [ref=e3425]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3426]:
+            - generic [ref=e3429]: Send email
+          - cell "Open menu" [ref=e3430]:
+            - button "Open menu" [ref=e3432]:
+              - img [ref=e3433]
+          - cell "View execution details" [ref=e3439]:
+            - button "View execution details" [ref=e3441]:
+              - img [ref=e3442]
+        - row "Mar. 20, 2026 18:35:14 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3444] [cursor=pointer]:
+          - cell "Mar. 20, 2026 18:35:14" [ref=e3445]:
+            - time [ref=e3447]: Mar. 20, 2026 18:35:14
+          - cell "Notification Email - Shield Security" [ref=e3448]:
+            - generic [ref=e3451]: Notification Email - Shield Security
+          - cell "5" [ref=e3452]:
+            - link "5" [ref=e3453]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3454]:
+            - generic [ref=e3458]: Completed
+          - cell "Detection > EPP Detection" [ref=e3459]:
+            - generic [ref=e3462]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3463]:
+            - generic [ref=e3465]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3466]:
+            - generic [ref=e3469]: Send email
+          - cell "Open menu" [ref=e3470]:
+            - button "Open menu" [ref=e3472]:
+              - img [ref=e3473]
+          - cell "View execution details" [ref=e3479]:
+            - button "View execution details" [ref=e3481]:
+              - img [ref=e3482]
+        - row "Mar. 20, 2026 18:35:14 Notification Email - Shield Security 5 Completed Detection > EPP Detection fellipe.dias.intercement@shieldsec.com.br Send email Open menu View execution details" [ref=e3484] [cursor=pointer]:
+          - cell "Mar. 20, 2026 18:35:14" [ref=e3485]:
+            - time [ref=e3487]: Mar. 20, 2026 18:35:14
+          - cell "Notification Email - Shield Security" [ref=e3488]:
+            - generic [ref=e3491]: Notification Email - Shield Security
+          - cell "5" [ref=e3492]:
+            - link "5" [ref=e3493]:
+              - /url: /workflow/fusion/39d4f493c6254664083e8f56c2194bd7/versions/5
+          - cell "Completed" [ref=e3494]:
+            - generic [ref=e3498]: Completed
+          - cell "Detection > EPP Detection" [ref=e3499]:
+            - generic [ref=e3502]: Detection > EPP Detection
+          - cell "fellipe.dias.intercement@shieldsec.com.br" [ref=e3503]:
+            - generic [ref=e3505]: fellipe.dias.intercement@shieldsec.com.br
+          - cell "Send email" [ref=e3506]:
+            - generic [ref=e3509]: Send email
+          - cell "Open menu" [ref=e3510]:
+            - button "Open menu" [ref=e3512]:
+              - img [ref=e3513]
+          - cell "View execution details" [ref=e3519]:
+            - button "View execution details" [ref=e3521]:
+              - img [ref=e3522]
+        - row "Jan. 29, 2026 12:11:06 Migração - Tenant 3 In progress On demand asilvabetta.ext@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3524] [cursor=pointer]:
+          - cell "Jan. 29, 2026 12:11:06" [ref=e3525]:
+            - time [ref=e3527]: Jan. 29, 2026 12:11:06
+          - cell "Migração - Tenant" [ref=e3528]:
+            - generic [ref=e3531]: Migração - Tenant
+          - cell "3" [ref=e3532]:
+            - link "3" [ref=e3533]:
+              - /url: /workflow/fusion/b4af45fdce4d4df397726570fb8e6d79/versions/3
+          - cell "In progress" [ref=e3534]:
+            - generic [ref=e3538]: In progress
+          - cell "On demand" [ref=e3539]:
+            - generic [ref=e3542]: On demand
+          - cell "asilvabetta.ext@intercement.com" [ref=e3543]:
+            - generic [ref=e3545]: asilvabetta.ext@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3546]:
+            - generic [ref=e3549]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3550]:
+            - button "Open menu" [ref=e3552]:
+              - img [ref=e3553]
+          - cell "View execution details" [ref=e3559]:
+            - button "View execution details" [ref=e3561]:
+              - img [ref=e3562]
+        - row "Jan. 27, 2026 09:07:07 Migração - Tenant 2 In progress On demand asilvabetta.ext@intercement.com Delete_sensor_file, Device Query, Get device details, Migration, Put file Open menu View execution details" [ref=e3564] [cursor=pointer]:
+          - cell "Jan. 27, 2026 09:07:07" [ref=e3565]:
+            - time [ref=e3567]: Jan. 27, 2026 09:07:07
+          - cell "Migração - Tenant" [ref=e3568]:
+            - generic [ref=e3571]: Migração - Tenant
+          - cell "2" [ref=e3572]:
+            - link "2" [ref=e3573]:
+              - /url: /workflow/fusion/b4af45fdce4d4df397726570fb8e6d79/versions/2
+          - cell "In progress" [ref=e3574]:
+            - generic [ref=e3578]: In progress
+          - cell "On demand" [ref=e3579]:
+            - generic [ref=e3582]: On demand
+          - cell "asilvabetta.ext@intercement.com" [ref=e3583]:
+            - generic [ref=e3585]: asilvabetta.ext@intercement.com
+          - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e3586]:
+            - generic [ref=e3589]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+          - cell "Open menu" [ref=e3590]:
+            - button "Open menu" [ref=e3592]:
+              - img [ref=e3593]
+          - cell "View execution details" [ref=e3599]:
+            - button "View execution details" [ref=e3601]:
+              - img [ref=e3602]

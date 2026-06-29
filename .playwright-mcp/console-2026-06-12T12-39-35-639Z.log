@@ -1,0 +1,12 @@
+[    2309ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.623.b8981251fb7f434668fa.maverick.js:1
+[    2310ms] [ERROR] SyntaxError: Expected ',' or '}' after property value in JSON at position 851 (line 1 column 852)
+    at JSON.parse (<anonymous>)
+    at g.deserializeSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:4402298)
+    at g.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:4401455)
+    at async f.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:9368039) @ https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.623.b8981251fb7f434668fa.maverick.js:1
+[    2315ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.623.b8981251fb7f434668fa.maverick.js:1
+[    2315ms] [ERROR] SyntaxError: Expected ',' or '}' after property value in JSON at position 851 (line 1 column 852)
+    at JSON.parse (<anonymous>)
+    at g.deserializeSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:4402298)
+    at g.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:4401652)
+    at async f.fetchSitemap (https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.947.aa7ee72d54cbe97bef05.maverick.js:3:9368039) @ https://assets.falcon.us-2.crowdstrike.com/real-time-response/3502f0541c/assets/chunk.623.b8981251fb7f434668fa.maverick.js:1

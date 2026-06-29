@@ -1,0 +1,691 @@
+- generic [ref=e2276]:
+  - banner [ref=e2277]:
+    - button "Skip to main content" [ref=e2278] [cursor=pointer]
+    - generic [ref=e2279]:
+      - generic [ref=e2280]:
+        - button "Menu" [ref=e2282] [cursor=pointer]:
+          - img [ref=e2283]
+          - generic [ref=e2286]: Menu
+        - generic [ref=e2287]:
+          - img [ref=e2288]
+          - heading "Next-Gen SIEM" [level=1] [ref=e2292]:
+            - generic [ref=e2294]: Next-Gen SIEM
+          - img [ref=e2295]
+          - navigation "Breadcrumb" [ref=e2297]:
+            - list [ref=e2298]:
+              - listitem [ref=e2299]:
+                - generic [ref=e2302]: Workflows
+        - button "Bookmark this page" [ref=e2304] [cursor=pointer]:
+          - generic [ref=e2305]: Bookmark this page
+          - img [ref=e2306]
+        - button "Set as landing page" [ref=e2308] [cursor=pointer]:
+          - generic [ref=e2309]: Set as landing page
+          - img [ref=e2310]
+      - button "Search" [ref=e2315] [cursor=pointer]:
+        - img [ref=e2316]
+        - generic [ref=e2318]: Search
+      - generic [ref=e2319]:
+        - button "Intercement" [ref=e2321] [cursor=pointer]:
+          - generic [ref=e2325]: Intercement
+          - img [ref=e2326]
+        - generic [ref=e2328]:
+          - button "Critical alerts and announcements" [ref=e2329] [cursor=pointer]:
+            - img [ref=e2330]
+            - generic [ref=e2333]: Critical alerts and announcements
+          - button "Support quick links" [ref=e2335] [cursor=pointer]:
+            - img [ref=e2336]
+            - generic [ref=e2338]: Support quick links
+          - button "Developer tools" [ref=e2340] [cursor=pointer]:
+            - generic [ref=e2341]: Developer tools
+            - img [ref=e2342]
+          - button "User profile" [ref=e2344] [cursor=pointer]:
+            - img [ref=e2345]
+            - generic [ref=e2347]: User profile
+          - button "Switch to dark mode" [ref=e2348] [cursor=pointer]:
+            - generic [ref=e2349]: Switch to dark mode
+            - img [ref=e2350]
+    - navigation [ref=e2353]:
+      - link "Dashboard" [ref=e2354] [cursor=pointer]:
+        - /url: /workflow/fusion/dashboard
+      - link "Content library" [ref=e2355] [cursor=pointer]:
+        - /url: /workflow/fusion
+      - link "All workflows" [ref=e2356] [cursor=pointer]:
+        - /url: /workflow/fusion/
+        - text: All workflows
+      - link "Execution log" [ref=e2358] [cursor=pointer]:
+        - /url: /workflow/fusion/executions
+      - link "Audit log" [ref=e2359] [cursor=pointer]:
+        - /url: /workflow/fusion/versions
+      - link "Settings" [ref=e2360] [cursor=pointer]:
+        - /url: /workflow/fusion/settings
+  - generic [ref=e2361]:
+    - generic [ref=e2362]:
+      - generic [ref=e2363]:
+        - img [ref=e2364]
+        - paragraph [ref=e2367]:
+          - text: CrowdStrike is preparing for the retirement of Office 365 connectors used by the Microsoft Teams integration for Fusion SOAR. CrowdStrike will provide a new solution and migration path with instructions prior to the December 2025 deadline date. Learn more about the notice from Microsoft
+          - link "here" [ref=e2368] [cursor=pointer]:
+            - /url: https://devblogs.microsoft.com/microsoft365dev/retirement-of-office-365-connectors-within-microsoft-teams/
+            - text: here
+            - img [ref=e2369]
+      - button "Dismiss banner" [ref=e2371] [cursor=pointer]:
+        - img [ref=e2372]
+    - generic [ref=e2374]:
+      - generic [ref=e2375]:
+        - heading "All workflows (29 total)" [level=2] [ref=e2377]
+        - generic [ref=e2379]:
+          - generic [ref=e2380]:
+            - button "Search workflows" [ref=e2383] [cursor=pointer]:
+              - generic [ref=e2386]: Search workflows
+              - img
+            - button "Trigger" [ref=e2389] [cursor=pointer]:
+              - generic [ref=e2392]: Trigger
+              - img
+            - button "Actions" [ref=e2395] [cursor=pointer]:
+              - generic [ref=e2398]: Actions
+              - img
+            - button "Last modified" [ref=e2401] [cursor=pointer]:
+              - generic [ref=e2404]: Last modified
+              - img
+            - button "Status" [ref=e2407] [cursor=pointer]:
+              - generic [ref=e2410]: Status
+              - img
+            - button "Last modified by" [ref=e2413] [cursor=pointer]:
+              - generic [ref=e2416]: Last modified by
+              - img
+          - button "Clear all applied filters" [disabled] [ref=e2418]:
+            - generic [ref=e2419]:
+              - text: Clear all
+              - img [ref=e2420]
+        - link "Create workflow" [ref=e2425] [cursor=pointer]:
+          - /url: /workflow/fusion/new
+      - generic [ref=e2427]:
+        - grid [ref=e2429]:
+          - rowgroup [ref=e2430]:
+            - row "Workflow name Sort by Workflow name in descending order Description Sort by Description in descending order Trigger Sort by Trigger in descending order Actions Sort by Actions in descending order Last modified Sort by Last modified in descending order Last modified by Status Sort by Status in descending order" [ref=e2431]:
+              - generic [ref=e2432]:
+                - columnheader "Workflow name Sort by Workflow name in descending order" [ref=e2433]:
+                  - generic [ref=e2434]:
+                    - generic [ref=e2438]: Workflow name
+                    - button "Sort by Workflow name in descending order" [ref=e2439] [cursor=pointer]:
+                      - img [ref=e2440]
+                - columnheader "Description Sort by Description in descending order" [ref=e2443]:
+                  - generic [ref=e2444]:
+                    - generic [ref=e2448]: Description
+                    - button "Sort by Description in descending order" [ref=e2449] [cursor=pointer]:
+                      - img [ref=e2450]
+                - columnheader "Trigger Sort by Trigger in descending order" [ref=e2453]:
+                  - generic [ref=e2454]:
+                    - generic [ref=e2458]: Trigger
+                    - button "Sort by Trigger in descending order" [ref=e2459] [cursor=pointer]:
+                      - img [ref=e2460]
+                - columnheader "Actions Sort by Actions in descending order" [ref=e2463]:
+                  - generic [ref=e2464]:
+                    - generic [ref=e2468]: Actions
+                    - button "Sort by Actions in descending order" [ref=e2469] [cursor=pointer]:
+                      - img [ref=e2470]
+                - columnheader "Last modified Sort by Last modified in descending order" [ref=e2473]:
+                  - generic [ref=e2474]:
+                    - generic [ref=e2478]: Last modified
+                    - button "Sort by Last modified in descending order" [ref=e2479] [cursor=pointer]:
+                      - img [ref=e2480]
+                - columnheader "Last modified by" [ref=e2483]:
+                  - generic [ref=e2488]: Last modified by
+                - columnheader "Status Sort by Status in descending order" [ref=e2489]:
+                  - generic [ref=e2490]:
+                    - generic [ref=e2494]: Status
+                    - button "Sort by Status in descending order" [ref=e2495] [cursor=pointer]:
+                      - img [ref=e2496]
+                - columnheader [ref=e2499]
+          - rowgroup [ref=e2500]:
+            - row "Migracao - Tenant Workstations (fix - no continue on failure) -- On demand Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3) Jun. 12, 2026 10:52:46 wellingtons@intercement.com Workflow status Open menu" [ref=e2501]:
+              - generic [ref=e2502]:
+                - cell "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e2503]:
+                  - link "Migracao - Tenant Workstations (fix - no continue on failure)" [ref=e2505] [cursor=pointer]:
+                    - /url: /workflow/fusion/f68ce9f810654ee59bfacb6abdee5333
+                    - generic [ref=e2507]: Migracao - Tenant Workstations (fix - no continue on failure)
+                - cell "--" [ref=e2508]:
+                  - generic [ref=e2511]: "--"
+                - cell "On demand" [ref=e2512]:
+                  - generic [ref=e2515]: On demand
+                - cell "Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)" [ref=e2516]:
+                  - generic [ref=e2519]: Delete_sensor_file, Device Query, Get device details, Migration - fix PS3 (v4.3)
+                - cell "Jun. 12, 2026 10:52:46" [ref=e2520]:
+                  - time [ref=e2521]: Jun. 12, 2026 10:52:46
+                - cell "wellingtons@intercement.com" [ref=e2522]:
+                  - generic [ref=e2524]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2525]:
+                  - switch "Workflow status" [checked] [ref=e2528] [cursor=pointer]:
+                    - generic [ref=e2531]: "On"
+                - cell "Open menu" [ref=e2532]:
+                  - button "Open menu" [ref=e2534] [cursor=pointer]:
+                    - img [ref=e2535]
+            - row "Migração - Tenant Workstations -- On demand Delete_sensor_file, Device Query, Get device details, Migration, Put file May 18, 2026 16:03:08 wellingtons@intercement.com Workflow status Open menu" [ref=e2541]:
+              - generic [ref=e2542]:
+                - cell "Migração - Tenant Workstations" [ref=e2543]:
+                  - link "Migração - Tenant Workstations" [ref=e2545] [cursor=pointer]:
+                    - /url: /workflow/fusion/b0526355a3304bd5b827c0a0188bb3a5
+                    - generic [ref=e2547]: Migração - Tenant Workstations
+                - cell "--" [ref=e2548]:
+                  - generic [ref=e2551]: "--"
+                - cell "On demand" [ref=e2552]:
+                  - generic [ref=e2555]: On demand
+                - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e2556]:
+                  - generic [ref=e2559]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+                - cell "May 18, 2026 16:03:08" [ref=e2560]:
+                  - time [ref=e2561]: May 18, 2026 16:03:08
+                - cell "wellingtons@intercement.com" [ref=e2562]:
+                  - generic [ref=e2564]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2565]:
+                  - switch "Workflow status" [checked] [ref=e2568] [cursor=pointer]:
+                    - generic [ref=e2571]: "On"
+                - cell "Open menu" [ref=e2572]:
+                  - button "Open menu" [ref=e2574] [cursor=pointer]:
+                    - img [ref=e2575]
+            - row "Copy of [Copy of [Migração - Tenant Workstations]] -- On demand Delete_sensor_file, Device Query, Get device details, Migration_Simple Apr. 10, 2026 12:42:02 wellingtons@intercement.com Workflow status Open menu" [ref=e2581]:
+              - generic [ref=e2582]:
+                - cell "Copy of [Copy of [Migração - Tenant Workstations]]" [ref=e2583]:
+                  - link "Copy of [Copy of [Migração - Tenant Workstations]]" [ref=e2585] [cursor=pointer]:
+                    - /url: /workflow/fusion/a1885255ff95421bab684bace0a8d9f9
+                    - generic [ref=e2587]: Copy of [Copy of [Migração - Tenant Workstations]]
+                - cell "--" [ref=e2588]:
+                  - generic [ref=e2591]: "--"
+                - cell "On demand" [ref=e2592]:
+                  - generic [ref=e2595]: On demand
+                - cell "Delete_sensor_file, Device Query, Get device details, Migration_Simple" [ref=e2596]:
+                  - generic [ref=e2599]: Delete_sensor_file, Device Query, Get device details, Migration_Simple
+                - cell "Apr. 10, 2026 12:42:02" [ref=e2600]:
+                  - time [ref=e2601]: Apr. 10, 2026 12:42:02
+                - cell "wellingtons@intercement.com" [ref=e2602]:
+                  - generic [ref=e2604]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2605]:
+                  - switch "Workflow status" [checked] [ref=e2608] [cursor=pointer]:
+                    - generic [ref=e2611]: "On"
+                - cell "Open menu" [ref=e2612]:
+                  - button "Open menu" [ref=e2614] [cursor=pointer]:
+                    - img [ref=e2615]
+            - row "Copy of [Migração - Tenant Workstations] -- On demand Delete_sensor_file, Device Query, Get device details, Migration Apr. 10, 2026 09:55:37 wellingtons@intercement.com Workflow status Open menu" [ref=e2621]:
+              - generic [ref=e2622]:
+                - cell "Copy of [Migração - Tenant Workstations]" [ref=e2623]:
+                  - link "Copy of [Migração - Tenant Workstations]" [ref=e2625] [cursor=pointer]:
+                    - /url: /workflow/fusion/6733a125716f40c980cb199ca1d4a588
+                    - generic [ref=e2627]: Copy of [Migração - Tenant Workstations]
+                - cell "--" [ref=e2628]:
+                  - generic [ref=e2631]: "--"
+                - cell "On demand" [ref=e2632]:
+                  - generic [ref=e2635]: On demand
+                - cell "Delete_sensor_file, Device Query, Get device details, Migration" [ref=e2636]:
+                  - generic [ref=e2639]: Delete_sensor_file, Device Query, Get device details, Migration
+                - cell "Apr. 10, 2026 09:55:37" [ref=e2640]:
+                  - time [ref=e2641]: Apr. 10, 2026 09:55:37
+                - cell "wellingtons@intercement.com" [ref=e2642]:
+                  - generic [ref=e2644]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2645]:
+                  - switch "Workflow status" [checked] [ref=e2648] [cursor=pointer]:
+                    - generic [ref=e2651]: "On"
+                - cell "Open menu" [ref=e2652]:
+                  - button "Open menu" [ref=e2654] [cursor=pointer]:
+                    - img [ref=e2655]
+            - row "Migração - Tenant -- On demand Delete_sensor_file, Device Query, Get device details, Migration, Put file Feb. 3, 2026 14:44:46 asilvabetta.ext@intercement.com Workflow status Open menu" [ref=e2661]:
+              - generic [ref=e2662]:
+                - cell "Migração - Tenant" [ref=e2663]:
+                  - link "Migração - Tenant" [ref=e2665] [cursor=pointer]:
+                    - /url: /workflow/fusion/b4af45fdce4d4df397726570fb8e6d79
+                    - generic [ref=e2667]: Migração - Tenant
+                - cell "--" [ref=e2668]:
+                  - generic [ref=e2671]: "--"
+                - cell "On demand" [ref=e2672]:
+                  - generic [ref=e2675]: On demand
+                - cell "Delete_sensor_file, Device Query, Get device details, Migration, Put file" [ref=e2676]:
+                  - generic [ref=e2679]: Delete_sensor_file, Device Query, Get device details, Migration, Put file
+                - cell "Feb. 3, 2026 14:44:46" [ref=e2680]:
+                  - time [ref=e2681]: Feb. 3, 2026 14:44:46
+                - cell "asilvabetta.ext@intercement.com" [ref=e2682]:
+                  - generic [ref=e2684]: asilvabetta.ext@intercement.com
+                - cell "Workflow status" [ref=e2685]:
+                  - switch "Workflow status" [checked] [ref=e2688] [cursor=pointer]:
+                    - generic [ref=e2691]: "On"
+                - cell "Open menu" [ref=e2692]:
+                  - button "Open menu" [ref=e2694] [cursor=pointer]:
+                    - img [ref=e2695]
+            - row "Migração Tenant Linux Version -- On demand Device Query, Get device details, Migration Linux, Restart service Jan. 28, 2026 09:33:15 asilvabetta.ext@intercement.com Workflow status Open menu" [ref=e2701]:
+              - generic [ref=e2702]:
+                - cell "Migração Tenant Linux Version" [ref=e2703]:
+                  - link "Migração Tenant Linux Version" [ref=e2705] [cursor=pointer]:
+                    - /url: /workflow/fusion/ecb4b58681ce41018f771246fab9df1d
+                    - generic [ref=e2707]: Migração Tenant Linux Version
+                - cell "--" [ref=e2708]:
+                  - generic [ref=e2711]: "--"
+                - cell "On demand" [ref=e2712]:
+                  - generic [ref=e2715]: On demand
+                - cell "Device Query, Get device details, Migration Linux, Restart service" [ref=e2716]:
+                  - generic [ref=e2719]: Device Query, Get device details, Migration Linux, Restart service
+                - cell "Jan. 28, 2026 09:33:15" [ref=e2720]:
+                  - time [ref=e2721]: Jan. 28, 2026 09:33:15
+                - cell "asilvabetta.ext@intercement.com" [ref=e2722]:
+                  - generic [ref=e2724]: asilvabetta.ext@intercement.com
+                - cell "Workflow status" [ref=e2725]:
+                  - switch "Workflow status" [checked] [ref=e2728] [cursor=pointer]:
+                    - generic [ref=e2731]: "On"
+                - cell "Open menu" [ref=e2732]:
+                  - button "Open menu" [ref=e2734] [cursor=pointer]:
+                    - img [ref=e2735]
+            - row "Contencao - Workstation -- Detection > EPP Detection Contain device, Send email Jan. 12, 2026 16:10:42 wellingtons@intercement.com Workflow status Open menu" [ref=e2741]:
+              - generic [ref=e2742]:
+                - cell "Contencao - Workstation" [ref=e2743]:
+                  - link "Contencao - Workstation" [ref=e2745] [cursor=pointer]:
+                    - /url: /workflow/fusion/8ee07bf9ceda491abd3296a99eb3b46c
+                    - generic [ref=e2747]: Contencao - Workstation
+                - cell "--" [ref=e2748]:
+                  - generic [ref=e2751]: "--"
+                - cell "Detection > EPP Detection" [ref=e2752]:
+                  - generic [ref=e2755]: Detection > EPP Detection
+                - cell "Contain device, Send email" [ref=e2756]:
+                  - generic [ref=e2759]: Contain device, Send email
+                - cell "Jan. 12, 2026 16:10:42" [ref=e2760]:
+                  - time [ref=e2761]: Jan. 12, 2026 16:10:42
+                - cell "wellingtons@intercement.com" [ref=e2762]:
+                  - generic [ref=e2764]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2765]:
+                  - switch "Workflow status" [ref=e2768] [cursor=pointer]:
+                    - generic [ref=e2771]: "Off"
+                - cell "Open menu" [ref=e2772]:
+                  - button "Open menu" [ref=e2774] [cursor=pointer]:
+                    - img [ref=e2775]
+            - row "Migrate_Windows_Servers _to_EcoSistema_Workflow -- On demand DeleteFileSensor, Device Query, Get device details, Migracaov3 Dec. 29, 2025 15:12:52 wellingtons@intercement.com Workflow status Open menu" [ref=e2781]:
+              - generic [ref=e2782]:
+                - cell "Migrate_Windows_Servers _to_EcoSistema_Workflow" [ref=e2783]:
+                  - link "Migrate_Windows_Servers _to_EcoSistema_Workflow" [ref=e2785] [cursor=pointer]:
+                    - /url: /workflow/fusion/837bd8754920404da4b0fe983ccd9a01
+                    - generic [ref=e2787]: Migrate_Windows_Servers _to_EcoSistema_Workflow
+                - cell "--" [ref=e2788]:
+                  - generic [ref=e2791]: "--"
+                - cell "On demand" [ref=e2792]:
+                  - generic [ref=e2795]: On demand
+                - cell "DeleteFileSensor, Device Query, Get device details, Migracaov3" [ref=e2796]:
+                  - generic [ref=e2799]: DeleteFileSensor, Device Query, Get device details, Migracaov3
+                - cell "Dec. 29, 2025 15:12:52" [ref=e2800]:
+                  - time [ref=e2801]: Dec. 29, 2025 15:12:52
+                - cell "wellingtons@intercement.com" [ref=e2802]:
+                  - generic [ref=e2804]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2805]:
+                  - switch "Workflow status" [checked] [ref=e2808] [cursor=pointer]:
+                    - generic [ref=e2811]: "On"
+                - cell "Open menu" [ref=e2812]:
+                  - button "Open menu" [ref=e2814] [cursor=pointer]:
+                    - img [ref=e2815]
+            - row "Notification Email - alerta-isolamento@intercement.com -- Detection > EPP Detection Send email Oct. 3, 2025 11:25:53 joao.cezar.intercement@shieldsec.com.br Workflow status Open menu" [ref=e2821]:
+              - generic [ref=e2822]:
+                - cell "Notification Email - alerta-isolamento@intercement.com" [ref=e2823]:
+                  - link "Notification Email - alerta-isolamento@intercement.com" [ref=e2825] [cursor=pointer]:
+                    - /url: /workflow/fusion/e25495144dd14073a1cfb75e7d16b6ad
+                    - generic [ref=e2827]: Notification Email - alerta-isolamento@intercement.com
+                - cell "--" [ref=e2828]:
+                  - generic [ref=e2831]: "--"
+                - cell "Detection > EPP Detection" [ref=e2832]:
+                  - generic [ref=e2835]: Detection > EPP Detection
+                - cell "Send email" [ref=e2836]:
+                  - generic [ref=e2839]: Send email
+                - cell "Oct. 3, 2025 11:25:53" [ref=e2840]:
+                  - time [ref=e2841]: Oct. 3, 2025 11:25:53
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e2842]:
+                  - generic [ref=e2844]: joao.cezar.intercement@shieldsec.com.br
+                - cell "Workflow status" [ref=e2845]:
+                  - switch "Workflow status" [checked] [ref=e2848] [cursor=pointer]:
+                    - generic [ref=e2851]: "On"
+                - cell "Open menu" [ref=e2852]:
+                  - button "Open menu" [ref=e2854] [cursor=pointer]:
+                    - img [ref=e2855]
+            - row "update Firefox Workflow para atualizar o firefox Host state > Visibility > Host connect Send email, update Firefox Jul. 11, 2025 11:21:27 wellingtons@intercement.com Workflow status Open menu" [ref=e2861]:
+              - generic [ref=e2862]:
+                - cell "update Firefox" [ref=e2863]:
+                  - link "update Firefox" [ref=e2865] [cursor=pointer]:
+                    - /url: /workflow/fusion/6f43c14659784d5f99483d0084564b8c
+                    - generic [ref=e2867]: update Firefox
+                - cell "Workflow para atualizar o firefox" [ref=e2868]:
+                  - generic [ref=e2871]: Workflow para atualizar o firefox
+                - cell "Host state > Visibility > Host connect" [ref=e2872]:
+                  - generic [ref=e2875]: Host state > Visibility > Host connect
+                - cell "Send email, update Firefox" [ref=e2876]:
+                  - generic [ref=e2879]: Send email, update Firefox
+                - cell "Jul. 11, 2025 11:21:27" [ref=e2880]:
+                  - time [ref=e2881]: Jul. 11, 2025 11:21:27
+                - cell "wellingtons@intercement.com" [ref=e2882]:
+                  - generic [ref=e2884]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2885]:
+                  - switch "Workflow status" [ref=e2888] [cursor=pointer]:
+                    - generic [ref=e2891]: "Off"
+                - cell "Open menu" [ref=e2892]:
+                  - button "Open menu" [ref=e2894] [cursor=pointer]:
+                    - img [ref=e2895]
+            - row "Update firefox workstations Update firefox workstations Asset management > Application installation Send email, update Firefox Jul. 11, 2025 11:08:07 wellingtons@intercement.com Workflow status Open menu" [ref=e2901]:
+              - generic [ref=e2902]:
+                - cell "Update firefox workstations" [ref=e2903]:
+                  - link "Update firefox workstations" [ref=e2905] [cursor=pointer]:
+                    - /url: /workflow/fusion/6739013e086e45b6a54834638693804a
+                    - generic [ref=e2907]: Update firefox workstations
+                - cell "Update firefox workstations" [ref=e2908]:
+                  - generic [ref=e2911]: Update firefox workstations
+                - cell "Asset management > Application installation" [ref=e2912]:
+                  - generic [ref=e2915]: Asset management > Application installation
+                - cell "Send email, update Firefox" [ref=e2916]:
+                  - generic [ref=e2919]: Send email, update Firefox
+                - cell "Jul. 11, 2025 11:08:07" [ref=e2920]:
+                  - time [ref=e2921]: Jul. 11, 2025 11:08:07
+                - cell "wellingtons@intercement.com" [ref=e2922]:
+                  - generic [ref=e2924]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e2925]:
+                  - switch "Workflow status" [ref=e2928] [cursor=pointer]:
+                    - generic [ref=e2931]: "Off"
+                - cell "Open menu" [ref=e2932]:
+                  - button "Open menu" [ref=e2934] [cursor=pointer]:
+                    - img [ref=e2935]
+            - row "Workflow - desinstalação Desinstalação automatica de hosts Host state > Visibility > Host connect Send email, Uninstall May 15, 2025 16:50:54 joao.cezar.intercement@shieldsec.com.br Workflow status Open menu" [ref=e2941]:
+              - generic [ref=e2942]:
+                - cell "Workflow - desinstalação" [ref=e2943]:
+                  - link "Workflow - desinstalação" [ref=e2945] [cursor=pointer]:
+                    - /url: /workflow/fusion/adae4d6fbd644461939949745a813ba6
+                    - generic [ref=e2947]: Workflow - desinstalação
+                - cell "Desinstalação automatica de hosts" [ref=e2948]:
+                  - generic [ref=e2951]: Desinstalação automatica de hosts
+                - cell "Host state > Visibility > Host connect" [ref=e2952]:
+                  - generic [ref=e2955]: Host state > Visibility > Host connect
+                - cell "Send email, Uninstall" [ref=e2956]:
+                  - generic [ref=e2959]: Send email, Uninstall
+                - cell "May 15, 2025 16:50:54" [ref=e2960]:
+                  - time [ref=e2961]: May 15, 2025 16:50:54
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e2962]:
+                  - generic [ref=e2964]: joao.cezar.intercement@shieldsec.com.br
+                - cell "Workflow status" [ref=e2965]:
+                  - switch "Workflow status" [ref=e2968] [cursor=pointer]:
+                    - generic [ref=e2971]: "Off"
+                - cell "Open menu" [ref=e2972]:
+                  - button "Open menu" [ref=e2974] [cursor=pointer]:
+                    - img [ref=e2975]
+            - row "Remoção - GPO Desinstalação automatica de hosts Host state > Visibility > Host connect Remove - GPO May 15, 2025 16:44:17 joao.cezar.intercement@shieldsec.com.br Workflow status Open menu" [ref=e2981]:
+              - generic [ref=e2982]:
+                - cell "Remoção - GPO" [ref=e2983]:
+                  - link "Remoção - GPO" [ref=e2985] [cursor=pointer]:
+                    - /url: /workflow/fusion/27c0f49b83a6408dac40f7c40b8b61ee
+                    - generic [ref=e2987]: Remoção - GPO
+                - cell "Desinstalação automatica de hosts" [ref=e2988]:
+                  - generic [ref=e2991]: Desinstalação automatica de hosts
+                - cell "Host state > Visibility > Host connect" [ref=e2992]:
+                  - generic [ref=e2995]: Host state > Visibility > Host connect
+                - cell "Remove - GPO" [ref=e2996]:
+                  - generic [ref=e2999]: Remove - GPO
+                - cell "May 15, 2025 16:44:17" [ref=e3000]:
+                  - time [ref=e3001]: May 15, 2025 16:44:17
+                - cell "joao.cezar.intercement@shieldsec.com.br" [ref=e3002]:
+                  - generic [ref=e3004]: joao.cezar.intercement@shieldsec.com.br
+                - cell "Workflow status" [ref=e3005]:
+                  - switch "Workflow status" [ref=e3008] [cursor=pointer]:
+                    - generic [ref=e3011]: "Off"
+                - cell "Open menu" [ref=e3012]:
+                  - button "Open menu" [ref=e3014] [cursor=pointer]:
+                    - img [ref=e3015]
+            - row "AUTO UNINSTALL Desinstalação automatica de hosts Host state > Visibility > Host connect Put file, Send email, Uninstall Feb. 27, 2025 10:29:37 wellingtons@intercement.com Workflow status Open menu" [ref=e3021]:
+              - generic [ref=e3022]:
+                - cell "AUTO UNINSTALL" [ref=e3023]:
+                  - link "AUTO UNINSTALL" [ref=e3025] [cursor=pointer]:
+                    - /url: /workflow/fusion/28f1d7235b224c14bffdbd657bd305a7
+                    - generic [ref=e3027]: AUTO UNINSTALL
+                - cell "Desinstalação automatica de hosts" [ref=e3028]:
+                  - generic [ref=e3031]: Desinstalação automatica de hosts
+                - cell "Host state > Visibility > Host connect" [ref=e3032]:
+                  - generic [ref=e3035]: Host state > Visibility > Host connect
+                - cell "Put file, Send email, Uninstall" [ref=e3036]:
+                  - generic [ref=e3039]: Put file, Send email, Uninstall
+                - cell "Feb. 27, 2025 10:29:37" [ref=e3040]:
+                  - time [ref=e3041]: Feb. 27, 2025 10:29:37
+                - cell "wellingtons@intercement.com" [ref=e3042]:
+                  - generic [ref=e3044]: wellingtons@intercement.com
+                - cell "Workflow status" [ref=e3045]:
+                  - switch "Workflow status" [ref=e3048] [cursor=pointer]:
+                    - generic [ref=e3051]: "Off"
+                - cell "Open menu" [ref=e3052]:
+                  - button "Open menu" [ref=e3054] [cursor=pointer]:
+                    - img [ref=e3055]
+            - row "Notification Email - Fields SMC -- Detection > EPP Detection Send email Oct. 4, 2024 09:38:10 dmiranda@intercement.com Workflow status Open menu" [ref=e3061]:
+              - generic [ref=e3062]:
+                - cell "Notification Email - Fields SMC" [ref=e3063]:
+                  - link "Notification Email - Fields SMC" [ref=e3065] [cursor=pointer]:
+                    - /url: /workflow/fusion/41296f0547e0473eb1f410529c0e5fc3
+                    - generic [ref=e3067]: Notification Email - Fields SMC
+                - cell "--" [ref=e3068]:
+                  - generic [ref=e3071]: "--"
+                - cell "Detection > EPP Detection" [ref=e3072]:
+                  - generic [ref=e3075]: Detection > EPP Detection
+                - cell "Send email" [ref=e3076]:
+                  - generic [ref=e3079]: Send email
+                - cell "Oct. 4, 2024 09:38:10" [ref=e3080]:
+                  - time [ref=e3081]: Oct. 4, 2024 09:38:10
+                - cell "dmiranda@intercement.com" [ref=e3082]:
+                  - generic [ref=e3084]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3085]:
+                  - switch "Workflow status" [checked] [ref=e3088] [cursor=pointer]:
+                    - generic [ref=e3091]: "On"
+                - cell "Open menu" [ref=e3092]:
+                  - button "Open menu" [ref=e3094] [cursor=pointer]:
+                    - img [ref=e3095]
+            - row "Notification Email - Fields SPA -- Detection > EPP Detection Send email Oct. 4, 2024 09:36:04 dmiranda@intercement.com Workflow status Open menu" [ref=e3101]:
+              - generic [ref=e3102]:
+                - cell "Notification Email - Fields SPA" [ref=e3103]:
+                  - link "Notification Email - Fields SPA" [ref=e3105] [cursor=pointer]:
+                    - /url: /workflow/fusion/ebb3262327c64948991dcd042e031c7a
+                    - generic [ref=e3107]: Notification Email - Fields SPA
+                - cell "--" [ref=e3108]:
+                  - generic [ref=e3111]: "--"
+                - cell "Detection > EPP Detection" [ref=e3112]:
+                  - generic [ref=e3115]: Detection > EPP Detection
+                - cell "Send email" [ref=e3116]:
+                  - generic [ref=e3119]: Send email
+                - cell "Oct. 4, 2024 09:36:04" [ref=e3120]:
+                  - time [ref=e3121]: Oct. 4, 2024 09:36:04
+                - cell "dmiranda@intercement.com" [ref=e3122]:
+                  - generic [ref=e3124]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3125]:
+                  - switch "Workflow status" [checked] [ref=e3128] [cursor=pointer]:
+                    - generic [ref=e3131]: "On"
+                - cell "Open menu" [ref=e3132]:
+                  - button "Open menu" [ref=e3134] [cursor=pointer]:
+                    - img [ref=e3135]
+            - row "Notification Email - Fields PLO -- Detection > EPP Detection Send email Oct. 4, 2024 09:33:36 dmiranda@intercement.com Workflow status Open menu" [ref=e3141]:
+              - generic [ref=e3142]:
+                - cell "Notification Email - Fields PLO" [ref=e3143]:
+                  - link "Notification Email - Fields PLO" [ref=e3145] [cursor=pointer]:
+                    - /url: /workflow/fusion/73d9d62619864b008b0d433dfc8dec86
+                    - generic [ref=e3147]: Notification Email - Fields PLO
+                - cell "--" [ref=e3148]:
+                  - generic [ref=e3151]: "--"
+                - cell "Detection > EPP Detection" [ref=e3152]:
+                  - generic [ref=e3155]: Detection > EPP Detection
+                - cell "Send email" [ref=e3156]:
+                  - generic [ref=e3159]: Send email
+                - cell "Oct. 4, 2024 09:33:36" [ref=e3160]:
+                  - time [ref=e3161]: Oct. 4, 2024 09:33:36
+                - cell "dmiranda@intercement.com" [ref=e3162]:
+                  - generic [ref=e3164]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3165]:
+                  - switch "Workflow status" [checked] [ref=e3168] [cursor=pointer]:
+                    - generic [ref=e3171]: "On"
+                - cell "Open menu" [ref=e3172]:
+                  - button "Open menu" [ref=e3174] [cursor=pointer]:
+                    - img [ref=e3175]
+            - row "Notification Email - Fields NSR -- Detection > EPP Detection Send email Oct. 4, 2024 09:30:32 dmiranda@intercement.com Workflow status Open menu" [ref=e3181]:
+              - generic [ref=e3182]:
+                - cell "Notification Email - Fields NSR" [ref=e3183]:
+                  - link "Notification Email - Fields NSR" [ref=e3185] [cursor=pointer]:
+                    - /url: /workflow/fusion/00f2312e75fe4e4f8879d5fabce7d339
+                    - generic [ref=e3187]: Notification Email - Fields NSR
+                - cell "--" [ref=e3188]:
+                  - generic [ref=e3191]: "--"
+                - cell "Detection > EPP Detection" [ref=e3192]:
+                  - generic [ref=e3195]: Detection > EPP Detection
+                - cell "Send email" [ref=e3196]:
+                  - generic [ref=e3199]: Send email
+                - cell "Oct. 4, 2024 09:30:32" [ref=e3200]:
+                  - time [ref=e3201]: Oct. 4, 2024 09:30:32
+                - cell "dmiranda@intercement.com" [ref=e3202]:
+                  - generic [ref=e3204]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3205]:
+                  - switch "Workflow status" [checked] [ref=e3208] [cursor=pointer]:
+                    - generic [ref=e3211]: "On"
+                - cell "Open menu" [ref=e3212]:
+                  - button "Open menu" [ref=e3214] [cursor=pointer]:
+                    - img [ref=e3215]
+            - row "Notification Email - Fields NAC -- Detection > EPP Detection Send email Oct. 4, 2024 09:28:20 dmiranda@intercement.com Workflow status Open menu" [ref=e3221]:
+              - generic [ref=e3222]:
+                - cell "Notification Email - Fields NAC" [ref=e3223]:
+                  - link "Notification Email - Fields NAC" [ref=e3225] [cursor=pointer]:
+                    - /url: /workflow/fusion/2baf93864c60471f8219968efe7a1c77
+                    - generic [ref=e3227]: Notification Email - Fields NAC
+                - cell "--" [ref=e3228]:
+                  - generic [ref=e3231]: "--"
+                - cell "Detection > EPP Detection" [ref=e3232]:
+                  - generic [ref=e3235]: Detection > EPP Detection
+                - cell "Send email" [ref=e3236]:
+                  - generic [ref=e3239]: Send email
+                - cell "Oct. 4, 2024 09:28:20" [ref=e3240]:
+                  - time [ref=e3241]: Oct. 4, 2024 09:28:20
+                - cell "dmiranda@intercement.com" [ref=e3242]:
+                  - generic [ref=e3244]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3245]:
+                  - switch "Workflow status" [checked] [ref=e3248] [cursor=pointer]:
+                    - generic [ref=e3251]: "On"
+                - cell "Open menu" [ref=e3252]:
+                  - button "Open menu" [ref=e3254] [cursor=pointer]:
+                    - img [ref=e3255]
+            - row "Notification Email - Fields JPA -- Detection > EPP Detection Send email Oct. 4, 2024 09:23:52 dmiranda@intercement.com Workflow status Open menu" [ref=e3261]:
+              - generic [ref=e3262]:
+                - cell "Notification Email - Fields JPA" [ref=e3263]:
+                  - link "Notification Email - Fields JPA" [ref=e3265] [cursor=pointer]:
+                    - /url: /workflow/fusion/ca89a10315ae4d0a98f5908fe1f81038
+                    - generic [ref=e3267]: Notification Email - Fields JPA
+                - cell "--" [ref=e3268]:
+                  - generic [ref=e3271]: "--"
+                - cell "Detection > EPP Detection" [ref=e3272]:
+                  - generic [ref=e3275]: Detection > EPP Detection
+                - cell "Send email" [ref=e3276]:
+                  - generic [ref=e3279]: Send email
+                - cell "Oct. 4, 2024 09:23:52" [ref=e3280]:
+                  - time [ref=e3281]: Oct. 4, 2024 09:23:52
+                - cell "dmiranda@intercement.com" [ref=e3282]:
+                  - generic [ref=e3284]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3285]:
+                  - switch "Workflow status" [checked] [ref=e3288] [cursor=pointer]:
+                    - generic [ref=e3291]: "On"
+                - cell "Open menu" [ref=e3292]:
+                  - button "Open menu" [ref=e3294] [cursor=pointer]:
+                    - img [ref=e3295]
+            - row "Notification Email - Fields CZN -- Detection > EPP Detection Send email Oct. 4, 2024 09:19:23 dmiranda@intercement.com Workflow status Open menu" [ref=e3301]:
+              - generic [ref=e3302]:
+                - cell "Notification Email - Fields CZN" [ref=e3303]:
+                  - link "Notification Email - Fields CZN" [ref=e3305] [cursor=pointer]:
+                    - /url: /workflow/fusion/5e02d32dacb341bcb2f4805b90723d80
+                    - generic [ref=e3307]: Notification Email - Fields CZN
+                - cell "--" [ref=e3308]:
+                  - generic [ref=e3311]: "--"
+                - cell "Detection > EPP Detection" [ref=e3312]:
+                  - generic [ref=e3315]: Detection > EPP Detection
+                - cell "Send email" [ref=e3316]:
+                  - generic [ref=e3319]: Send email
+                - cell "Oct. 4, 2024 09:19:23" [ref=e3320]:
+                  - time [ref=e3321]: Oct. 4, 2024 09:19:23
+                - cell "dmiranda@intercement.com" [ref=e3322]:
+                  - generic [ref=e3324]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3325]:
+                  - switch "Workflow status" [checked] [ref=e3328] [cursor=pointer]:
+                    - generic [ref=e3331]: "On"
+                - cell "Open menu" [ref=e3332]:
+                  - button "Open menu" [ref=e3334] [cursor=pointer]:
+                    - img [ref=e3335]
+            - row "Notification Email - Fields CAN -- Detection > EPP Detection Send email Oct. 4, 2024 09:13:56 dmiranda@intercement.com Workflow status Open menu" [ref=e3341]:
+              - generic [ref=e3342]:
+                - cell "Notification Email - Fields CAN" [ref=e3343]:
+                  - link "Notification Email - Fields CAN" [ref=e3345] [cursor=pointer]:
+                    - /url: /workflow/fusion/27182dc0b6e541618b11a7261165909b
+                    - generic [ref=e3347]: Notification Email - Fields CAN
+                - cell "--" [ref=e3348]:
+                  - generic [ref=e3351]: "--"
+                - cell "Detection > EPP Detection" [ref=e3352]:
+                  - generic [ref=e3355]: Detection > EPP Detection
+                - cell "Send email" [ref=e3356]:
+                  - generic [ref=e3359]: Send email
+                - cell "Oct. 4, 2024 09:13:56" [ref=e3360]:
+                  - time [ref=e3361]: Oct. 4, 2024 09:13:56
+                - cell "dmiranda@intercement.com" [ref=e3362]:
+                  - generic [ref=e3364]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3365]:
+                  - switch "Workflow status" [checked] [ref=e3368] [cursor=pointer]:
+                    - generic [ref=e3371]: "On"
+                - cell "Open menu" [ref=e3372]:
+                  - button "Open menu" [ref=e3374] [cursor=pointer]:
+                    - img [ref=e3375]
+            - row "Notification Email - Fields CAF -- Detection > EPP Detection Send email Oct. 4, 2024 09:10:33 dmiranda@intercement.com Workflow status Open menu" [ref=e3381]:
+              - generic [ref=e3382]:
+                - cell "Notification Email - Fields CAF" [ref=e3383]:
+                  - link "Notification Email - Fields CAF" [ref=e3385] [cursor=pointer]:
+                    - /url: /workflow/fusion/4ae3d83462e741f5bf1c98fcedc70b13
+                    - generic [ref=e3387]: Notification Email - Fields CAF
+                - cell "--" [ref=e3388]:
+                  - generic [ref=e3391]: "--"
+                - cell "Detection > EPP Detection" [ref=e3392]:
+                  - generic [ref=e3395]: Detection > EPP Detection
+                - cell "Send email" [ref=e3396]:
+                  - generic [ref=e3399]: Send email
+                - cell "Oct. 4, 2024 09:10:33" [ref=e3400]:
+                  - time [ref=e3401]: Oct. 4, 2024 09:10:33
+                - cell "dmiranda@intercement.com" [ref=e3402]:
+                  - generic [ref=e3404]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3405]:
+                  - switch "Workflow status" [checked] [ref=e3408] [cursor=pointer]:
+                    - generic [ref=e3411]: "On"
+                - cell "Open menu" [ref=e3412]:
+                  - button "Open menu" [ref=e3414] [cursor=pointer]:
+                    - img [ref=e3415]
+            - row "Notification Email - Fields CAJ -- Detection > EPP Detection Send email Oct. 4, 2024 09:06:21 dmiranda@intercement.com Workflow status Open menu" [ref=e3421]:
+              - generic [ref=e3422]:
+                - cell "Notification Email - Fields CAJ" [ref=e3423]:
+                  - link "Notification Email - Fields CAJ" [ref=e3425] [cursor=pointer]:
+                    - /url: /workflow/fusion/0ab79dc027ff4f1b9f47a5e089b111d3
+                    - generic [ref=e3427]: Notification Email - Fields CAJ
+                - cell "--" [ref=e3428]:
+                  - generic [ref=e3431]: "--"
+                - cell "Detection > EPP Detection" [ref=e3432]:
+                  - generic [ref=e3435]: Detection > EPP Detection
+                - cell "Send email" [ref=e3436]:
+                  - generic [ref=e3439]: Send email
+                - cell "Oct. 4, 2024 09:06:21" [ref=e3440]:
+                  - time [ref=e3441]: Oct. 4, 2024 09:06:21
+                - cell "dmiranda@intercement.com" [ref=e3442]:
+                  - generic [ref=e3444]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3445]:
+                  - switch "Workflow status" [checked] [ref=e3448] [cursor=pointer]:
+                    - generic [ref=e3451]: "On"
+                - cell "Open menu" [ref=e3452]:
+                  - button "Open menu" [ref=e3454] [cursor=pointer]:
+                    - img [ref=e3455]
+            - row "Notification Email - Fields BDQ -- Detection > EPP Detection Send email Oct. 4, 2024 09:02:08 dmiranda@intercement.com Workflow status Open menu" [ref=e3461]:
+              - generic [ref=e3462]:
+                - cell "Notification Email - Fields BDQ" [ref=e3463]:
+                  - link "Notification Email - Fields BDQ" [ref=e3465] [cursor=pointer]:
+                    - /url: /workflow/fusion/7e9eb93861664230b52eb4c55af2a08a
+                    - generic [ref=e3467]: Notification Email - Fields BDQ
+                - cell "--" [ref=e3468]:
+                  - generic [ref=e3471]: "--"
+                - cell "Detection > EPP Detection" [ref=e3472]:
+                  - generic [ref=e3475]: Detection > EPP Detection
+                - cell "Send email" [ref=e3476]:
+                  - generic [ref=e3479]: Send email
+                - cell "Oct. 4, 2024 09:02:08" [ref=e3480]:
+                  - time [ref=e3481]: Oct. 4, 2024 09:02:08
+                - cell "dmiranda@intercement.com" [ref=e3482]:
+                  - generic [ref=e3484]: dmiranda@intercement.com
+                - cell "Workflow status" [ref=e3485]:
+                  - switch "Workflow status" [checked] [ref=e3488] [cursor=pointer]:
+                    - generic [ref=e3491]: "On"
+                - cell "Open menu" [ref=e3492]:
+                  - button "Open menu" [ref=e3494] [cursor=pointer]:
+                    - img [ref=e3495]
+        - button "Load more" [ref=e3502] [cursor=pointer]

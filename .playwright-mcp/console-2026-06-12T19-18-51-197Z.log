@@ -1,0 +1,2 @@
+[     547ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://falcon.us-2.crowdstrike.com/cs-core-api-phoenix/prebuilt/lodash/4.18.1.js:0
+[     547ms] [ERROR] Refused to execute script from 'https://falcon.us-2.crowdstrike.com/cs-core-api-phoenix/prebuilt/lodash/4.18.1.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://falcon.us-2.crowdstrike.com/hosts/hosts/5a3477d8845b411381b41867b8820e8a:0

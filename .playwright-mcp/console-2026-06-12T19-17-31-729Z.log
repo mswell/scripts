@@ -1,0 +1,20 @@
+[    1321ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://falcon.us-2.crowdstrike.com/api2/auth/verify:0
+[   39703ms] [WARNING] Deprecation warning: value provided is not in a recognized RFC2822 or ISO format. moment construction falls back to js Date(), which is not reliable across all browsers and versions. Non RFC2822/ISO date formats are discouraged. Please refer to http://momentjs.com/guides/#/warnings/js-date/ for more info.
+Arguments: 
+[0] _isAMomentObject: true, _isUTC: false, _useUTC: false, _l: undefined, _i: 2026-06-12 19:18:10.727 +0000 UTC, _f: undefined, _strict: undefined, _locale: [object Object]
+Error
+    at r.createFromInputFallback (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1514345)
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536062
+    at https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536113
+    at It (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536425)
+    at Dt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536686)
+    at Lt (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1536768)
+    at r (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:1511267)
+    at get isWithinGracePeriod (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2656556)
+    at y.verify (https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:2:2650457) @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   41072ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   41077ms] [WARNING] Failed to load activated sitemap... falling back to the default branch @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   41326ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   41333ms] [WARNING] Failed to load sitemap... falling back to default @ https://assets-public.falcon.us-2.crowdstrike.com/login/3c8c08c13c/assets/chunk.78483966c85c4195cf60.maverick.js:1
+[   42093ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://falcon.us-2.crowdstrike.com/cs-core-api-phoenix/prebuilt/lodash/4.18.1.js:0
+[   42093ms] [ERROR] Refused to execute script from 'https://falcon.us-2.crowdstrike.com/cs-core-api-phoenix/prebuilt/lodash/4.18.1.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://falcon.us-2.crowdstrike.com/hosts/hosts/5a3477d8845b411381b41867b8820e8a:0

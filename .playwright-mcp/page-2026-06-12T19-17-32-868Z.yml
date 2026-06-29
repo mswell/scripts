@@ -1,0 +1,10 @@
+- generic [ref=e4]:
+  - heading "CrowdStrike" [level=1] [ref=e7]:
+    - img "CrowdStrike" [ref=e8]
+  - generic [ref=e28]:
+    - link "Privacy notice" [ref=e29] [cursor=pointer]:
+      - /url: http://www.crowdstrike.com/privacy-notice/
+    - link "Help" [ref=e30] [cursor=pointer]:
+      - /url: https://supportportal.crowdstrike.com/
+    - link "Cookie Notice" [ref=e31] [cursor=pointer]:
+      - /url: https://www.crowdstrike.com/en-us/legal/cookie-notice/
